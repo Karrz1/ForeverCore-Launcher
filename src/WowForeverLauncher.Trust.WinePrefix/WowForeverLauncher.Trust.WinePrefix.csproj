@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>WowForeverLauncher.Trust.WinePrefix</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WowForeverLauncher.Core.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WowForeverLauncher.Core/WowForeverLauncher.Core.csproj" />
+  </ItemGroup>
+</Project>

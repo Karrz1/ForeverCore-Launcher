@@ -1,0 +1,947 @@
+# Traditional Chinese launcher texts by EgodPrime (GitHub issue #19 on Karrz1/Karrz-playerbots-wow-forever), 23 Nov 2026. Columns: file, key, English, Traditional Chinese.
+LocalizationTable.cs	app	WoW Forever Bots	WoW Forever 機器人
+LocalizationTable.cs	tab.news	News	新聞
+LocalizationTable.cs	tab.notes	Patch Notes	更新日誌
+LocalizationTable.cs	tab.server	Server	伺服器
+LocalizationTable.cs	tab.settings	Settings	設定
+LocalizationTable.cs	tab.ai	Bots	機器人
+LocalizationTable.cs	news.empty	No news yet. News and patch notes are read from the release page on GitHub when the launcher can reach it.	暫無新聞。當啟動器能存取 GitHub 時，新聞和更新日誌會從 GitHub 的發布頁面讀取。
+LocalizationTable.cs	btn.start	Start server	啟動伺服器
+LocalizationTable.cs	btn.stop	Stop server	停止伺服器
+LocalizationTable.cs	btn.restart	Restart	重啟
+LocalizationTable.cs	btn.autorestart	Auto-restart	自動重啟
+LocalizationTable.cs	btn.update	Update	更新
+LocalizationTable.cs	btn.account	Create account	建立帳號
+LocalizationTable.cs	btn.settingsfile	Bots / settings	機器人 / 設定
+LocalizationTable.cs	btn.backup	Backup now	立即備份
+LocalizationTable.cs	btn.console	Console menu	控制台選單
+LocalizationTable.cs	btn.add	Add...	新增...
+LocalizationTable.cs	btn.remove	Remove	移除
+LocalizationTable.cs	btn.join	Join a friend	加入好友
+LocalizationTable.cs	btn.browse	Browse...	瀏覽...
+LocalizationTable.cs	btn.close	Close	關閉
+LocalizationTable.cs	btn.play	PLAY NOW	立即進入遊戲
+LocalizationTable.cs	btn.ingame	IN GAME	遊戲中
+LocalizationTable.cs	play.sub	FOREVER BOTS	FOREVER 機器人
+LocalizationTable.cs	play.sub.running	GAME RUNNING	遊戲執行中
+LocalizationTable.cs	play.sub.offline	SERVER OFFLINE	伺服器離線
+LocalizationTable.cs	server.hint	Auto-restart: {0}   (the server is started again by itself if it crashes)	自動重啟：{0}   （伺服器當機後會自動重新啟動）
+LocalizationTable.cs	server.on	on	開
+LocalizationTable.cs	server.off	off	關
+LocalizationTable.cs	status.title	Realm status	領域狀態
+LocalizationTable.cs	status.online	Online	線上
+LocalizationTable.cs	status.starting	Starting	啟動中
+LocalizationTable.cs	status.offline	Offline	離線
+LocalizationTable.cs	status.checking	Checking...	檢查中...
+LocalizationTable.cs	status.login	Login	登入
+LocalizationTable.cs	status.world	World	世界
+LocalizationTable.cs	status.noanswer	no answer	無回應
+LocalizationTable.cs	status.ms	{0} ms	{0} 毫秒
+LocalizationTable.cs	status.server	SERVER	伺服器
+LocalizationTable.cs	status.autorestart	Auto-restart	自動重啟
+LocalizationTable.cs	msg.keepopen	Keep this window open while you play.	遊戲期間請保持此視窗開啟。
+LocalizationTable.cs	msg.ready	READY. If your first attempt to enter failed, enter again without closing the game.	已就緒。如果第一次進入失敗，請不要關閉遊戲，再次進入。
+LocalizationTable.cs	msg.starting	The server is starting.	伺服器正在啟動。
+LocalizationTable.cs	msg.startingfirst	The server is starting. The first start after an update takes a few minutes.	伺服器正在啟動。更新後的首次啟動需要幾分鐘。
+LocalizationTable.cs	msg.offline.local	The server is offline. Press Start server in the Server tab.	伺服器處於離線狀態。請在「伺服器」分頁中點選「啟動伺服器」。
+LocalizationTable.cs	msg.offline.remote	This server does not answer. Check the address in the Server tab.	該伺服器無回應。請在「伺服器」分頁中檢查地址。
+LocalizationTable.cs	msg.gamestarting	Starting the game...	正在啟動遊戲...
+LocalizationTable.cs	version.known	Bots repack {0}	機器人整合包 {0}
+LocalizationTable.cs	version.ownbuild	Server: own build	伺服器：自行編譯版本
+LocalizationTable.cs	version.none	No server package installed yet	尚未安裝伺服器套件
+LocalizationTable.cs	version.unknown	Not an installed repack (version unknown)	非安裝版整合包（版本未知）
+LocalizationTable.cs	version.new	Bots repack {0} is out	機器人整合包 {0} 已發布
+LocalizationTable.cs	set.folder	Game folder (_forever_ or _classic_beta_)	遊戲資料夾（_forever_ 或 _classic_beta_）
+LocalizationTable.cs	set.folder.none	(not set, press Browse...)	（未設定，請點選「瀏覽...」）
+LocalizationTable.cs	set.tray	Hide to the tray while the game runs	遊戲執行時隱藏到托盤
+LocalizationTable.cs	set.update	Read news and check for a new repack on start	啟動時讀取新聞並檢查整合包更新
+LocalizationTable.cs	set.autostart	Start the server when the launcher opens	啟動器開啟時自動啟動伺服器
+LocalizationTable.cs	set.look	Look	介面外觀
+LocalizationTable.cs	set.language	Language	語言
+LocalizationTable.cs	look.ember	Horde	部落
+LocalizationTable.cs	look.slate	Alliance	聯盟
+LocalizationTable.cs	look.nightelf	Night Elf	暗夜精靈
+LocalizationTable.cs	nav.home	Home	主頁
+LocalizationTable.cs	nav.multi	Multiplayer	多人遊戲
+LocalizationTable.cs	news.read	Read news	閱讀新聞
+LocalizationTable.cs	multi.join	Play on a friend's server: paste the join code your friend sent you.	在好友的伺服器上游玩：貼上好友發給你的加入碼。
+LocalizationTable.cs	multi.host	Let friends play on this PC's server: turn it on and send them the join code.	讓好友在這臺電腦的伺服器上游玩：開啟它並把加入碼發給好友。
+LocalizationTable.cs	play.build	Build: {0}	版本：{0}
+LocalizationTable.cs	play.check	Check for updates	檢查更新
+LocalizationTable.cs	play.checking	Checking for updates...	正在檢查更新...
+LocalizationTable.cs	play.files	Game files	遊戲檔案
+LocalizationTable.cs	play.builds	Supported client builds	支援的客戶端版本
+LocalizationTable.cs	play.uptodate	Your build is up to date.	你的版本已是最新。
+LocalizationTable.cs	play.checkfail	Could not refresh release information.	無法重新整理發布資訊。
+LocalizationTable.cs	discord.title	Join our Discord	加入我們的 Discord
+LocalizationTable.cs	discord.sub	Help, News & Bug Reports	幫助、新聞與缺陷反饋
+LocalizationTable.cs	task.start	Starting the server. The first start after an install or update can take several minutes...	正在啟動伺服器。安裝或更新後的首次啟動可能需要幾分鐘...
+LocalizationTable.cs	task.stop	Saving characters and stopping the server (up to a minute)...	正在儲存角色並停止伺服器（最多一分鐘）...
+LocalizationTable.cs	task.restart	Restarting the server...	正在重啟伺服器...
+LocalizationTable.cs	task.update	Updating. Please do not close this window...	正在更新。請不要關閉此視窗...
+LocalizationTable.cs	task.backup	Making a backup of accounts, characters and bots...	正在備份帳號、角色和機器人...
+LocalizationTable.cs	task.done	Done.	完成。
+LocalizationTable.cs	update.cmd	The update could not be started from the launcher. Close the launcher and double-click Update-WoWForever.cmd in the main folder: it does the same update.	無法從啟動器啟動更新。請關閉啟動器，雙擊主目錄中的 Update-WoWForever.cmd：它執行相同的更新。
+LocalizationTable.cs	update.relaunch	The launcher was updated too. It now closes and opens again.	啟動器也已更新。現在將關閉並重新開啟。
+LocalizationTable.cs	task.failed	That did not finish. The lines above say why. If they don't help, run Bug-Report in the main folder and post the zip in #bug-report on our Discord.	未能完成。上方文字說明了原因。如果仍無法解決，請執行主資料夾中的 Bug-Report，並把產生的 zip 貼到我們 Discord 的 #bug-report 頻道。
+LocalizationTable.cs	task.busy	Something is already running. Wait until it is finished.	已有任務正在執行。請等待其完成。
+LocalizationTable.cs	task.running	Working...	正在處理...
+LocalizationTable.cs	task.autoreston	Auto-restart is ON: the server is started again by itself if it crashes.	自動重啟已開啟：伺服器當機後會自動重新啟動。
+LocalizationTable.cs	task.autorestoff	Auto-restart is off. The server keeps running; if it crashes it stays down until you start it.	自動重啟已關閉。伺服器會持續執行；若當機則保持停止，直到你手動啟動。
+LocalizationTable.cs	task.alreadyup	The server is already running.	伺服器已在執行。
+LocalizationTable.cs	task.alreadydown	The server is not running.	伺服器未在執行。
+LocalizationTable.cs	ask.update	A new version is out. Install it now?\n\nThe server stops, a backup is made, the new files go in and the server starts again. Your characters, accounts and your own settings stay.\n\nThe first start can take several minutes. Don't close the launcher while it works.	有新版本可用。現在安裝嗎？\n\n伺服器會停止，先建立備份，再放入新檔案，然後重新啟動。你的角色、帳號和自己的設定都會保留。\n\n首次啟動可能需要幾分鐘。過程中請不要關閉啟動器。
+LocalizationTable.cs	ask.update.game	The game is running. Close it first, then update.	遊戲正在執行。請先關閉遊戲，再更新。
+LocalizationTable.cs	ask.stop	Stop the server now? Anyone playing on it is disconnected.	現在停止伺服器嗎？正在其上游玩的所有玩家都會斷開連線。
+LocalizationTable.cs	ask.remove	Remove '{0}' from the list?	從列表中移除「{0}」嗎？
+LocalizationTable.cs	remove.untrust.failed	This PC still trusts the certificate of '{0}': {1}\n\nRemove the server from the list anyway? Its certificate then stays trusted.	本機仍信任「{0}」的憑證：{1}\n\n仍要從清單中移除此伺服器嗎？其憑證將繼續受信任。
+LocalizationTable.cs	ask.closegame	The game is still running. If you close this window the login key is no longer re-applied when you log out and in again. Close anyway?	遊戲仍在執行。如果關閉此視窗，登出再登入時將不再重新應用登入金鑰。仍要關閉嗎？
+LocalizationTable.cs	ask.closeserver	The server is still running. It keeps running after this window is closed. Close the launcher?	伺服器仍在執行。關閉此視窗後它會繼續執行。要關閉啟動器嗎？
+LocalizationTable.cs	ask.serveroffline	The server does not seem to be online. Start the game anyway?	伺服器似乎不線上。仍要啟動遊戲嗎？
+LocalizationTable.cs	ask.untrustedhost	This PC does not trust this server's certificate yet, so the game will say \"disconnected\" (BLZ51901016) at login.\n\nOn the server PC open Host for friends and copy the join code. Here press Join a friend, paste the code and press Join. That sets this server up here.\n\nStart the game anyway?	這臺電腦尚未信任該伺服器的憑證，因此登入時遊戲會提示「已斷開連線」（BLZ51901016）。\n\n在伺服器電腦上開啟「好友聯機」，複製加入碼。在這裡點選「加入好友」，貼上該碼並點選「加入」。這樣即可在此設定該伺服器。\n\n仍要啟動遊戲嗎？
+LocalizationTable.cs	err.searching	Still looking for your WoW Forever game (at most half a minute). Press PLAY again in a moment.	仍在查詢你的 WoW Forever 遊戲（最多半分鐘）。稍後再按一次 PLAY。
+LocalizationTable.cs	err.nofolder	Choose your game folder (_forever_ with Wow.exe, or _classic_beta_ with WowB.exe) to play.	請選擇你的遊戲資料夾（含 Wow.exe 的 _forever_，或含 WowB.exe 的 _classic_beta_）後開始遊戲。
+LocalizationTable.cs	err.gamerunning	The game is already running. Close it first.	遊戲已在執行。請先關閉它。
+LocalizationTable.cs	err.wrongflavor	This game folder would load the data of another WoW installed in the same place ({1}), not WoW Forever, and stop with an error:\n{0}\n\nChoose the _forever_ folder of the WoW Forever game Battle.net installed, not a copy of it.	此遊戲資料夾會載入安裝在同一位置的另一款 WoW 的資料（{1}），而不是 WoW Forever，並會報錯停止：\n{0}\n\n請選擇 Battle.net 安裝的 WoW Forever 遊戲的 _forever_ 資料夾，而不是它的副本。
+LocalizationTable.cs	pkg.temp	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the zip. Right-click the zip, choose Extract All, and open WoWForeverLauncher.exe in the unpacked folder.	啟動器正從臨時資料夾執行：\n{0}\n\n從 zip 內部開啟時會出現這種情況。請右鍵點選 zip，選擇「全部提取」，然後在解壓縮後的資料夾中開啟 WoWForeverLauncher.exe。
+LocalizationTable.cs	pkg.missing	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe zip was not fully unpacked. Unpack the whole zip again into a new, empty folder without spaces, such as C:\\WoWForever (right-click the zip, Extract All), and open the launcher from there.\n\nThe full download is WoW-Forever-Bots-<version>.zip, not the small update zip.	套件中有 {0} 個檔案缺失或不完整，例如：\n{1}\n\nzip 未完全解壓縮。請重新把整個 zip 解壓縮到一個新的、不含空格的空資料夾，例如 C:\\WoWForever（右鍵點選 zip，選擇「全部提取」），並從那裡啟動啟動器。\n\n完整下載是 WoW-Forever-Bots-<version>.zip，而不是小的更新 zip。
+LocalizationTable.cs	pkg.spaces	This folder has a space in its path:\n{0}\n\nThe server can't run from there. Move the whole folder to a path without spaces, such as C:\\WoWForever, and open the launcher again.	此資料夾的路徑中含空格：\n{0}\n\n伺服器無法在此執行。請把整個資料夾移動到不含空格的路徑，例如 C:\\WoWForever，然後重新開啟啟動器。
+LocalizationTable.cs	pkg.cloud	This folder is inside OneDrive:\n{0}\n\nOneDrive copies the database to the internet while the server writes it, which can break it and lose characters. Move the whole folder out of OneDrive (Windows often keeps the Desktop and Documents in it), to a path such as C:\\WoWForever, and open the launcher again.	此資料夾位於 OneDrive 中：\n{0}\n\n伺服器寫入資料庫時，OneDrive 會同時將其複製到網路，可能損壞資料庫並導致角色遺失。請把整個資料夾移出 OneDrive（Windows 常把桌面和文件放在其中），例如移動到 C:\\WoWForever，然後重新開啟啟動器。
+LocalizationTable.cs	port.busy	Port {0} is already in use by another program.	連接埠 {0} 已被其他程式佔用。
+LocalizationTable.cs	port.busy.by	Port {0} is already in use by {1}.	連接埠 {0} 已被 {1} 佔用。
+LocalizationTable.cs	port.reserved	Port {0} is reserved by Windows (Hyper-V/WSL). Restart the PC, or in an admin terminal run: net stop winnat, then net start winnat.	連接埠 {0} 被 Windows 保留（Hyper-V/WSL）。請重新啟動電腦，或在系統管理員終端機中依序執行：net stop winnat，然後 net start winnat。
+LocalizationTable.cs	port.forwarded	Port {0} is taken by a port forwarding rule in Windows ({1}), not by a program, so the server cannot use it. If you do not need the rule, right-click Start, open Terminal (Admin) and run:\n{2}\nThen start the server again.	連接埠 {0} 被 Windows 的連接埠轉送規則（{1}）佔用，而不是被某個程式佔用，因此伺服器無法使用它。如果您不需要該規則，請以滑鼠右鍵按一下「開始」，開啟「終端機（系統管理員）」並執行：\n{2}\n然後重新啟動伺服器。
+LocalizationTable.cs	patch.applied	Server key applied.	已應用伺服器金鑰。
+LocalizationTable.cs	patch.again	Server key applied again.	伺服器金鑰已再次應用。
+LocalizationTable.cs	patch.waiting	Log in now: the server key is applied when you press Log in.	請立即登入：按下「登入」時會應用伺服器金鑰。
+LocalizationTable.cs	patch.retry	Could not write the key; trying again.	無法寫入金鑰；正在重試。
+LocalizationTable.cs	patch.several	The game holds more than one set of login keys; waiting until one is left. If the login fails, close the game and press PLAY again.	在遊戲中發現多組登入金鑰；正在等待只剩一組。如果登入失敗，請關閉遊戲並再按一次「立即進入遊戲」。
+LocalizationTable.cs	patch.late	Press Log in in the game; the server key is applied then. If the login fails, log in again.	請在遊戲中點選「登入」；屆時會應用伺服器金鑰。如果登入失敗，請再次登入。
+LocalizationTable.cs	patch.open	Could not open the game process. Start the launcher as the same Windows user as the game.	無法開啟遊戲處理程序。請以與遊戲相同的 Windows 使用者身分啟動啟動器。
+LocalizationTable.cs	info.name	Name	名稱
+LocalizationTable.cs	info.address	Address	地址
+LocalizationTable.cs	info.portal	Portal name	門戶名稱
+LocalizationTable.cs	info.group	Region group	區域分組
+LocalizationTable.cs	info.ports	Login port {0}, world port {1}	登入連接埠 {0}，世界連接埠 {1}
+LocalizationTable.cs	bots.title	Bots	機器人
+LocalizationTable.cs	bots.what	Wandering bots: how many bots live in the world around you. More bots need more memory.	閒逛機器人：你周圍的世界中有多少機器人活動。機器人越多，佔用記憶體越多。
+LocalizationTable.cs	bots.master	Bots on (untick: no bots of any kind, as if the server had none)	開啟機器人（取消勾選：沒有任何機器人，就像伺服器沒有機器人一樣）
+LocalizationTable.cs	bots.nowmasteroff	Now: bots are off, a plain server. No bots of any kind: none in the world, no bots you call yourself, no dungeon finder or battleground bots, no auction house bot.	當前：機器人已關閉，為純淨伺服器。沒有任何機器人：世界中沒有、你無法召喚、沒有地下城查詢器/戰場機器人、沒有拍賣場機器人。
+LocalizationTable.cs	bots.savedmasteroff	Saved: bots off. The server starts with no bots at all, the auction house bot included.	已儲存：機器人關閉。伺服器啟動時完全沒有機器人，包括拍賣場機器人。
+LocalizationTable.cs	bots.savedmasteron	Saved: bots on. The wandering bots below are as you set them.	已儲存：機器人開啟。下方的閒逛機器人按你的設定執行。
+LocalizationTable.cs	bots.masterlater	But {0} sets Playerbot.Enable too and wins: take that line out of it.	但 {0} 也設定了 Playerbot.Enable 並且優先生效：請把那一行從該檔案中移除。
+LocalizationTable.cs	bots.ram	This PC has {0} GB: {1} fits it best.	這臺電腦有 {0} GB：{1} 最適合它。
+LocalizationTable.cs	bots.low	Low	低
+LocalizationTable.cs	bots.default	Normal (the server's default)	正常（伺服器預設值）
+LocalizationTable.cs	bots.ownsize	your own numbers (up to {0} awake)	你自己的數值（最多 {0} 個喚醒）
+LocalizationTable.cs	bots.toomany	This PC has {0} GB of memory. Bots are set to {1}, which is made for 16 GB or more: the server, its bots and the game together can fill the memory and make the whole PC freeze.\n\nYes: switch to Low (best for this PC) and start.\nNo: keep it and start.\n\nThis question comes once for this setting; the Bots / settings button changes it any time.	這臺電腦有 {0} 記憶體。機器人當前設定為 {1}，這是為 16 GB 或更多記憶體設計的：伺服器、它的機器人和遊戲加在一起可能佔滿記憶體，導致整臺電腦卡死。\n\n是：切換到「低」（最適合這臺電腦）並啟動。\n否：保持當前設定並啟動。\n\n該問題對此設定只詢問一次；「機器人 / 設定」按鈕可隨時修改它。
+LocalizationTable.cs	bots.normal	Normal	正常
+LocalizationTable.cs	bots.high	High	高
+LocalizationTable.cs	bots.off	Off	關
+LocalizationTable.cs	bots.offsub	no wandering bots\nyour bots still come	無閒逛機器人\n你自己的機器人仍會出現
+LocalizationTable.cs	bots.nowoff	Now: Off: no wandering bots. Your own bots, dungeon finder and battleground bots still come.	當前：關——沒有閒逛機器人。你自己的機器人、地下城查詢器和戰場機器人仍會出現。
+LocalizationTable.cs	bots.savedoff	Saved: Off. A World bots pick made in game (ForeverBots panel) wins over this until Use config file is pressed there.	已儲存：關。在遊戲中（ForeverBots 面板）做出的世界機器人選擇會優先生效，直到在那裡點選「使用設定檔」。
+LocalizationTable.cs	bots.sub	{0} awake\n{1} per zone	{0} 個喚醒\n每區域 {1} 個
+LocalizationTable.cs	bots.ram0	under 16 GB	不足 16 GB
+LocalizationTable.cs	bots.ram1	16 GB or more	16 GB 或更多
+LocalizationTable.cs	bots.ram2	32 GB or more	32 GB 或更多
+LocalizationTable.cs	bots.numbers	up to {0} awake, {1} per zone, {2} in a city	最多 {0} 個喚醒，每區域 {1} 個，每個主城 {2} 個
+LocalizationTable.cs	bots.best	best for this PC	最適合這臺電腦
+LocalizationTable.cs	bots.now	Now: {0}: {1}.	當前：{0}：{1}。
+LocalizationTable.cs	bots.own	Now: your own numbers: {0}. Choosing one above replaces them.	當前：你自己的數值：{0}。選擇上方任一項會替換它們。
+LocalizationTable.cs	bots.none	Now: no Bots lines yet, so the server uses its older bot numbers. Choosing one above sets them.	當前：尚無機器人行，因此伺服器使用其較早的機器人數量。選擇上方任一項會設定它們。
+LocalizationTable.cs	bots.later	But {0} sets bot numbers too and wins: take those lines out of it.	但 {0} 也設定了機器人數量並且優先生效：請把那些行從該檔案中移除。
+LocalizationTable.cs	bots.adopted	{0} set bot numbers too and won over {1}. Its numbers are now in {1} and its lines are turned off (the old file is kept as .bak). The server uses the same numbers as before.	{0} 也設定了機器人數量並優先於 {1}。它的數值現在位於 {1} 中，其行已被關閉（舊檔案保留為 .bak）。伺服器使用的數量與之前相同。
+LocalizationTable.cs	bots.lateroff	The same lines in {0} were turned off, so this choice is the one the server uses.	{0} 中的相同行已被關閉，因此伺服器採用此項選擇。
+LocalizationTable.cs	realm.adopted	{0} set GameType too and won over {1}. Its value is now in {1} and its line is turned off (the old file is kept as .bak). The realm type stays the same.	{0} 也設定了 GameType 並優先於 {1}。它的值現在位於 {1} 中，其行已被關閉（舊檔案保留為 .bak）。領域類型保持不變。
+LocalizationTable.cs	bots.where	(These lines are in {0}.)	（這些行位於 {0} 中。）
+LocalizationTable.cs	bots.saved	Saved: {0}: {1}.	已儲存：{0}：{1}。
+LocalizationTable.cs	bots.tidied	{0} line(s) in your settings file would have stopped the server and were turned off (the old file is {1}.bak).	你的設定檔案中有 {0} 行會導致伺服器無法啟動，已被關閉（舊檔案為 {1}.bak）。
+LocalizationTable.cs	bots.failed	Could not save: {0}	儲存失敗：{0}
+LocalizationTable.cs	bots.restart	A running server restarts when you close this window, so the bots change.	關閉此視窗時，正在執行的伺服器會重啟，以應用機器人的改動。
+LocalizationTable.cs	bots.file	Edit the settings file	編輯設定檔案
+LocalizationTable.cs	btn.realmtype	Realm type...	領域類型...
+LocalizationTable.cs	realm.title	Realm type	領域類型
+LocalizationTable.cs	realm.what	The rules for fighting other players on your realm. The game's realm list shows the type after the server restarts.	你的領域上與其他玩家對戰的規則。伺服器重啟後，遊戲的領域列表會顯示該類型。
+LocalizationTable.cs	realm.normal	Normal	普通
+LocalizationTable.cs	realm.pvp	PvP	PvP
+LocalizationTable.cs	realm.rp	RP	角色扮演
+LocalizationTable.cs	realm.rppvp	RP-PvP	角色扮演-PvP
+LocalizationTable.cs	realm.ffa	FFA PvP	自由混戰 PvP
+LocalizationTable.cs	realm.d0	Players of the other faction can attack you only when you turn PvP on yourself.	只有當你自己開啟 PvP 時，對方陣營的玩家才能攻擊你。
+LocalizationTable.cs	realm.d1	In contested zones and enemy lands players of the other faction can attack you at any time.	在爭奪區域和敵方領地中，對方陣營的玩家可以隨時攻擊你。
+LocalizationTable.cs	realm.d6	Role-play realm; fighting players works as on Normal.	角色扮演領域；玩家對戰與普通領域相同。
+LocalizationTable.cs	realm.d8	Role-play realm; fighting players works as on PvP.	角色扮演領域；玩家對戰與 PvP 相同。
+LocalizationTable.cs	realm.d16	Everyone can attack everyone outside cities and inns, your own faction too. The realm list shows it as PvP.	在城市和旅店之外，所有人都可以攻擊所有人，包括同陣營玩家。領域列表中顯示為 PvP。
+LocalizationTable.cs	realm.onefaction	A new character must be of the same faction as the account's other characters here; characters you already have stay.	新角色必須與該帳號在此處的其他角色同陣營；你已有的角色保持不變。
+LocalizationTable.cs	realm.now	Now: {0}.	當前：{0}。
+LocalizationTable.cs	realm.own	Now: your own GameType = {0}. Choosing one above replaces it.	當前：你自己的 GameType = {0}。選擇上方任一項會替換它。
+LocalizationTable.cs	realm.later	But {0} sets GameType too and wins: take that line out of it.	但 {0} 也設定了 GameType 並且優先生效：請把那一行從該檔案中移除。
+LocalizationTable.cs	realm.saved	Saved: {0}.	已儲存：{0}。
+LocalizationTable.cs	realm.restart	A running server restarts when you close this window, so the new type takes effect.	關閉此視窗時，正在執行的伺服器會重啟，使新類型生效。
+LocalizationTable.cs	chat.close	Close	關閉
+LocalizationTable.cs	ru.nopack	Battle.net has not downloaded Russian for this game yet, so it starts in English this time. In Battle.net: WoW Forever, the gear next to Play, Game Settings, Game Languages: Text Language Russian (and Spoken Language if you like). Let it download, then press PLAY here again.	Battle.net 尚未為該遊戲下載俄語，因此這次以英文啟動。請在 Battle.net 中：WoW Forever，Play 旁的齒輪，遊戲設定，遊戲語言：文字語言選擇俄語（語音語言可按需選擇）。等待下載完成後，再在此點選 PLAY。
+LocalizationTable.cs	build.hint	Update the game with Battle.net (WoW Forever), then choose its folder: the one with _forever_ (Wow.exe) or _classic_beta_ (WowB.exe).	請用 Battle.net（WoW Forever）更新遊戲，然後選擇其資料夾：含 _forever_（Wow.exe）或 _classic_beta_（WowB.exe）的那個。
+LocalizationTable.cs	build.newer.update	The newest Bots repack ({0}) works with build {1}: press Update on the Server tab to get it.	最新的機器人整合包（{0}）適用於版本 {1}：請在「伺服器」分頁中點選「更新」獲取。
+LocalizationTable.cs	build.newer.wait	Battle.net has updated the game to build {0}, newer than this repack knows. A repack update for it usually follows soon (see our Discord).	Battle.net 已把遊戲更新到版本 {0}，高於本整合包所知的版本。針對該版本的整合包更新通常很快會發布（見我們的 Discord）。
+LocalizationTable.cs	build.older	Update the game with Battle.net (WoW Forever) to build {0}.	請用 Battle.net（WoW Forever）把遊戲更新到版本 {0}。
+LocalizationTable.cs	build.ask	The game in {0} is build {1}. This server is set up for {2}.\n\n{3}\n\nWith another build you can log in, but the realm list may stay empty. {4}	{0} 中的遊戲版本為 {1}。本伺服器設定為 {2}。\n\n{3}\n\n使用其他版本可以登入，但領域列表可能保持為空。{4}
+LocalizationTable.cs	build.ask.play	Start the game anyway?	仍要啟動遊戲嗎？
+LocalizationTable.cs	build.ask.folder	Use this folder anyway?	仍要使用此資料夾嗎？
+LocalizationTable.cs	build.untested.title	Untested game build	未測試的遊戲版本
+LocalizationTable.cs	build.untested	The game ({0}) is build {1}. Battle.net has updated it to a build this repack has not been tested with yet (it knows {2}).\n\nYou can play it anyway, AT YOUR OWN RISK:\n- the game can crash or disconnect,\n- some things can look or work wrong (visual bugs, missing or odd game data),\n- it is not supported: please report what you see in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nThis PC's server will let build {1} in from now on (it restarts if it is running). You are asked only once for this build; Settings, Untested builds takes it back.\n\nPlay build {1} anyway?	遊戲（{0}）版本為 {1}。Battle.net 已把它更新到本整合包尚未測試過的版本（本包支援 {2}）。\n\n你仍可遊玩，風險自負：\n- 遊戲可能當機或斷開連線；\n- 部分內容可能顯示或執行異常（畫面問題、缺失或異常的遊戲資料）；\n- 該版本不受支援：請在我們的 Discord 的 #bug-report 中反饋你看到的問題。\n\n針對該版本的整合包更新通常很快會發布，屆時會取代此提示。\n\n這臺電腦的伺服器從現在起會放行版本 {1}（若正在執行會重啟）。該版本只會詢問你一次；可在「設定 > 未測試版本」中撤銷。\n\n仍要以版本 {1} 遊玩嗎？
+LocalizationTable.cs	untested.restarting	Restarting the server so it lets in build {0}; the game starts by itself when it is up.	正在重啟伺服器以放行版本 {0}；就緒後遊戲會自動啟動。
+LocalizationTable.cs	untested.playing	Untested build {0}, at your own risk: report problems in #bug-report.	正在遊玩未測試版本 {0}，風險自負：請在 #bug-report 反饋問題。
+LocalizationTable.cs	btn.untested	Untested builds	未測試版本
+LocalizationTable.cs	btn.repair	Repair	修復
+LocalizationTable.cs	repair.tip	Server does not start right, or no realm in the game? Stops it cleanly, puts its settings right and starts it again. Characters, accounts and your own settings are kept.	伺服器無法正常啟動，或遊戲中看不到領域？它會正常停止伺服器、修正設定並重新啟動。角色、帳號和你自己的設定都會保留。
+LocalizationTable.cs	repair.ask	Repair the server now? It is stopped (characters are saved), its settings are put right and it starts again. Anyone playing on it is disconnected.	現在修復伺服器嗎？伺服器將停止（角色已儲存），設定會被修正並重新啟動。正在其上游玩的所有玩家都會斷開連線。
+LocalizationTable.cs	repair.game	Close the game first, then press Repair.	請先關閉遊戲，再點選「修復」。
+LocalizationTable.cs	task.repair	Repairing the server: stop, check the settings, start. This can take several minutes...	正在修復伺服器：停止、檢查設定、啟動。這可能需要幾分鐘...
+LocalizationTable.cs	btn.respawn.on	Fast respawns: on	快速重新整理：開
+LocalizationTable.cs	btn.respawn.off	Fast respawns: off	快速重新整理：關
+LocalizationTable.cs	respawn.tip	On: mobs come back sooner in low-level zones, and quest mobs, herbs, ore and open-world mobs also sooner the more players are in the zone. Off (the default): everything respawns at its normal time. Click to switch.	開啟：低等級區域的怪物會更快重新整理，且區域內玩家越多，任務怪、草藥、礦點和野外怪物也會更快重新整理。關閉（預設）：一切都按正常時間重新整理。點選可切換。
+LocalizationTable.cs	respawn.saved	Fast respawns are now {0}. This takes effect the next time the server starts, or right away if you type .reload config in the server window.	快速重新整理現已{0}。這會在伺服器下次啟動時生效，或在伺服器視窗輸入 .reload config 後立即生效。
+LocalizationTable.cs	respawn.word.on	on	開
+LocalizationTable.cs	respawn.word.off	off	關
+LocalizationTable.cs	respawn.later	{0} also sets Respawn.DynamicMode and wins: take that line out of it.	{0} 也設定了 Respawn.DynamicMode 並且優先生效：請把那一行從該檔案中移除。
+LocalizationTable.cs	host.builds	New game build	新遊戲版本
+LocalizationTable.cs	untested.title	Untested game builds	未測試的遊戲版本
+LocalizationTable.cs	untested.what	Builds newer than this repack knows ({1}) that this PC's server lets in anyway, at the players' own risk (crashes, disconnects, visual bugs). Only newer {0} builds can be added. A repack update that knows a build removes it here.	本整合包尚不支援、但這臺電腦伺服器仍會放行的更新版本（{1}），由玩家自行承擔風險（當機、斷線、畫面問題）。只能新增比 {0} 更高的版本。整合包更新支援某版本後會將其從此處移除。
+LocalizationTable.cs	untested.list	Let in now:	當前放行：
+LocalizationTable.cs	untested.none	None: only the builds this repack knows are let in.	無：只放行本整合包支援的版本。
+LocalizationTable.cs	untested.build	Build number (for example 70700):	版本號（例如 70700）：
+LocalizationTable.cs	untested.add	Allow	允許
+LocalizationTable.cs	untested.remove	Stop letting in the selected build	停止放行所選版本
+LocalizationTable.cs	build.untested.host	Let players on build {0} into this PC's server? This repack has not been tested with that build yet (it knows {1}).\n\nThey play AT THEIR OWN RISK: the game can crash or disconnect, and some things can look or work wrong (visual bugs, missing or odd game data). Tell them to report problems in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nLet build {0} in?	允許使用版本 {0} 的玩家進入這臺電腦的伺服器嗎？本整合包尚未測試過該版本（支援 {1}）。\n\n他們將風險自負：遊戲可能當機或斷線，部分內容可能顯示或執行異常（畫面問題、缺失或異常的遊戲資料）。請讓他們在我們的 Discord 的 #bug-report 中反饋問題。\n\n針對該版本的整合包更新通常很快會發布，屆時會取代此提示。\n\n放行版本 {0} 嗎？
+LocalizationTable.cs	untested.bad	\"{0}\" is not a build number. Type only the last number of the game version, for example 70700.	「{0}」不是版本號。只填寫遊戲版本的末位數字，例如 70700。
+LocalizationTable.cs	untested.have	Build {0} is already let in.	版本 {0} 已在放行列表中。
+LocalizationTable.cs	untested.notnewer	Build {0} can't be added: only {1} builds newer than {2} can be played untested. Older builds: update the game with Battle.net.	無法新增版本 {0}：只有比 {2} 更高的 {1} 版本才允許未經測試遊玩。較低的版本請用 Battle.net 更新遊戲。
+LocalizationTable.cs	untested.added	Build {0} is let in after the server restarts.	伺服器重啟後將放行版本 {0}。
+LocalizationTable.cs	untested.removed	Build {0} is no longer let in after the server restarts.	伺服器重啟後將不再放行版本 {0}。
+LocalizationTable.cs	untested.restart	Changes take effect when the server restarts (the launcher restarts a running server when you close this window).	改動將在伺服器重啟時生效（關閉此視窗時，啟動器會重啟正在執行的伺服器）。
+LocalizationTable.cs	ai.tier.cpu	No graphics card	無獨立顯示卡
+LocalizationTable.cs	ai.tier.low	Low	低
+LocalizationTable.cs	ai.tier.med	Medium	中
+LocalizationTable.cs	ai.tier.high	High	高
+LocalizationTable.cs	ai.need.cpu	any PC	任意電腦
+LocalizationTable.cs	ai.need.card	card {0} GB+	視訊記憶體 {0} GB+
+LocalizationTable.cs	ai.box	Bots	機器人
+LocalizationTable.cs	ai.box.on	On: {0}	已開啟：{0}
+LocalizationTable.cs	ai.box.off	Off (click to set up)	已關閉（點選進行設定）
+LocalizationTable.cs	ai.box.other	On (from another folder)	已開啟（來自其他資料夾）
+LocalizationTable.cs	ai.suggested	suggested	推薦
+LocalizationTable.cs	ai.pc.card	This PC: graphics card {0} GB, memory {1} GB. Suggested: {2}.	這臺電腦：視訊記憶體 {0} GB，記憶體 {1} GB。推薦：{2}。
+LocalizationTable.cs	ai.pc.nocard	This PC: graphics card not found, memory {0} GB. Suggested: {1}.	這臺電腦：未偵測到顯示卡，記憶體 {0} GB。推薦：{1}。
+LocalizationTable.cs	ai.what	Bots talk like players: they answer whispers and party chat, remember you, like or dislike you, and do what you ask when they want to (fight, cast spells, follow, sit, dance...). Pick what this PC can run.	機器人像玩家一樣說話：他們會回覆密語和隊伍聊天、記住你、喜歡或不喜歡你，並在願意時按你的要求行動（戰鬥、施法、跟隨、坐下、跳舞...）。請選擇這臺電腦能執行的檔級。
+LocalizationTable.cs	ai.swear	Bots may swear (rude words only, never slurs)	允許機器人說髒話（僅限粗話，絕不含侮辱性稱呼）
+LocalizationTable.cs	ai.on.download	Download and turn on	下載並開啟
+LocalizationTable.cs	ai.on	Turn on	開啟
+LocalizationTable.cs	ai.on.change	Apply the change	應用更改
+LocalizationTable.cs	ai.on.again	Check and turn on	檢查並開啟
+LocalizationTable.cs	ai.off	Turn off	關閉
+LocalizationTable.cs	ai.remove	Remove models	移除模型
+LocalizationTable.cs	ai.state.on	Bot chat is on: {0} ({1})	機器人聊天已開啟：{0}（{1}）
+LocalizationTable.cs	ai.state.off	Bot chat is off	機器人聊天已關閉
+LocalizationTable.cs	ai.state.oldchat	The old bot chat is on ({0}): turn on bot chat to replace it	舊版機器人聊天已開啟（{0}）：開啟 機器人聊天以替換它
+LocalizationTable.cs	ai.run.on	Running now.	正在執行。
+LocalizationTable.cs	ai.state.other	Bot chat is running from another folder	機器人聊天正從其他資料夾執行
+LocalizationTable.cs	ai.run.other	A chat program from another folder answers for the bots: {0}, {1} at a time. Turn off stops it.	另一個資料夾中的 聊天程式正在代為應答：{0}，同時 {1} 個。點選「關閉」會停止它。
+LocalizationTable.cs	ai.run.other.realmoff	A chat program from another folder is running, but this server has bot chat off, so bots don't use it. Turn off stops it.	另一個資料夾中的 聊天程式正在執行，但本伺服器的 機器人聊天為關閉，因此機器人不會使用它。點選「關閉」會停止它。
+LocalizationTable.cs	ai.other.note	To set bot chat up here instead, press Turn off first: it stops the other chat program.	要在此處設定 機器人聊天，請先點選「關閉」：它會停止另一個 聊天程式。
+LocalizationTable.cs	ai.other.ask	A chat program from another folder already answers for the bots. Press Turn off first (it stops that program), then press this button again.	另一個資料夾中的 聊天程式已在代為應答。請先點選「關閉」（停止該程式），然後再點選本按鈕。
+LocalizationTable.cs	ai.run.starting	Starting with the server...	隨伺服器一起啟動...
+LocalizationTable.cs	ai.run.withserver	They start with the server.	它們隨伺服器一同啟動。
+LocalizationTable.cs	ai.run.nopython	The server runs, but the chat program is missing: press Check and turn on.	伺服器在執行，但 聊天程式缺失：請點選「檢查並開啟」。
+LocalizationTable.cs	ai.run.realmoff	The server setting is off: press Check and turn on.	伺服器設定為關閉：請點選「檢查並開啟」。
+LocalizationTable.cs	ai.download	Turning it on downloads what is missing: Ollama (about 1 GB, ollama.com), the model ({0} GB) and a small Python (about 11 MB, python.org). All free.	開啟時會下載缺失的部分：Ollama（約 1 GB，ollama.com）、模型（{0} GB）和一個小的 Python（約 11 MB，python.org）。全部免費。
+LocalizationTable.cs	ai.kept	The setting is kept: bot chat starts with the server until you turn it off.	設定已儲存：機器人聊天會隨伺服器啟動，直到你關閉它。
+LocalizationTable.cs	ai.local	Everything runs on this PC: nothing you say to bots is sent anywhere. Ollama runs only while the server runs.	一切都在這臺電腦上執行：你對機器人說的任何內容都不會傳送到任何其他地方。Ollama 只在伺服器執行期間執行。
+LocalizationTable.cs	ai.later	Note: {0} set these lines too and was read later; its lines are turned off now, a copy is kept as .bak.	注意：{0} 也設定了這些行且被更晚讀取；其行現已關閉，副本保留為 .bak。
+LocalizationTable.cs	ai.guide	Guide: what to ask bots, licences, by hand	指南：可以問機器人什麼、許可證、手動安裝
+LocalizationTable.cs	ai.step.check	Looking for Ollama...	正在查詢 Ollama...
+LocalizationTable.cs	ai.step.download	Downloading Ollama...	正在下載 Ollama...
+LocalizationTable.cs	ai.step.install	Installing Ollama (a minute or two)...	正在安裝 Ollama（一兩分鐘）...
+LocalizationTable.cs	ai.step.starting	Starting Ollama...	正在啟動 Ollama...
+LocalizationTable.cs	ai.step.model	Downloading the model {0}...	正在下載模型 {0}...
+LocalizationTable.cs	ai.step.python	Downloading Python for the chat program...	正在為 聊天程式下載 Python...
+LocalizationTable.cs	ai.step.verify	Checking the download...	正在驗證下載內容...
+LocalizationTable.cs	ai.step.saving	Saving the server setting...	正在儲存伺服器設定...
+LocalizationTable.cs	ai.step.remove	Removing {0}...	正在移除 {0}...
+LocalizationTable.cs	ai.mb	{0} of {1} MB	{1} MB 中的 {0} MB
+LocalizationTable.cs	ai.retry	Download stopped ({3}): trying again ({0} of {1}) in {2} s...	下載已停止（{3}）：{2} 秒後重試（{1} 中的第 {0} 次）...
+LocalizationTable.cs	ai.short	the connection closed at {0} of {1} MB	連線在 {1} MB 中的 {0} MB 處中斷
+LocalizationTable.cs	ai.err.signed	The downloaded Ollama installer is not signed by Ollama ({0}), so it was not run and was deleted. Press the button again, or install Ollama yourself from ollama.com.	下載的 Ollama 安裝程式未由 Ollama 簽名（{0}），因此未執行並已刪除。請再次點選該按鈕，或自行從 ollama.com 安裝 Ollama。
+LocalizationTable.cs	ai.err.unsigned	no valid signature	無有效簽名
+LocalizationTable.cs	ai.needrepack	This launcher is not in the WoW Forever folder, so it has no server here to set up. Open WoWForeverLauncher.exe in the main WoW Forever folder (the one with the repack folder) to turn bot chat on.	此啟動器不在 WoW Forever 資料夾中，因此這裡沒有可設定的伺服器。請在 WoW Forever 主資料夾（含 repack 資料夾的那個）中開啟 WoWForeverLauncher.exe，再開啟 機器人聊天。
+LocalizationTable.cs	ai.done.on	Bot chat is on: {0} ({1}).	機器人聊天已開啟：{0}（{1}）。
+LocalizationTable.cs	ai.done.off	Bot chat is off.	機器人聊天已關閉。
+LocalizationTable.cs	ai.done.removed	Bot chat is off and the models are removed. Ollama itself stays installed (Windows Settings, Apps removes it).	機器人聊天已關閉，模型已移除。Ollama 本身仍保持安裝（可在 Windows 設定 > 應用程式中解除安裝）。
+LocalizationTable.cs	ai.done.next	It takes effect when the server starts.	在伺服器啟動時生效。
+LocalizationTable.cs	ai.done.next.restart	It takes effect when the server restarts.	在伺服器重啟時生效。
+LocalizationTable.cs	ai.ask.restart	The server is running. Restart it now so the bots use this? Players in the game are disconnected for about a minute.	伺服器正在執行。現在重啟它以讓機器人使用本設定嗎？遊戲中的玩家會斷開連線約一分鐘。
+LocalizationTable.cs	ai.ask.remove	Turn bot chat off and remove the downloaded models and Python to free disk space?	關閉 機器人聊天並移除已下載的模型和 Python 以釋放磁碟空間嗎？
+LocalizationTable.cs	ai.ask.cancel	A bot chat download is running. Stop it and close? What is downloaded so far is kept.	機器人聊天下載正在進行。停止並關閉嗎？已下載的部分會保留。
+LocalizationTable.cs	ai.cancelled	Stopped. Press the button again to continue; finished downloads are kept.	已停止。可再次點選按鈕繼續；已完成的下載會保留。
+LocalizationTable.cs	ai.err.noserve	Ollama is installed but does not answer. Start Ollama from the Start menu and try again.	Ollama 已安裝但無回應。請從開始選單啟動 Ollama 後重試。
+LocalizationTable.cs	ai.err.install	Ollama's installer did not finish (code {0}). You can install it from ollama.com yourself, then press the button again.	Ollama 安裝程式未完成（程式碼 {0}）。你可以自行從 ollama.com 安裝，然後再次點選按鈕。
+LocalizationTable.cs	chat.err.pull	The model download failed: {0}	模型下載失敗：{0}
+LocalizationTable.cs	chat.retry	The connection broke off ({0}). Trying again in {1} s (try {2} of {3})...	連線已斷開（{0}）。{1} 秒後重試（第 {2} 次，共 {3} 次）...
+LocalizationTable.cs	chat.err.download	Ollama could not be downloaded: {0} Press the button again later; it carries on where it stopped.	無法下載 Ollama：{0} 請稍後再次點選按鈕；它會從中斷處繼續。
+LocalizationTable.cs	chat.err.short	the download stopped at {0} of {1} MB.	下載在 {1} MB 中的 {0} MB 處停止。
+LocalizationTable.cs	chat.ask.remove	Remove the downloaded llama3.2 models to free disk space? Bot chat is switched off too.	移除已下載的 llama3.2 模型以釋放磁碟空間嗎？機器人聊天也會一併關閉。
+LocalizationTable.cs	chat.ask.cancel	Stop now? What is downloaded so far is kept.	現在停止嗎？已下載的部分會保留。
+LocalizationTable.cs	ai.err.pull	The model {0} could not be downloaded: {1}. A newer Ollama may be needed (ollama.com).	無法下載模型 {0}：{1}。可能需要更新的 Ollama（ollama.com）。
+LocalizationTable.cs	ai.err.python	Python could not be set up ({0}). Check the internet connection and press the button again.	設定 Python 失敗（{0}）。請檢查網路連線後再次點選按鈕。
+LocalizationTable.cs	btn.host	Host for friends	好友聯機
+LocalizationTable.cs	btn.hostset	Host for friends...	好友聯機...
+LocalizationTable.cs	set.host.on	On: friends can join \"{0}\"	開：好友可加入「{0}」
+LocalizationTable.cs	host.start	Start the server on the Server tab: friends can join while it runs.	請在「伺服器」分頁啟動伺服器：執行期間好友即可加入。
+LocalizationTable.cs	set.host.off	Off: only this PC plays here	關：只有這臺電腦在此遊玩
+LocalizationTable.cs	set.host.needinstall	Finish the install (Install.cmd) to host	請先完成安裝（Install.cmd）再聯機
+LocalizationTable.cs	host.needinstall	Host for friends needs this PC's own server, and its install has not finished. Run Install.cmd in the main folder and let it finish; then Host for friends works here.	「好友聯機」需要這臺電腦自己的伺服器，而其安裝尚未完成。請執行主目錄中的 Install.cmd 並等待其完成；之後「好友聯機」即可使用。
+LocalizationTable.cs	host.needfiles	Host for friends needs the repack's files next to the launcher (repack\\HostForOthers.ps1 is missing). Open WoWForeverLauncher.exe from the main repack folder, or unpack the whole zip again.	「好友聯機」需要啟動器旁的 repack 檔案（缺少 repack\\HostForOthers.ps1）。請從 repack 主資料夾開啟 WoWForeverLauncher.exe，或重新解壓縮整個 zip。
+LocalizationTable.cs	info.code	Friends can join: Host for friends shows the code	好友可加入：在「好友聯機」中檢視加入碼
+LocalizationTable.cs	host.title	Host for friends (beta)	好友聯機（測試版）
+LocalizationTable.cs	host.state.off	Only this PC can play on your server	只有這臺電腦可以在你的伺服器上游玩
+LocalizationTable.cs	host.state.on	Friends can join \"{0}\"	好友可加入「{0}」
+LocalizationTable.cs	host.name	My server name (your friends see it in their launcher)	我的伺服器名稱（好友會在他們的啟動器中看到）
+LocalizationTable.cs	host.name.note	Change it any time; the code changes with it.	可隨時修改；加入碼會隨之改變。
+LocalizationTable.cs	host.what	Turn this on and your launcher makes a join code. Send the code to a friend: they paste it into Join a friend in their launcher and are on your server, no files or settings to swap. Off puts everything back.	開啟後，你的啟動器會生成一個加入碼。把碼發給好友：他們貼上到啟動器的「加入好友」中即可進入你的伺服器，無需交換任何檔案或設定。關閉後一切恢復原狀。
+LocalizationTable.cs	host.code	Join code: send it to your friends (Discord, a message)	加入碼：把它發給好友（Discord、簡訊均可）
+LocalizationTable.cs	host.copy	Copy	複製
+LocalizationTable.cs	host.copied	The code is copied. Paste it into a message to your friend.	碼已複製。把它貼上到發給好友的訊息中。
+LocalizationTable.cs	host.where	Internet address {0}, home network {1}	網際網路地址 {0}，家庭網路 {1}
+LocalizationTable.cs	host.on	Turn on	開啟
+LocalizationTable.cs	host.off	Turn off	關閉
+LocalizationTable.cs	host.safety	Friends get only the game ports of this PC (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. The code holds your internet address: give it only to people you trust.	好友只能存取這臺電腦的遊戲連接埠（1119、8081、8085）；資料庫保持關閉，你的憑證私密金鑰絕不會離開這臺電腦。加入碼中含你的網際網路地址：只把它交給信任的人。
+LocalizationTable.cs	host.accounts	Each friend needs an account on your server: Server tab, Create account. Give the code only to people you trust.	每位好友都需要在你的伺服器上擁有帳號：在「伺服器」分頁中「建立帳號」。加入碼只交給信任的人。
+LocalizationTable.cs	host.ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet: in Windows Firewall, and in your router when it allows that. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	允許好友加入本伺服器嗎？\n\n這臺電腦的登入和世界連接埠（TCP 1119、8081、8085）將向網際網路開放：在 Windows 防火牆中開放，若路由器允許也會在其上開放。資料庫保持關閉。Windows 會詢問一次權限。\n\n加入碼只交給信任的人。可隨時在此關閉。
+LocalizationTable.cs	host.step.script	Setting up the server for friends (Windows asks for permission)...	正在為好友配置伺服器（Windows 會詢問權限）...
+LocalizationTable.cs	host.step.router	Asking your router to open the ports...	正在請求路由器開放連接埠...
+LocalizationTable.cs	host.step.address	Checking your internet address...	正在檢查你的網際網路地址...
+LocalizationTable.cs	host.done.on	Done: send the code to your friends	完成：把碼發給好友
+LocalizationTable.cs	host.done.off	Done: only this PC can play on the server again. The ports are closed again.	完成：只有這臺電腦可以在伺服器上游玩了。連接埠已重新關閉。
+LocalizationTable.cs	host.failed	That did not work	操作未成功
+LocalizationTable.cs	host.err.script	The setup stopped: {0}	配置已停止：{0}
+LocalizationTable.cs	host.err.nocode	No code could be made: the internet address or certs\\ca.pem is missing.	無法生成加入碼：缺少網際網路地址或 certs\\ca.pem。
+LocalizationTable.cs	host.router.ok	Your router opened the ports by itself. Friends on the internet and in your home network can join.	你的路由器已自行開放連接埠。網際網路和家庭網路中的好友均可加入。
+LocalizationTable.cs	host.router.manual	Your router did not open the ports by itself. Friends in your home network can join now; for friends on the internet forward TCP 1119, 8081 and 8085 to {0} in your router (Port forwarding / Virtual server).	你的路由器未能自行開放連接埠。家庭網路中的好友現在可以加入；要讓網際網路中的好友加入，請在路由器中把 TCP 1119、8081、8085 連接埠轉發到 {0}（連接埠轉發 / 虛擬伺服器）。
+LocalizationTable.cs	host.cgnat	Your internet provider shares one internet address between many homes (CGNAT), so friends on the internet cannot reach this PC. Friends in your home network can join. For others: Turn off, Turn on again and pick Radmin VPN / ZeroTier.	你的電信業者讓多個家庭共用一個網際網路地址（CGNAT），因此網際網路中的好友無法存取這臺電腦。家庭網路中的好友可以加入。若需其他好友：點選「關閉」，再「開啟」並選擇 Radmin VPN / ZeroTier。
+LocalizationTable.cs	host.newaddress	Your internet address changed since last time, so the code changed too. Send your friends the new one.	你的網際網路地址與上次不同，加入碼也隨之改變。請把新碼發給好友。
+LocalizationTable.cs	host.restart	The server restarts when you close this window, so it uses the new settings.	關閉此視窗時伺服器會重啟，以應用新設定。
+LocalizationTable.cs	host.ask.way	How do you want friends to reach your server?\n\nYes: Cloudflare tunnel (recommended). Nothing to set up in your router; a new code each time you turn it on.\n\nNo: port forwarding. Your router has to forward TCP 1119, 8081 and 8085 to this PC.\n\nCancel: do nothing.	你希望好友如何連線到你的伺服器？\n\n是：Cloudflare 隧道（推薦）。無需在路由器中做任何設定；每次開啟都會生成新碼。\n\n否：連接埠轉發。需要你的路由器把 TCP 1119、8081、8085 轉發到這臺電腦。\n\n取消：不做任何更改。
+LocalizationTable.cs	host.ask.way.tunnelonly	Friends will reach your server through a Cloudflare tunnel (nothing to set up in your router; a new code each time you turn it on).\n\nPress OK to continue.	好友將透過 Cloudflare 隧道連線到你的伺服器（無需在路由器中設定；每次開啟都會生成新碼）。\n\n點選「確定」繼續。
+LocalizationTable.cs	host.what.all	Turn this on and your launcher makes one join code for every way in: your home network, Radmin VPN / ZeroTier when it is on, your internet address (the router ports) and a Cloudflare tunnel as a backup. Your friend pastes the code into Join a friend; their launcher uses the first way that gets through.	開啟後，你的啟動器會為所有連線方式生成一個統一的加入碼：你的家庭網路、開啟狀態下的 Radmin VPN / ZeroTier、你的網際網路地址（路由器連接埠），以及作為備用的 Cloudflare 隧道。好友把碼貼上到「加入好友」；他們的啟動器會使用第一個能連通的方式。
+LocalizationTable.cs	host.ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened: in Windows Firewall, and in your router when it allows that. A Cloudflare tunnel is opened too, as a backup. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	允許好友加入本伺服器嗎？\n\n這臺電腦的登入和世界連接埠（TCP 1119、8081、8085）將開放：在 Windows 防火牆中開放，若路由器允許也會在其上開放。同時還會開啟一條 Cloudflare 隧道作為備用。資料庫保持關閉。Windows 會詢問一次權限。\n\n加入碼只交給信任的人。可隨時在此關閉。
+LocalizationTable.cs	host.all.router.ok	Router: ports opened.	路由器：連接埠已開放。
+LocalizationTable.cs	host.all.router.manual	Router: ports not opened by itself (forward TCP 1119, 8081, 8085 to {0} for the direct way).	路由器：連接埠未能自行開放（如需直連，請把 TCP 1119、8081、8085 轉發到 {0}）。
+LocalizationTable.cs	host.all.cgnat	Your provider shares one internet address (CGNAT): no direct way from the internet.	你的電信業者共用一個網際網路地址（CGNAT）：無法從網際網路直連。
+LocalizationTable.cs	host.all.vpn	{0}: on, friends in your network get in through it.	{0}：已開啟，你網路中的好友可透過它進入。
+LocalizationTable.cs	host.all.novpn	Friends in Russia who cannot get in: both install Radmin VPN, join one network, then Turn off and on here.	無法進入的俄羅斯好友：雙方都安裝 Radmin VPN，加入同一網路，然後在此關閉再開啟。
+LocalizationTable.cs	host.all.tunnel.no	Cloudflare backup: off ({0}).	Cloudflare 備用：已關閉（{0}）。
+LocalizationTable.cs	host.all.blocked	cannot be reached from here	從此處無法存取
+LocalizationTable.cs	host.where.cf	Cloudflare backup	Cloudflare 備用
+LocalizationTable.cs	join.err.allways	No way to {0} got through: {1}\n\nIf you are in Russia (or behind a strict network): you and your friend both install Radmin VPN (free, radmin-vpn.com) and join the same network. Your friend turns hosting off and on and sends you the new code.	沒有任何方式能連通 {0}：{1}\n\n如果你在俄羅斯（或網路受限）：你和好友都安裝 Radmin VPN（免費，radmin-vpn.com）並加入同一網路。讓好友關閉再開啟聯機，然後把新碼發給你。
+LocalizationTable.cs	host.vpn.none	No Radmin VPN, ZeroTier, Tailscale or Hamachi network is on on this PC.\n\nInstall Radmin VPN (free, radmin-vpn.com), create a network, give your friends its name and password, and wait until it says you are connected. Then press Turn on again.	這臺電腦上未開啟任何 Radmin VPN、ZeroTier、Tailscale 或 Hamachi 網路。\n\n請安裝 Radmin VPN（免費，radmin-vpn.com），建立一個網路，把名稱和密碼發給好友，並等待其顯示已連線。然後再點選一次「開啟」。
+LocalizationTable.cs	host.vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) are allowed in Windows Firewall (Windows asks for permission once); the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	允許好友透過 {0} 加入本伺服器嗎？\n\n好友可在 {0} 中透過 {1} 存取這臺電腦。Windows 防火牆已放行登入和世界連接埠（TCP 1119、8081、8085）（Windows 會詢問一次權限）；資料庫保持關閉。你的路由器無需任何更改。\n\n你的好友必須加入同一個 {0} 網路。
+LocalizationTable.cs	host.vpn.ok	Friends in your {0} network can join now with the code.	你所在 {0} 網路中的好友現在可以用加入碼加入了。
+LocalizationTable.cs	host.where.vpn	Shared network address {0}, home network {1}	共享網路地址 {0}，家庭網路 {1}
+LocalizationTable.cs	host.what.vpn	Turn this on and your launcher makes a join code with this PC's Radmin VPN / ZeroTier address. Friends in the same network paste it into Join a friend and are on your server. No router setup and no Cloudflare.	開啟後，你的啟動器會用這臺電腦的 Radmin VPN / ZeroTier 地址生成加入碼。同一網路中的好友把它貼上到「加入好友」即可進入你的伺服器。無需設定路由器，也無需 Cloudflare。
+LocalizationTable.cs	host.safety.vpn	Only people in your Radmin VPN / ZeroTier network can reach the game ports (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. Give the code only to people you trust.	只有你的 Radmin VPN / ZeroTier 網路中的人才能存取遊戲連接埠（1119、8081、8085）；資料庫保持關閉，你的憑證私密金鑰絕不會離開這臺電腦。加入碼只交給信任的人。
+LocalizationTable.cs	host.mode.direct	Port forwarding	連接埠轉發
+LocalizationTable.cs	host.mode.note	Port forwarding: for a router that forwards TCP 1119, 8081 and 8085 to this PC. Press it again for the tunnel (no router setup).	連接埠轉發：適用於能把 TCP 1119、8081、8085 轉發到這臺電腦的路由器。再次點選可切換到隧道（無需設定路由器）。
+LocalizationTable.cs	tunnel.what	Turn this on and your launcher opens a tunnel through Cloudflare and makes a join code. Send the code to a friend: they paste it into Join a friend and are on your server. Nothing to set up in your router.	開啟後，你的啟動器會透過 Cloudflare 開啟一條隧道並生成加入碼。把碼發給好友：他們貼上到「加入好友」即可進入你的伺服器。無需在路由器中做任何設定。
+LocalizationTable.cs	tunnel.safety	The tunnel goes out from this PC to Cloudflare, so no port is opened in your router or firewall and your home address is not in the code. Friends reach only the game ports; the database stays closed.	隧道從這臺電腦向外連到 Cloudflare，因此你的路由器或防火牆不會開放任何連接埠，你的家庭地址也不會出現在碼中。好友只能存取遊戲連接埠；資料庫保持關閉。
+LocalizationTable.cs	tunnel.ask.on	Let friends join this server?\n\nYour launcher starts Cloudflare's free tunnel program (cloudflared, downloaded once, about 55 MB). It connects out to Cloudflare, so your router and firewall stay closed. It runs only while hosting is on.\n\nThe code changes each time you turn this on. Only give it to people you trust.	允許好友加入本伺服器嗎？\n\n你的啟動器會啟動 Cloudflare 的免費隧道程式（cloudflared，僅需下載一次，約 55 MB）。它向外連線 Cloudflare，因此你的路由器和防火牆保持關閉。僅在開啟聯機期間執行。\n\n每次開啟碼都會變化。只把它交給信任的人。
+LocalizationTable.cs	tunnel.step.download	Downloading the tunnel program (once, about 55 MB): {0}%	正在下載隧道程式（僅一次，約 55 MB）：{0}%
+LocalizationTable.cs	tunnel.step.open	Opening the tunnel...	正在開啟隧道...
+LocalizationTable.cs	tunnel.step.close	Closing the tunnel...	正在關閉隧道...
+LocalizationTable.cs	tunnel.ok	The tunnel is open. Friends anywhere can join while this PC and the server run.	隧道已開啟。只要這臺電腦和伺服器在執行，任何地方的好友都可以加入。
+LocalizationTable.cs	tunnel.done.off	Done: the tunnel is closed and only this PC can play on the server again.	完成：隧道已關閉，只有這臺電腦可以在伺服器上游玩了。
+LocalizationTable.cs	tunnel.where	Through Cloudflare: {0} (your home address stays hidden)	經由 Cloudflare：{0}（你的家庭地址保持隱藏）
+LocalizationTable.cs	tunnel.newcode	The tunnel had to reconnect and got a new name, so the code changed. Send your friends the new one.	隧道被迫重新連線並獲得新名稱，因此碼已改變。請把新碼發給好友。
+LocalizationTable.cs	tunnel.err.ended	The tunnel closed by itself. Press Turn on to open a new one.	隧道已自行關閉。點選「開啟」重新開啟。
+LocalizationTable.cs	tunnel.err.download	The tunnel program could not be downloaded ({0}). Check your internet connection and try again.	無法下載隧道程式（{0}）。請檢查網路連線後重試。
+LocalizationTable.cs	tunnel.err.gaveup	Cloudflare did not keep the tunnel open after several tries. Try again later, or use Port forwarding.	Cloudflare 在多次嘗試後未能維持隧道。請稍後重試，或使用「連接埠轉發」。
+LocalizationTable.cs	tunnel.step.check	Checking that Cloudflare can be reached...	正在檢查能否連線 Cloudflare...
+LocalizationTable.cs	tunnel.err.blocked	Cloudflare tunnels cannot be reached from your network (it may be blocked where you are). Pick Shared VPN (Radmin VPN / ZeroTier) or Port forwarding under Connection instead.	你的網路無法存取 Cloudflare 隧道（可能被所在地遮蔽）。請在「連線方式」下改選「共享 VPN（Radmin VPN / ZeroTier）」或「連接埠轉發」。
+LocalizationTable.cs	tunnel.err.noname	Cloudflare gave no tunnel name within a minute. Check your internet connection and try again.	Cloudflare 在一分鐘內未返回隧道名稱。請檢查網路連線後重試。
+LocalizationTable.cs	host.pick.title	Connection: how friends reach your server	連線方式：好友如何連線到你的伺服器
+LocalizationTable.cs	host.pick.auto	Automatic	自動
+LocalizationTable.cs	host.pick.tunnel	Cloudflare tunnel	Cloudflare 隧道
+LocalizationTable.cs	host.pick.direct	Port forwarding	連接埠轉發
+LocalizationTable.cs	host.pick.vpn	Shared VPN	共享 VPN
+LocalizationTable.cs	host.pick.auto.note	Every way at once in one code: home network, your internet address (the router opens the ports by itself when it can), Radmin VPN / ZeroTier when it is on, and a Cloudflare tunnel. Your friend's launcher uses the first one that gets through.	所有方式合併為一個碼：家庭網路、你的網際網路地址（路由器能自行開放連接埠時會自動開放）、開啟狀態下的 Radmin VPN / ZeroTier，以及一條 Cloudflare 隧道。好友的啟動器會使用第一個能連通的方式。
+LocalizationTable.cs	host.pick.noserver	Automatic, Port forwarding and Shared VPN need this PC's server folder (the one with bnetserver.conf): set it under Settings... > Folders. The Cloudflare tunnel works without it.	「自動」「連接埠轉發」和「共享 VPN」需要這臺電腦的伺服器資料夾（含 bnetserver.conf 的那個）：請在「設定... > 資料夾」中指定。Cloudflare 隧道則不需要。
+LocalizationTable.cs	host.pick.tunnel.note	Nothing to set up: no router, no firewall rule. Cloudflare gives a new address each time you turn it on. Needs Cloudflare's port 7844 open on your network; slow or blocked in some countries.	無需任何設定：不用配置路由器，也不用新增防火牆規則。每次開啟 Cloudflare 都會給出新地址。需要你的網路放行 Cloudflare 的 7844 連接埠；在部分國家速度較慢或被遮蔽。
+LocalizationTable.cs	host.pick.direct.note	Friends connect straight to your internet address. The router opens TCP 1119, 8081 and 8085 by itself (UPnP) or you forward them to this PC. Fastest; needs a real internet address (no CGNAT).	好友直接連線到你的網際網路地址。路由器可透過 UPnP 自行開放 TCP 1119、8081、8085，或由你手動轉發到這臺電腦。速度最快；需要真實的網際網路地址（非 CGNAT）。
+LocalizationTable.cs	host.pick.vpn.note	You and your friends join the same network in Radmin VPN, ZeroTier, Tailscale or Hamachi first. No router, no Cloudflare: works where Cloudflare is blocked.	你和好友先在 Radmin VPN、ZeroTier、Tailscale 或 Hamachi 中加入同一網路。無需路由器和 Cloudflare：在 Cloudflare 被遮蔽的網路中也能使用。
+LocalizationTable.cs	host.all.edge	Cloudflare's tunnel port 7844 is blocked on this network	本網路遮蔽了 Cloudflare 的隧道連接埠 7844
+LocalizationTable.cs	tunnel.err.edge	This network blocks Cloudflare's tunnel port 7844 (a firewall, antivirus, VPN or your provider), so the tunnel cannot open. Pick Port forwarding or Shared VPN under Connection, or allow cloudflared through the firewall.	本網路遮蔽了 Cloudflare 的隧道連接埠 7844（防火牆、防毒軟體、VPN 或電信業者所致），因此無法開啟隧道。請在「連線方式」下改選「連接埠轉發」或「共享 VPN」，或在防火牆中放行 cloudflared。
+LocalizationTable.cs	tunnel.wait.name	Opening the tunnel: asking Cloudflare for an address ({0} s)...	正在開啟隧道：向 Cloudflare 請求地址（{0} 秒）...
+LocalizationTable.cs	tunnel.wait.edge	Opening the tunnel: address received, connecting to Cloudflare ({0} s)...	正在開啟隧道：已獲取地址，正在連線 Cloudflare（{0} 秒）...
+LocalizationTable.cs	tunnel.wait.http2	Opening the tunnel: trying again over TCP ({0} s)...	正在開啟隧道：改用 TCP 重試（{0} 秒）...
+LocalizationTable.cs	tunnel.err.why	The tunnel did not open: {0} (details: {1}). Pick another way under Connection, or try again.	隧道未能開啟：{0}（詳情：{1}）。請在「連線方式」下改選其他方式，或重試。
+LocalizationTable.cs	tunnel.err.port	Port {0} on this PC is already in use, so your friend's server cannot be reached through it. Close the program that uses it.	這臺電腦的連接埠 {0} 已被佔用，因此無法透過它存取你好友的伺服器。請關閉佔用該連接埠的程式。
+LocalizationTable.cs	tunnel.err.portby	Port {0} on this PC is already used by {1}, so your friend's server cannot be reached through it. Close {1} (or stop it in Task Manager, Details tab) and press Play again.	這臺電腦的連接埠 {0} 已被 {1} 佔用，因此無法透過它存取你好友的伺服器。請關閉 {1}（或在工作管理員的「詳細資訊」頁中結束它），然後再次點選 PLAY。
+LocalizationTable.cs	tunnel.err.portreserved	Windows keeps port {0} for itself right now (Hyper-V, WSL or Docker reserve ports, and that can change after a restart or a Windows update), so no program can use it. Fix: right-click Start, open Terminal (Admin) and run these two lines: net stop winnat   then   net start winnat. Then press Play again.	Windows 當前為自身保留了連接埠 {0}（Hyper-V、WSL 或 Docker 會保留連接埠，重啟或 Windows 更新後可能變化），因此沒有程式可以使用它。解決方法：右鍵點選「開始」，開啟「終端（管理員）」，依次執行這兩行：net stop winnat   然後   net start winnat。然後再點選 PLAY。
+LocalizationTable.cs	tunnel.err.noanswer	{0}'s tunnel does not answer. Is hosting still on? The code changes each time your friend turns hosting on: ask for the current one.	{0} 的隧道無回應。聯機還開著嗎？好友每次開啟聯機碼都會變化：請索取當前的碼。
+LocalizationTable.cs	tunnel.err.serveroff	{0}'s tunnel is open but their server is not running. Ask them to start it.	{0} 的隧道是開著的，但他們的伺服器沒有執行。請讓他們啟動伺服器。
+LocalizationTable.cs	tunnel.err.ports	{0}'s server runs only in part: port {1} does not answer yet. Wait a minute and press Join again.	{0} 的伺服器只執行了一部分：連接埠 {1} 尚無回應。請稍等一分鐘再點選「加入」。
+LocalizationTable.cs	tunnel.ask.stopown	Your own server uses the same game ports as the way to \"{0}\". Stop your own server and play on \"{0}\"?	你自己的伺服器與通往「{0}」的連線使用相同的遊戲連接埠。停止你自己的伺服器並遊玩「{0}」嗎？
+LocalizationTable.cs	start.title	Welcome	歡迎
+LocalizationTable.cs	start.head	How do you want to play?	你想如何遊玩？
+LocalizationTable.cs	start.install	Install the repack	安裝整合包
+LocalizationTable.cs	start.install.what	Your own server with bots on this PC. Sets up the server and reads the maps from your WoW Forever client (20 to 40 minutes, Windows asks for permission once).	在這臺電腦上搭建帶機器人的自有伺服器。會配置伺服器並從你的 WoW Forever 客戶端讀取地圖（20 到 40 分鐘，Windows 會詢問一次權限）。
+LocalizationTable.cs	start.install.download	Your own server with bots on this PC. This download is the launcher only: the button opens the download page of the full repack.	在這臺電腦上搭建帶機器人的自有伺服器。此下載僅為啟動器：按鈕會開啟完整整合包的下載頁面。
+LocalizationTable.cs	start.join	Join a friend's server	加入好友的伺服器
+LocalizationTable.cs	start.join.what	Nothing is installed. Paste the join code your friend sent you and play on their server.	無需安裝任何內容。貼上好友發給你的加入碼，即可在其伺服器上游玩。
+LocalizationTable.cs	start.own	Use my own server	使用我自己的伺服器
+LocalizationTable.cs	start.own.what	Nothing is installed. For a server you built and run yourself, on this PC or another one: the launcher only connects your game to it.	無需安裝任何內容。用於你自己搭建並執行的伺服器，無論在這臺電腦還是其他電腦：啟動器只負責把你的遊戲連線過去。
+LocalizationTable.cs	start.own.next	\"This PC (own server)\" is picked for a server on this PC. For a server on another PC press Add... on the Server tab.\n\nThe game checks your server's certificate: trust your server's ca.pem once on this PC (repack\\JOIN-A-FRIEND.md in the source, step 1). Start your server yourself, then press PLAY NOW.	對於這臺電腦上的伺服器，已選擇「這臺電腦（自有伺服器）」。若伺服器在其他電腦上，請在「伺服器」分頁中點選「新增...」。\n\n遊戲會驗證你伺服器的憑證：請先在這臺電腦信任你伺服器的 ca.pem（原始碼中的 repack\\JOIN-A-FRIEND.md，第 1 步）。自行啟動伺服器後，再點選「立即進入遊戲」。
+LocalizationTable.cs	start.own.start	This launcher connects to a server you run yourself, so it does not start one. Start your worldserver and bnetserver, then press PLAY NOW.	此啟動器連線的是你自己執行的伺服器，因此它不會代為啟動。請先啟動你的 worldserver 和 bnetserver，再點選「立即進入遊戲」。
+LocalizationTable.cs	start.join.start	This launcher only joins friends' servers, so there is no server here to start.	此啟動器只加入好友的伺服器，因此這裡沒有可啟動的伺服器。
+LocalizationTable.cs	start.getrepack	For your own server with bots, download the full repack. Open its download page now?	要搭建帶機器人的自有伺服器，請下載完整整合包。現在開啟其下載頁面嗎？
+LocalizationTable.cs	start.askinstall	Install the repack now? It sets up your own server with bots on this PC (20 to 40 minutes, Windows asks for permission once).	現在安裝整合包嗎？它會在這臺電腦上為你搭建帶機器人的自有伺服器（20 到 40 分鐘，Windows 會詢問一次權限）。
+LocalizationTable.cs	moved.status	This folder was moved (it was installed in {0}). Please run Install.cmd once.	此資料夾已被移動（原安裝於 {0}）。請執行一次 Install.cmd。
+LocalizationTable.cs	moved.ask	This folder was moved. It was installed in {0} and is now in {1}.\n\nPlease run Install.cmd once in this folder. It keeps your characters and bots, and puts the new place into the server settings, the shortcuts and the certificate the game checks. Until then the server does not start.\n\nRun it now? (Windows asks for permission once.)	此資料夾已被移動。它原安裝在 {0}，現在位於 {1}。\n\n請在此資料夾中執行一次 Install.cmd。它會保留你的角色和機器人，並把新位置寫入伺服器設定、捷徑以及遊戲驗證的憑證。在此之前伺服器無法啟動。\n\n現在執行嗎？（Windows 會詢問一次權限。）
+LocalizationTable.cs	join.title	Join a friend	加入好友
+LocalizationTable.cs	join.head	Paste your friend's join code	貼上好友的加入碼
+LocalizationTable.cs	join.what	Your friend's launcher shows the code under Settings, Host for friends. It finds their server and sets up everything here.	好友的啟動器在「設定 > 好友聯機」下會顯示該碼。它會找到他們的伺服器並在此完成所有配置。
+LocalizationTable.cs	join.go	Join	加入
+LocalizationTable.cs	join.play	Done	完成
+LocalizationTable.cs	join.manual	Type the details by hand...	手動輸入詳細資訊...
+LocalizationTable.cs	join.safety	Your friend's server certificate is checked against the code and trusted only for names under actual.battle.net, so it cannot vouch for any other website. Removing the server later removes the certificate too.	你好友伺服器的憑證會與加入碼進行核對，且只被信任用於 actual.battle.net 下的名稱，因此它無法為其他任何網站背書。之後移除該伺服器時，憑證也會一併移除。
+LocalizationTable.cs	join.nogame	Your WoW Forever game was not found on this PC. Close this window, open Settings and press Browse... to choose the game folder (the one with _forever_ in it), then press PLAY NOW. Log in with the account your friend made for you.	這臺電腦上未找到你的 WoW Forever 遊戲。請關閉此視窗，開啟「設定」並點選「瀏覽...」選擇遊戲資料夾（含 _forever_ 的那個），然後點選「立即進入遊戲」。用好友為你建立的帳號登入。
+LocalizationTable.cs	join.account	Log in with the account your friend made for you on their server. Press PLAY NOW with the server picked on the right.	請用好友在其伺服器上為你建立的帳號登入。在右側選好伺服器後點選「立即進入遊戲」。
+LocalizationTable.cs	join.step.find	Looking for {0}...	正在查詢 {0}...
+LocalizationTable.cs	join.step.ports	Checking the game ports...	正在檢查遊戲連接埠...
+LocalizationTable.cs	join.step.trust	Trusting your friend's certificate (Windows asks for permission)...	正在信任你好友的憑證（Windows 會詢問權限）...
+LocalizationTable.cs	join.done	\"{0}\" is added and picked	已新增並選中「{0}」
+LocalizationTable.cs	join.failed	Could not join	加入失敗
+LocalizationTable.cs	join.err.code	That is not a join code. It starts with WFB- and comes from your friend's launcher (Settings, Host for friends).	這不是加入碼。它以 WFB- 開頭，來自你好友的啟動器（設定 > 好友聯機）。
+LocalizationTable.cs	join.err.address	That looks like an address, not a join code. Use Type the details by hand for an address.	這看起來是地址而不是加入碼。要填地址請使用「手動輸入詳細資訊」。
+LocalizationTable.cs	join.err.noanswer	{0} does not answer at {1}. Is their server running and hosting turned on? If they are not in your home network, their router must forward TCP 1119, 8081 and 8085 to their PC.	{0} 在 {1} 無回應。他們的伺服器是否在執行、聯機是否已開啟？如果你不在他們的家庭網路中，他們的路由器必須把 TCP 1119、8081、8085 轉發到他們的電腦。
+LocalizationTable.cs	join.err.ports	The login answers but port {0} does not: your friend's firewall or router lets only part of the game in.	登入有回應，但連接埠 {0} 沒有：你好友的防火牆或路由器只放行了部分遊戲流量。
+LocalizationTable.cs	join.err.cert	Your friend's server certificate was not accepted: {0}	你好友伺服器的憑證未被接受：{0}
+LocalizationTable.cs	join.err.nochain	the server sent no certificate authority	伺服器未傳送憑證核發機構
+LocalizationTable.cs	join.err.otherca	it is not the one in the code (an old code, or another server at that address)	它與碼中的憑證不一致（舊的碼，或該地址上的另一個伺服器）
+LocalizationTable.cs	join.err.badcert	it could not be read	無法讀取它
+LocalizationTable.cs	join.err.notca	it is not a certificate authority	它不是憑證核發機構
+LocalizationTable.cs	join.err.unlimited	it is not limited to actual.battle.net, so it is never trusted	它未限定於 actual.battle.net，因此永遠不會被信任
+LocalizationTable.cs	join.err.notsigned	the server certificate is not signed by it	伺服器憑證未由它簽發
+LocalizationTable.cs	join.err.leafname	the server's name is not under actual.battle.net	伺服器的名稱不在 actual.battle.net 下
+LocalizationTable.cs	join.err.declined	The certificate was not trusted, so the game could not log in. Press Join to ask again.	憑證未被信任，因此遊戲無法登入。點選「加入」可再次詢問。
+LocalizationTable.cs	join.err.trust	Windows did not add the certificate (permission refused?). Press Join to try again.	Windows 未新增該憑證（拒絕了權限？）。點選「加入」重試。
+LocalizationTable.cs	join.ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nWindows asks for permission once.	信任伺服器「{0}」嗎？\n\n它的憑證就是你好友給的碼中的那張（指紋 {1}）。它只能為 actual.battle.net 下的名稱背書，絕不能為其他網站背書。\n\nWindows 會詢問一次權限。
+LocalizationTable.cs	add.ca.ask	Trust the certificate of \"{0}\" on this PC?\n\nThe game checks the server's certificate and drops the connection when this PC does not trust it. This one came from the server's login port (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nSay yes only for a server you know (your own on another PC, or a friend's). Windows asks for permission once.	在這臺電腦上信任「{0}」的憑證嗎？\n\n遊戲會驗證伺服器憑證，若這臺電腦不信任它就會斷開連線。此憑證來自伺服器的登入連接埠（指紋 {1}）。它只能為 actual.battle.net 下的名稱背書，絕不能為其他網站背書。\n\n請只為你認識的伺服器選擇「是」（你自己在其他電腦上的，或好友的）。Windows 會詢問一次權限。
+LocalizationTable.cs	add.ca.noanswer	The server was added, but its certificate could not be read: {0} port {1} did not answer ({2}).\n\nThe game checks that certificate. On the server PC, Host for friends must be on (or Host-For-Others.cmd run) so other PCs can reach it. Then remove this entry and add it again, or trust the server's certs\\ca.pem on this PC by hand. Easiest: ask your friend for a join code and use Join a friend.	伺服器已新增，但無法讀取其憑證：{0} 連接埠 {1} 無回應（{2}）。\n\n遊戲會驗證該憑證。在伺服器電腦上必須開啟「好友聯機」（或執行 Host-For-Others.cmd），其他電腦才能存取它。然後刪除此條目並重新新增，或在這臺電腦手動信任伺服器的 certs\\ca.pem。最簡單的方式：向好友索取加入碼並使用「加入好友」。
+LocalizationTable.cs	add.ca.bad	The server was added, but its certificate is not one the launcher trusts for you: {1}\n\nIf \"{0}\" is your own server, trust its certs\\ca.pem on this PC by hand.	伺服器已新增，但其憑證不是啟動器為你信任的那張：{1}\n\n如果「{0}」是你自己的伺服器，請在這臺電腦手動信任它的 certs\\ca.pem。
+LocalizationTable.cs	add.ca.portal	The server's certificate is for {0}, but the portal name you entered is {1}: the game will refuse it. Remove this entry and add it again with {0}.	伺服器的憑證是為 {0} 簽發的，而你輸入的門戶名稱是 {1}：遊戲會拒絕它。請刪除此條目並改用 {0} 重新新增。
+LocalizationTable.cs	add.ca.trustfail	Windows did not add the certificate (permission refused?). Remove this entry and add it again to retry.	Windows 未新增該憑證（拒絕了權限？）。刪除此條目並重新新增即可重試。
+LocalizationTable.cs	btn.gamesettings	Game settings...	遊戲設定...
+LocalizationTable.cs	game.title	Game settings	遊戲設定
+LocalizationTable.cs	game.what	1 = normal, 2 = double, 0.5 = half. Saved in your own settings file, which updates never change.	1 = 正常，2 = 雙倍，0.5 = 一半。儲存在你自己的設定檔案中，更新永遠不會改動它。
+LocalizationTable.cs	game.xp	Experience	經驗
+LocalizationTable.cs	game.drops	Item drop chance	物品掉落機率
+LocalizationTable.cs	game.gold	Gold from mobs	怪物掉落金幣
+LocalizationTable.cs	game.rep	Reputation	聲望
+LocalizationTable.cs	game.honor	Honor	榮譽
+LocalizationTable.cs	game.discovery	Recipe discovery chance	配方領悟機率
+LocalizationTable.cs	game.skill	Skill-ups	技能提升
+LocalizationTable.cs	game.skill.normal	Normal	正常
+LocalizationTable.cs	game.skill.easy	Easy	容易
+LocalizationTable.cs	game.skill.veryeasy	Very easy	非常容易
+LocalizationTable.cs	game.skill.own	Own ({0})	自定義（{0}）
+LocalizationTable.cs	game.mining	Times a mining vein can be mined	礦脈可開採次數
+LocalizationTable.cs	game.deposit	Auction deposit (0 = free)	拍賣押金（0 = 免費）
+LocalizationTable.cs	game.cut	Auction house cut (0 = none)	拍賣場抽成（0 = 不抽）
+LocalizationTable.cs	game.auctiontime	Auction length	拍賣時長
+LocalizationTable.cs	game.mail	Mail with items or gold arrives at once	帶物品或金幣的郵件立即送達
+LocalizationTable.cs	game.mixed	(mixed)	（混合）
+LocalizationTable.cs	game.save	Save	儲存
+LocalizationTable.cs	game.standard	Standard values	標準值
+LocalizationTable.cs	game.standard.note	Standard values filled in. Press Save to keep them.	已填入標準值。點選「儲存」以保留它們。
+LocalizationTable.cs	game.bad	{0}: type a number from {1} to {2}.	{0}：請輸入 {1} 到 {2} 之間的數字。
+LocalizationTable.cs	game.nothing	Nothing changed.	沒有改動。
+LocalizationTable.cs	game.saved	Saved in {0}. A running server restarts when you close the Bots window.	已儲存到 {0}。關閉「機器人」視窗時，正在執行的伺服器會重啟。
+LocalizationTable.cs	game.restart	A change takes effect when the server restarts (done for you when you close the Bots window).	改動將在伺服器重啟時生效（關閉「機器人」視窗時會自動完成）。
+LocalizationTable.cs	update.failed	The launcher could not update itself: {0}	啟動器無法更新自身：{0}
+LocalizationTable.cs	update.ask.self	Update the launcher to version {0} now? It downloads the new program, checks its signature, replaces itself and opens again.	現在把啟動器更新到版本 {0} 嗎？它會下載新程式、驗證其簽名、替換自身並重新開啟。
+BotStrings.cs	ai.log	Log	日誌
+BotStrings.cs	ai.logback	Back	返回
+BotStrings.cs	ai.stop	Stop	停止
+BotStrings.cs	ai.nolog	(nothing in the log yet)	（日誌暫無內容）
+BotStrings.cs	ai.model	Model:	模型：
+BotStrings.cs	ai.model.size	{0} GB, {1}	{0} GB，{1}
+BotStrings.cs	ai.model.big	too big for this PC: slow	對這臺電腦來說太大：會很慢
+BotStrings.cs	ai.model.here	already on this PC	這臺電腦已有
+BotStrings.cs	ai.model.tier	the pick for {0}	為 {0} 推薦的選擇
+BotStrings.cs	ai.model.any	any Ollama model	任意 Ollama 模型
+BotStrings.cs	ai.model.any2	downloaded when turned on	開啟時下載
+BotStrings.cs	ai.model.empty	pick a model or type its name	請選擇模型或輸入其名稱
+BotStrings.cs	ai.model.bad	not a model name	不是模型名稱
+BotStrings.cs	ai.err.model	Pick a model in the list, or type the name of an Ollama model (as on ollama.com, e.g. gemma4:12b).	請在列表中選擇模型，或輸入 Ollama 模型的名稱（如 ollama.com 所示，例如 gemma4:12b）。
+BotStrings.cs	ai.download.unix	Turning it on downloads what is missing: Ollama (about 1.5 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your system (python3 with venv). All free.	開啟時會下載缺失的部分：Ollama（約 1.5 GB，github.com/ollama）和模型（{0} GB）。Python 3 來自你的系統（python3 及 venv）。全部免費。
+BotStrings.cs	ai.download.unix.mac	Turning it on downloads what is missing: Ollama (about 0.2 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your Mac (brew install python). All free.	開啟時會下載缺失的部分：Ollama（約 0.2 GB，github.com/ollama）和模型（{0} GB）。Python 3 來自你的 Mac（brew install python）。全部免費。
+BotStrings.cs	ai.busy.keep	The chat program could not be kept running: {0}	無法讓 聊天程式保持執行：{0}
+BotStrings.cs	ai.service.btn	Chat service...	聊天服務...
+BotStrings.cs	ai.service.title	Chat service	聊天服務
+BotStrings.cs	ai.service.ollama	This PC (Ollama)	這臺電腦（Ollama）
+BotStrings.cs	ai.service.remote	Another PC with Ollama	另一台裝有 Ollama 的電腦
+BotStrings.cs	ai.service.api	My own chat service	我自己的 聊天服務
+BotStrings.cs	ai.service.program	My own program	我自己的程式
+BotStrings.cs	ai.service.ollama.note	Free, and nothing leaves this PC. The tiers and the Model list in the tab pick the model.	免費，且沒有任何內容離開這臺電腦。本分頁中的檔級和「模型」列表決定所用模型。
+BotStrings.cs	ai.service.remote.note	Your own server or a stronger PC on your network: the models are downloaded there, and this tab watches it.	你自己的伺服器或網路中效能更強的電腦：模型下載到那裡，本分頁對其進行監控。
+BotStrings.cs	ai.service.api.note	Any OpenAI-style address: another PC with Ollama, LM Studio, or an online service with your key.	任意 OpenAI 風格的地址：另一台裝有 Ollama 的電腦、LM Studio，或使用你的金鑰的線上服務。
+BotStrings.cs	ai.service.program.note	Your own program answers for the bots: the server's bridge and its actions are turned on, ours is not started.	由你自己的程式代為應答：伺服器的 bridge 及其動作會被開啟，我們自帶的程式不再啟動。
+BotStrings.cs	ai.service.url	Address:	地址：
+BotStrings.cs	ai.service.model	Model:	模型：
+BotStrings.cs	ai.service.key	Key:	金鑰：
+BotStrings.cs	ai.service.all	Also download all four tier models there (about {0} GB)	同時在該處下載全部四檔模型（約 {0} GB）
+BotStrings.cs	ai.service.keynote	Leave the key empty if the service has none. It is kept only on this PC, in {0}.	若服務沒有金鑰，金鑰留空即可。它只儲存在這臺電腦的 {0} 中。
+BotStrings.cs	ai.service.prognote	Your program reads and writes the files in {0}. The guide (README.txt in {1}) says how.	你的程式會讀寫 {0} 中的檔案。說明見 {1} 中的 README.txt。
+BotStrings.cs	ai.service.ok	OK	確定
+BotStrings.cs	ai.service.cancel	Cancel	取消
+BotStrings.cs	ai.err.service.url	Type the service's address, starting with http:// or https:// (for example http://192.168.1.20:11434/v1), and its model name.	請輸入服務地址（以 http:// 或 https:// 開頭，例如 http://192.168.1.20:11434/v1）及其模型名稱。
+BotStrings.cs	ai.err.service.model	Type the model name the service uses (for example gpt-4o-mini).	請輸入該服務使用的模型名稱（例如 gpt-4o-mini）。
+BotStrings.cs	ai.err.service.key	The key has a space, a quote or a # in it: copy it again.	金鑰中含有空格、引號或 #：請重新複製。
+BotStrings.cs	ai.err.remote.addr	Type the other PC's address, for example 192.168.1.20 or 192.168.1.20:11434, and pick a model.	請輸入另一臺電腦的地址，例如 192.168.1.20 或 192.168.1.20:11434，並選擇一個模型。
+BotStrings.cs	ai.state.api	Bot chat is on: your own chat service ({0})	機器人聊天已開啟：你自己的 聊天服務（{0}）
+BotStrings.cs	ai.state.program	Bot chat is on: your own program	機器人聊天已開啟：你自己的程式
+BotStrings.cs	ai.state.remote	Bot chat is on: {0} ({1}) on {2}	機器人聊天已開啟：{2} 上的 {0}（{1}）
+BotStrings.cs	ai.run.program	Your program answers in the server's BotBridge folder.	你的程式在伺服器的 BotBridge 資料夾中應答。
+BotStrings.cs	ai.box.api	On: own service	已開啟：自定義服務
+BotStrings.cs	ai.box.program	On: own program	已開啟：自定義程式
+BotStrings.cs	ai.model.notused	not used now	當前未使用
+BotStrings.cs	ai.model.there	already on that PC	那臺電腦已有
+BotStrings.cs	ai.done.api	Bot chat is on: your own chat service ({0}).	機器人聊天已開啟：你自己的 聊天服務（{0}）。
+BotStrings.cs	ai.done.program	Bot chat is on: your own program answers.	機器人聊天已開啟：由你自己的程式應答。
+BotStrings.cs	ai.done.remote	Bot chat is on: {0} ({1}) on {2}.	機器人聊天已開啟：{2} 上的 {0}（{1}）。
+BotStrings.cs	ai.download.api	Turning it on downloads only a small Python (about 11 MB) if it is missing. Nothing is installed for the model.	開啟時，僅在缺少時下載一個小的 Python（約 11 MB）。模型無需安裝任何內容。
+BotStrings.cs	ai.download.api.unix	Turning it on asks the service once. Python 3 comes from your system (python3 with venv). Nothing is installed for the model.	開啟時會請求該服務一次。Python 3 來自你的系統（python3 及 venv）。模型無需安裝任何內容。
+BotStrings.cs	ai.download.api.unix.mac	Turning it on asks the service once. Python 3 comes from your Mac (brew install python). Nothing is installed for the model.	開啟時會請求該服務一次。Python 3 來自你的 Mac（brew install python）。模型無需安裝任何內容。
+BotStrings.cs	ai.download.program	Nothing to download: the server's bridge is turned on and your program answers.	無需下載：伺服器的 bridge 已開啟，由你的程式應答。
+BotStrings.cs	ai.download.remote	Turning it on downloads the model ({0} GB) onto that PC if it is missing, and a small Python here. Nothing is installed on this PC for Ollama.	開啟時，若那臺電腦缺少模型，會把模型（{0} GB）下載到那裡，並在此下載一個小的 Python。這臺電腦無需為 Ollama 安裝任何內容。
+BotStrings.cs	ai.download.remote.unix	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your system (python3 with venv). Nothing is installed on this PC for Ollama.	開啟時，若那臺電腦缺少模型，會把模型（{0} GB）下載到那裡。Python 3 來自你的系統（python3 及 venv）。這臺電腦無需為 Ollama 安裝任何內容。
+BotStrings.cs	ai.download.remote.unix.mac	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your Mac (brew install python). Nothing is installed on this PC for Ollama.	開啟時，若那臺電腦缺少模型，會把模型（{0} GB）下載到那裡。Python 3 來自你的 Mac（brew install python）。這臺電腦無需為 Ollama 安裝任何內容。
+BotStrings.cs	ai.local.api	What players say to bots is sent to your chat service ({0}).	玩家對機器人說的話會傳送到你的 聊天服務（{0}）。
+BotStrings.cs	ai.local.program	Your own program decides where chat goes.	由你自己的程式決定聊天的去向。
+BotStrings.cs	ai.local.remote	What players say to bots goes to the Ollama at {0}, on your own network.	玩家對機器人說的話會傳送到你自有網路中 {0} 處的 Ollama。
+BotStrings.cs	ai.remote.card	({0} of {1} GB on its card)	（其顯示卡 {1} GB 中已用 {0} GB）
+BotStrings.cs	ai.remote.none	Another PC with Ollama: set its address with chat service...	另一台裝有 Ollama 的電腦：請用「聊天服務...」設定其地址
+BotStrings.cs	ai.remote.looking	Looking at {0}...	正在檢視 {0}...
+BotStrings.cs	ai.remote.down	{0}: Ollama does not answer.	{0}：Ollama 無回應。
+BotStrings.cs	ai.remote.up	{0}: Ollama {1} answers, {2} models there, none loaded now.	{0}：Ollama {1} 有回應，那裡有 {2} 個模型，當前未載入任何模型。
+BotStrings.cs	ai.remote.busy	{0}: Ollama {1}, {2} models, now: {3}	{0}：Ollama {1}，{2} 個模型，當前：{3}
+BotStrings.cs	noserver	There is no server of its own to set up here: {0} does not exist. Set FOREVER_SERVER_DIR to the server folder (the one with worldserver.conf).	這裡沒有可設定的自有伺服器：{0} 不存在。請把 FOREVER_SERVER_DIR 設為伺服器資料夾（含 worldserver.conf 的那個）。
+BotStrings.cs	game.noconfig	No server folder is set up, so there are no game settings to edit here. Choose the server folder in the Server window first.	未設定伺服器資料夾，因此這裡沒有可編輯的遊戲設定。請先在「伺服器」視窗中選擇伺服器資料夾。
+BotStrings.cs	game.nodir	The server folder \"{0}\" does not exist. Choose it again in the Server window.	伺服器資料夾「{0}」不存在。請在「伺服器」視窗中重新選擇。
+BotStrings.cs	untested.yourgame	Your game ({0}) is build {1}, which is not tested yet. Press Allow to play it at your own risk.	你的遊戲（{0}）版本為 {1}，該版本尚未測試。點選「允許」可風險自負地遊玩。
+BotStrings.cs	start.group	How to start the game	如何啟動遊戲
+BotStrings.cs	start.command	Launch command  ({exe} {args} {gameDir})	啟動命令  ({exe} {args} {gameDir})
+BotStrings.cs	start.env	Environment (KEY=VALUE per line)	環境變數（每行一個 KEY=VALUE）
+BotStrings.cs	start.process	Game process name (only if it differs from the exe)	遊戲處理程序名（僅當與 exe 不同時需要）
+BotStrings.cs	start.intro	Choose how the launcher starts the game: a ready-made command for the tool you use, or your own. {exe} is the game program, {args} its arguments, {gameDir} its folder.	請選擇啟動器如何啟動遊戲：為你使用的工具準備的現成命令，或你自己的命令。{exe} 是遊戲程式，{args} 是其引數，{gameDir} 是其資料夾。
+BotStrings.cs	start.preset	Ready-made command	現成命令
+BotStrings.cs	start.direct	Runs the game directly	直接執行遊戲
+BotStrings.cs	start.uses	Starts the game with {0}	以 {0} 啟動遊戲
+BotStrings.cs	start.check	Check	檢查
+BotStrings.cs	start.save	Save	儲存
+BotStrings.cs	start.cancel	Cancel	取消
+BotStrings.cs	yes	Yes	是
+BotStrings.cs	no	No	否
+BotStrings.cs	ok	OK	確定
+BotStrings.cs	pick.folder	Game folder (the one that contains Wow.exe)	遊戲資料夾（含 Wow.exe 的那個）
+HostStrings.cs	ways.title	Settings	設定
+HostStrings.cs	settings	Settings...	設定...
+HostStrings.cs	working	Working...	正在處理...
+HostStrings.cs	kit	Friend kit	好友資料包
+HostStrings.cs	kit.tip	A zip with ca.pem, instructions and join scripts, for a friend who joins without the join code. Never contains ca.key.	一個包含 ca.pem、說明和加入指令碼的 zip，供不使用加入碼加入的好友使用。絕不包含 ca.key。
+HostStrings.cs	back	Back	返回
+HostStrings.cs	tab.address	Address	地址
+HostStrings.cs	tab.folders	Folders	資料夾
+HostStrings.cs	tab.cert	Certificate and hosts	憑證與 hosts
+HostStrings.cs	mode.auto	My internet address	我的網際網路地址
+HostStrings.cs	mode.auto.note	Looked up each time you turn hosting on. Friends anywhere reach you through the ports your router forwards.	每次開啟聯機時查詢。任何地方的好友都可透過你路由器轉發的連接埠找到你。
+HostStrings.cs	mode.lan	Home network only	僅家庭網路
+HostStrings.cs	mode.lan.note	Only players in your home network can join. Nothing to set up in your router.	只有你家庭網路中的玩家可以加入。無需在路由器中做任何設定。
+HostStrings.cs	mode.custom	This name or address:	使用此名稱或地址：
+HostStrings.cs	custom.hint	myserver.duckdns.org	myserver.duckdns.org
+HostStrings.cs	vpn	VPN address (optional)	VPN 地址（可選）
+HostStrings.cs	vpn.hint	Radmin VPN / ZeroTier address of this PC	這臺電腦的 Radmin VPN / ZeroTier 地址
+HostStrings.cs	realm	Realm id	領域 id
+HostStrings.cs	dir.server	Server folder (contains bnetserver.conf and worldserver.conf)	伺服器資料夾（含 bnetserver.conf 和 worldserver.conf）
+HostStrings.cs	dir.certs	Certificate folder (chain.pem, server.key, ca.pem, ca.key; keep ca.key private)	憑證資料夾（chain.pem、server.key、ca.pem、ca.key；ca.key 務必保密）
+HostStrings.cs	browse	Browse...	瀏覽...
+HostStrings.cs	portal	Portal	門戶
+HostStrings.cs	portal.note	The login page name; ends in .{0}	登入頁名稱；以 .{0} 結尾
+HostStrings.cs	pick.server	Server folder	伺服器資料夾
+HostStrings.cs	pick.certs	Certificate folder	憑證資料夾
+HostStrings.cs	cert.gen	Generate	生成
+HostStrings.cs	cert.regen	Regenerate (new CA)	重新生成（新 CA）
+HostStrings.cs	cert.renew	Renew server certificate	續簽伺服器憑證
+HostStrings.cs	cert.renew.tip	New server certificate under the same CA: friends keep trusting it.	在同一 CA 下籤發新的伺服器憑證：好友無需重新信任。
+HostStrings.cs	cert.trust	Trust on this PC	在這臺電腦上信任
+HostStrings.cs	cert.untrust	Remove trust	移除信任
+HostStrings.cs	hosts.add	Point the portal at this PC	把門戶指向這臺電腦
+HostStrings.cs	hosts.remove	Remove the line	刪除該行
+HostStrings.cs	sum.cert	Certificate for {0}, valid until {1} ({2}).	{0} 的憑證，有效期至 {1}（{2}）。
+HostStrings.cs	sum.cert.none	No certificate yet: make one under Settings...	尚無憑證：請在「設定...」下生成。
+HostStrings.cs	sum.cert.bad	The certificate files cannot be read.	無法讀取憑證檔案。
+HostStrings.cs	sum.trust.no	The CA is not trusted in {0} yet: the game will refuse the certificate.	該 CA 尚未在 {0} 中被信任：遊戲會拒絕其憑證。
+HostStrings.cs	sum.hosts.no	{0} is not in the hosts file yet.	{0} 尚未寫入 hosts 檔案。
+HostStrings.cs	days.left	{0} days left	剩餘 {0} 天
+HostStrings.cs	days.expired	expired	已過期
+HostStrings.cs	full.cert	Certificate for {0}, valid until {1} ({2}).\nCA fingerprint (SHA-256): {3}	{0} 的憑證，有效期至 {1}（{2}）。\nCA 指紋（SHA-256）：{3}
+HostStrings.cs	full.cert.bad	The certificate files in {0} cannot be read: {1}	無法讀取 {0} 中的憑證檔案：{1}
+HostStrings.cs	full.cert.none	No certificate yet in {0}. Generate one: a CA of your own, limited to names under {1}, and a certificate for the portal.	{0} 中尚無憑證。請生成一張：由你自己的憑證核發機構（限定於 {1} 下的名稱）簽發的門戶憑證。
+HostStrings.cs	full.trust.yes	The CA is trusted in {0}.	該 CA 已在 {0} 中被信任。
+HostStrings.cs	full.trust.no	The CA is NOT trusted in {0} yet: the game will refuse the server's certificate.	該 CA 尚未在 {0} 中被信任：遊戲會拒絕伺服器的憑證。
+HostStrings.cs	full.hosts.no	{0} is not in the hosts file ({1}). bnetserver and the game need it to find the login server.	{0} 尚未寫入 hosts 檔案（{1}）。bnetserver 和遊戲需要它才能找到登入伺服器。
+HostStrings.cs	full.hosts.yes	{0} → {1} in {2}.	{2} 中的 {0} → {1}。
+HostStrings.cs	log.nosave	Could not save the hosting settings: {0}	無法儲存聯機設定：{0}
+HostStrings.cs	log.failed	Failed: {0}	失敗：{0}
+HostStrings.cs	log.portal	The portal must end in .{0}.	門戶必須以 .{0} 結尾。
+HostStrings.cs	ask.newca	This makes a new certificate authority. Friends who trusted the old one need a new friend kit. This PC stops trusting the old one. Continue?	這將建立一個新的憑證核發機構。已信任舊 CA 的好友需要新的好友資料包。本機將不再信任舊 CA。繼續嗎？
+HostStrings.cs	log.oldca	This PC still trusts the old certificate authority, so no new one was made: {0}	本機仍信任舊的憑證核發機構，因此沒有建立新的：{0}
+HostStrings.cs	log.certs	Certificates written to {0}.	憑證已寫入 {0}。
+HostStrings.cs	log.conf.ok	bnetserver.conf now points at the new files. Restart the server.	bnetserver.conf 已指向新檔案。請重啟伺服器。
+HostStrings.cs	log.conf.manual	Point CertificatesFile at {0} and PrivateKeyFile at {1} in bnetserver.conf.	請在 bnetserver.conf 中把 CertificatesFile 指向 {0}，把 PrivateKeyFile 指向 {1}。
+HostStrings.cs	log.renewed	New server certificate written under the same CA. Restart the server; friends need nothing new.	已在同一 CA 下寫入新的伺服器憑證。請重啟伺服器；好友無需任何新檔案。
+HostStrings.cs	log.hosts.ok	The hosts file is up to date.	hosts 檔案已是最新。
+HostStrings.cs	log.clipboard	The line is on the clipboard.	該行已複製到剪貼簿。
+HostStrings.cs	log.nolan	No network card with a router was found. Connect this PC to your network and try again.	未找到連線到路由器的網路卡。請把這臺電腦接入你的網路後重試。
+HostStrings.cs	log.badaddress	That is not an address or name.	這不是地址或名稱。
+HostStrings.cs	log.nolookup	Could not look up your internet address. Check the internet connection, or type an address.	無法查詢你的網際網路地址。請檢查網路連線，或直接輸入一個地址。
+HostStrings.cs	log.fw.no	The Windows Firewall rule was not added. Allow TCP ports 1119, 8081 and 8085 in the firewall yourself, or friends cannot join.	Windows 防火牆規則未新增。請在防火牆中自行放行 TCP 連接埠 1119、8081 和 8085，否則好友無法加入。
+HostStrings.cs	log.gencert	Generate the certificate first.	請先生成憑證。
+HostStrings.cs	kit.save	Save the friend kit	儲存好友資料包
+HostStrings.cs	kit.zip	Zip file	Zip 檔案
+HostStrings.cs	log.kit	Friend kit written to {0}. It holds the certificate of your CA, never its key. Send it only to people you trust.	好友資料包已寫入 {0}。它包含你 CA 的憑證，絕不包含其私密金鑰。只把它交給信任的人。
+HostStrings.cs	ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet in your router when it allows that. Open them in your firewall too if you use one. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	允許好友加入本伺服器嗎？\n\n若你的路由器允許，這臺電腦的登入和世界連接埠（TCP 1119、8081、8085）會向網際網路開放。若你使用防火牆，也請放行這些連接埠。資料庫保持關閉。\n\n加入碼只交給信任的人。可隨時在此關閉。
+HostStrings.cs	ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened in your router when it allows that. Open them in your firewall too if you use one. A Cloudflare tunnel is opened too, as a backup. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	允許好友加入本伺服器嗎？\n\n若你的路由器允許，這臺電腦的登入和世界連接埠（TCP 1119、8081、8085）會開放。若你使用防火牆，也請放行這些連接埠。同時還會開啟一條 Cloudflare 隧道作為備用。資料庫保持關閉。\n\n加入碼只交給信任的人。可隨時在此關閉。
+HostStrings.cs	vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) must be open in your firewall if you use one; the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	允許好友透過 {0} 加入本伺服器嗎？\n\n好友可在 {0} 中透過 {1} 存取這臺電腦。若你使用防火牆，登入和世界連接埠（TCP 1119、8081、8085）必須在其上放行；資料庫保持關閉。你的路由器無需任何更改。\n\n你的好友必須加入同一個 {0} 網路。
+HostStrings.cs	step.conf	Setting up the server for friends...	正在為好友配置伺服器...
+HostStrings.cs	nocode	No code could be made: the internet address or the certificate (ca.pem) is missing. Make the certificate under Settings first.	無法生成加入碼：缺少網際網路地址或憑證（ca.pem）。請先在「設定」下生成憑證。
+HostStrings.cs	fw.hint	Open TCP 1119, 8081 and 8085 in your firewall if you use one.	若你使用防火牆，請放行 TCP 1119、8081 和 8085。
+HostStrings.cs	fw.hint.mac	If the macOS firewall asks whether bnetserver and worldserver may accept incoming connections, choose Allow (System Settings > Network > Firewall).	若 macOS 防火牆詢問是否允許 bnetserver 和 worldserver 接受傳入連線，請選擇「允許」（系統設定 > 網路 > 防火牆）。
+JoinStrings.cs	paste	Paste	貼上
+JoinStrings.cs	info.server	Server	伺服器
+JoinStrings.cs	info.address	Address	地址
+JoinStrings.cs	info.lan	Same network	同一網路
+JoinStrings.cs	info.vpn	VPN	VPN
+JoinStrings.cs	info.tunnel	Tunnel	隧道
+JoinStrings.cs	info.group	Region group	區域分組
+JoinStrings.cs	info.key	Public key	公開金鑰
+JoinStrings.cs	info.ca	Certificate	憑證
+JoinStrings.cs	info.unnamed	(unnamed)	（未命名）
+JoinStrings.cs	info.viatunnel	through a Cloudflare tunnel	經由 Cloudflare 隧道
+JoinStrings.cs	err.save	The server was found but the settings could not be saved: {0}	找到了伺服器，但無法儲存設定：{0}
+JoinStrings.cs	ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nThe system may ask for your password once.	信任伺服器「{0}」嗎？\n\n它的憑證就是你好友給的碼中的那張（指紋 {1}）。它只能為 actual.battle.net 下的名稱背書，絕不能為其他網站背書。\n\n系統可能會詢問一次你的密碼。
+JoinStrings.cs	step.trust	Trusting your friend's certificate (the system may ask for permission)...	正在信任你好友的憑證（系統可能會詢問權限）...
+JoinStrings.cs	err.trust	The certificate was not added (permission refused?). Press Join to try again.	憑證未被新增（拒絕了權限？）。點選「加入」重試。
+MainStrings.cs	install.status	Not installed	未安裝
+MainStrings.cs	install.msg	This WoW Forever Bots folder is not installed yet. Press Install on the realm card.	此 WoW Forever Bots 資料夾尚未安裝。請在伺服器卡片上點選「安裝」。
+MainStrings.cs	install.playsub	INSTALL FIRST	請先安裝
+MainStrings.cs	install.button	Install	安裝
+MainStrings.cs	friend.msg	Press PLAY to join a friend's server: paste the join code your friend sent you.	按「開始遊戲」加入好友的伺服器：貼上好友傳給你的加入代碼。
+MainStrings.cs	friend.playsub	JOIN A FRIEND	加入好友
+MainStrings.cs	friend.version	Friend download: for joining a friend's server	好友版：用於加入好友的伺服器
+MainStrings.cs	login.check.dns	The login server's name does not lead to this server ({0}).\n\nThe hosts file or a game accelerator / VPN changes where it goes. Turn the accelerator or VPN off, then press PLAY again (the launcher sets the hosts line itself).	登入伺服器的名稱未指向本伺服器（{0}）。\n\nhosts 檔案或遊戲加速器 / VPN 改變了它的指向。請關閉加速器或 VPN，然後再次點選 PLAY（啟動器會自行寫入 hosts 行）。
+MainStrings.cs	login.check.port	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, server\\logs\\Bnet.log says why.	伺服器的登入頁無回應（{0}）。\n\n遊戲會停在「正在連線」（ERROR_HTTP_FAILED）。可能有其他程式佔用了該連接埠、防火牆阻止了它，或登入伺服器未啟動。\n\n請在「伺服器」分頁按「修復」。如果問題仍在，原因請見 server\\logs\\Bnet.log。
+MainStrings.cs	login.check.cert	Windows does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from Trusted Root. An antivirus (360, Huorong and others) often blocks adding it. Pause the antivirus, run Install.cmd again and answer Yes to the Windows permission question.	Windows 不信任伺服器的憑證（{0}），因此遊戲無法開啟其登入頁（ERROR_HTTP_FAILED）。\n\n伺服器的憑證核發機構（「WoW Forever Local CA」）不在「受信任的根憑證核發機構」中。防毒軟體（360、火絨等）經常會阻止新增它。請暫停防毒軟體，重新執行 Install.cmd，並在 Windows 的權限詢問中選擇「是」。
+MainStrings.cs	login.check.name	The server's certificate is for another name than {0}. Make the certificates again (Install.cmd) on the server PC.	伺服器的憑證是為與 {0} 不同的名稱簽發的。請在伺服器電腦上重新生成憑證（Install.cmd）。
+MainStrings.cs	login.check.proxy	Windows sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip trinity.actual.battle.net and 127.0.0.1.	Windows 正透過代理傳送網頁請求（{0}）。\n\n遊戲的登入頁也會經過它，通常會在此失敗（ERROR_HTTP_FAILED）。\n\n請關閉 VPN、代理或遊戲加速器，或讓它對 trinity.actual.battle.net 和 127.0.0.1 直連。
+MainStrings.cs	login.check.ask	Start the game anyway?	仍要啟動遊戲嗎？
+MainStrings.cs	hosts.missing	The login server could not start: this PC does not know the name {0} (server\\logs\\Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to the Windows hosts file, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	登入伺服器無法啟動：這臺電腦無法解析名稱 {0}（server\\logs\\Bnet.log：「Could not resolve LoginREST.ExternalAddress」）。這就是 Login 沒有變綠、遊戲無法登入的原因。\n\n解決方法：把下面這一行加入 Windows 的 hosts 檔案，然後在啟動器中點選「重啟」：\n\n127.0.0.1 {0}\n\n點選「如何修復」檢視步驟（該行已為你複製）。
+MainStrings.cs	hosts.missing.short	Login server stopped: add \"127.0.0.1 {0}\" to the hosts file, then Restart (Server tab).	登入伺服器已停止：把「127.0.0.1 {0}」加入 hosts 檔案，然後「重啟」（伺服器分頁）。
+MainStrings.cs	hosts.howto	How to fix	如何修復
+MainStrings.cs	hosts.play	Start the game anyway	仍要啟動遊戲
+MainStrings.cs	hosts.close	Close	關閉
+MainStrings.cs	hosts.cancel	Cancel	取消
+MainStrings.cs	hosts.steps	Add the server name to the Windows hosts file\r\n\r\n1. Open the Start menu, type Notepad, right-click Notepad and choose \"Run as administrator\".\r\n2. In Notepad: File > Open, go to C:\\Windows\\System32\\drivers\\etc, set the file type to \"All files\" and open \"hosts\".\r\n3. Go to the very end and add this line on its own line (it is already copied, just paste it):\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. File > Save. If Windows refuses to save, an antivirus protects the hosts file: in Windows Security open Protection history, find the HostsFileHijack entry, choose Actions > Allow on device, then save again. Other antivirus programs have a similar \"hosts protection\" setting.\r\n5. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	把伺服器名稱加入 Windows 的 hosts 檔案\r\n\r\n1. 開啟開始選單，輸入「記事本」，右鍵點選「記事本」並選擇「以管理員身分執行」。\r\n2. 在記事本中：檔案 > 開啟，進入 C:\\Windows\\System32\\drivers\\etc，把檔案類型設為「所有檔案」，開啟「hosts」。\r\n3. 移動到最末尾，另起一行加入這一行（已複製好，直接貼上即可）：\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. 檔案 > 儲存。如果 Windows 拒絕儲存，說明有防毒軟體保護了 hosts 檔案：在「Windows 安全中心」開啟「保護歷史記錄」，找到 HostsFileHijack 條目，選擇「操作 > 在裝置上允許」，然後再次儲存。其他防毒軟體也有類似的「hosts 保護」設定。\r\n5. 回到 WoW Forever 啟動器，點選「重啟」（伺服器分頁）。當 Login 變綠後，點選 PLAY。\r\n\r\n啟動器絕不會在未經你同意的情況下更改 hosts 檔案。\r\n
+MainStrings.cs	login.check.port.linux	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, Bnet.log in the server's logs folder says why.	伺服器的登入頁無回應（{0}）。\n\n遊戲會停在「正在連線」（ERROR_HTTP_FAILED）。可能有其他程式佔用了該連接埠、防火牆阻止了它，或登入伺服器未啟動。\n\n請在「伺服器」分頁按「修復」。如果問題仍在，原因請見伺服器 logs 資料夾中的 Bnet.log。
+MainStrings.cs	login.check.cert.linux	This PC does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and allow the change when asked for your password.	這臺電腦不信任伺服器的憑證（{0}），因此遊戲無法開啟其登入頁（ERROR_HTTP_FAILED）。\n\n伺服器的憑證核發機構（「WoW Forever Local CA」）不在遊戲讀取的憑證庫中。請重新執行配置（伺服器分頁）或「好友聯機」，並在詢問密碼時允許該更改。
+MainStrings.cs	login.check.name.linux	The server's certificate is for another name than {0}. Make the certificates again (setup, Certificates step) on the server PC.	伺服器的憑證是為與 {0} 不同的名稱簽發的。請在伺服器電腦上重新生成憑證（配置的「憑證」步驟）。
+MainStrings.cs	login.check.proxy.linux	The system sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip the server's name and 127.0.0.1.	系統正透過代理傳送網頁請求（{0}）。\n\n遊戲的登入頁也會經過它，通常會在此失敗（ERROR_HTTP_FAILED）。\n\n請關閉 VPN、代理或遊戲加速器，或讓它對伺服器名稱和 127.0.0.1 直連。
+MainStrings.cs	hosts.missing.linux	The login server could not start: this PC does not know the name {0} (Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to /etc/hosts, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	登入伺服器無法啟動：這臺電腦無法解析名稱 {0}（Bnet.log：「Could not resolve LoginREST.ExternalAddress」）。這就是 Login 沒有變綠、遊戲無法登入的原因。\n\n解決方法：把下面這一行加入 /etc/hosts，然後在啟動器中點選「重啟」：\n\n127.0.0.1 {0}\n\n點選「如何修復」檢視步驟（該行已為你複製）。
+MainStrings.cs	hosts.steps.linux	Add the server name to the hosts file\r\n\r\n1. Open a terminal.\r\n2. Run this command (it is already copied as a line for the file, add it with sudo):\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	把伺服器名稱加入 hosts 檔案\r\n\r\n1. 開啟終端。\r\n2. 執行此命令（面向檔案的那一行已為你複製，請用 sudo 加入）：\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. 回到 WoW Forever 啟動器，點選「重啟」（伺服器分頁）。當 Login 變綠後，點選 PLAY。\r\n\r\n啟動器絕不會在未經你同意的情況下更改 hosts 檔案。\r\n
+MainStrings.cs	hosts.missing.short.linux	Login server stopped: add \"127.0.0.1 {0}\" to /etc/hosts, then Restart (Server tab).	登入伺服器已停止：把「127.0.0.1 {0}」加入 /etc/hosts，然後「重啟」（伺服器分頁）。
+MainStrings.cs	login.check.cert.mac	This Mac does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and enter your Mac's administrator password when macOS asks for it.	這台 Mac 不信任伺服器的憑證（{0}），因此遊戲無法開啟其登入頁（ERROR_HTTP_FAILED）。\n\n伺服器的憑證核發機構（「WoW Forever Local CA」）不在遊戲讀取的憑證庫中。請重新執行配置（伺服器分頁）或「好友聯機」，並在 macOS 詢問時輸入你的 Mac 管理員密碼。
+MainStrings.cs	hosts.steps.mac	Add the server name to the hosts file\r\n\r\n1. Open Terminal (press Cmd+Space, type Terminal, press Return).\r\n2. Run this command (it already holds the line for the file). macOS asks for your administrator password; nothing shows while you type it:\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Then run this, so macOS forgets the old answer:\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	把伺服器名稱加入 hosts 檔案\r\n\r\n1. 開啟終端（按 Cmd+Space，輸入 Terminal，按回車）。\r\n2. 執行此命令（其中已包含面向檔案的那一行）。macOS 會詢問你的管理員密碼；輸入時不會顯示任何字元：\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. 然後執行下面這條，讓 macOS 忘掉舊的應答：\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. 回到 WoW Forever 啟動器，點選「重啟」（伺服器分頁）。當 Login 變綠後，點選 PLAY。\r\n\r\n啟動器絕不會在未經你同意的情況下更改 hosts 檔案。\r\n
+MainStrings.cs	hosts.noaddress	Could not find the address '{0}'. Check the spelling and your internet connection.	未找到地址「{0}」。請檢查拼寫和網路連線。
+MainStrings.cs	hosts.ask	To connect to '{0}', one line must be added to the Windows hosts file:\n\n{2} {1}\n\nIt tells the game where that server is. Windows asks for permission once. Continue?	要連線到「{0}」，需要在 Windows 的 hosts 檔案中新增一行：\n\n{2} {1}\n\n它告訴遊戲該伺服器在哪裡。Windows 會詢問一次權限。繼續嗎？
+MainStrings.cs	hosts.ask.linux	To connect to '{0}' this PC must be told that {1} is {2} (a line in /etc/hosts). You will be asked for your password once. Continue?	要連線到「{0}」，需要告訴這臺電腦 {1} 就是 {2}（在 /etc/hosts 中加一行）。會詢問一次你的密碼。繼續嗎？
+MainStrings.cs	hosts.ask.mac	To connect to '{0}' this Mac must be told that {1} is {2} (a line in /etc/hosts). macOS will ask for your administrator password once. Continue?	要連線到「{0}」，需要告訴這台 Mac {1} 就是 {2}（在 /etc/hosts 中加一行）。macOS 會詢問一次你的管理員密碼。繼續嗎？
+MainStrings.cs	hosts.failed	Could not update the hosts file: {0}	無法更新 hosts 檔案：{0}
+MainStrings.cs	hosts.failed.help	Could not update the hosts file. {0}	無法更新 hosts 檔案。{0}
+MainStrings.cs	play.nowowexe	No Wow.exe or WowB.exe in {0}	{0} 中沒有 Wow.exe 或 WowB.exe
+MainStrings.cs	play.nowowexe.mac	No game program in {0}: neither World of Warcraft.app (the Mac client) nor Wow.exe or WowB.exe (the Windows client)	{0} 中沒有遊戲程式：既沒有 World of Warcraft.app（Mac 客戶端），也沒有 Wow.exe 或 WowB.exe（Windows 客戶端）
+MainStrings.cs	play.startfail	Could not start the game: {0}	無法啟動遊戲：{0}
+MainStrings.cs	play.nowow	Wow.exe was not found in \"{0}\". Pick the game folder (the one named _forever_) in Settings.	在「{0}」中未找到 Wow.exe。請在「設定」中選擇遊戲資料夾（名為 _forever_ 的那個）。
+MainStrings.cs	play.starting	Starting the game...	正在啟動遊戲...
+MainStrings.cs	play.memory	The game started, but the launcher cannot reach it, so the login will fail. Close the game and press PLAY again. If it happens again, check that your antivirus does not block the launcher. Details: {0}	遊戲已啟動，但啟動器無法存取它，因此登入會失敗。請關閉遊戲，再按一次「立即進入遊戲」。如果仍然發生，請檢查防毒軟體是否阻擋了啟動器。詳細資訊：{0}
+MainStrings.cs	play.ptrace	  (needs kernel.yama.ptrace_scope <= 1 and the game started by this launcher)	  （需要 kernel.yama.ptrace_scope <= 1，且遊戲由本啟動器啟動）
+MainStrings.cs	play.taskport	  (the launcher could not take control of the game: it was started outside the launcher, or the workspace could not be prepared. Close the game and press PLAY in the launcher)	  （啟動器無法接管遊戲：遊戲不是由啟動器啟動，或工作區未能準備好。請關閉遊戲，然後在啟動器按「立即進入遊戲」）
+MainStrings.cs	play.taskport.wine	  (macOS must let the launcher control the Wine process: start the launcher with sudo, or sign it with tools/mac/sign-launcher.sh and run \"sudo DevToolsSecurity -enable\" once, then approve the \"Developer Tools Access\" prompt; the Wine build must not be hardened)	  （macOS 必須允許啟動器控制 Wine 處理程序：用 sudo 啟動啟動器，或用 tools/mac/sign-launcher.sh 對其簽名並執行一次「sudo DevToolsSecurity -enable」，然後在「開發者工具存取」提示中批准；Wine 構建不能是 hardened 模式）
+MainStrings.cs	play.prepare	Preparing the game workspace (one time)...	正在準備遊戲工作區（僅需一次）...
+MainStrings.cs	play.prepare.fail	The game workspace could not be prepared: {0}	無法準備遊戲工作區：{0}
+MainStrings.cs	play.closed	The game was closed.	遊戲已關閉。
+MainStrings.cs	play.already	The game is already running.	遊戲已在執行。
+MainStrings.cs	play.hostsfix	The hosts-fix steps were saved to {0}	hosts 修復步驟已儲存到 {0}
+MainStrings.cs	game.searching.ask	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder, usually C:\\Program Files (x86)\\World of Warcraft.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	啟動器仍在查詢你的 WoW Forever 遊戲（最多半分鐘）。\n\n知道它在哪裡嗎？現在就選擇它的資料夾：「World of Warcraft」資料夾，通常位於 C:\\Program Files (x86)\\World of Warcraft。\n\n是：現在選擇資料夾。否：繼續查詢，稍後再點選 PLAY。
+MainStrings.cs	game.searching.ask.linux	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (inside your Wine prefix or Battle.net install), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	啟動器仍在查詢你的 WoW Forever 遊戲（最多半分鐘）。\n\n知道它在哪裡嗎？現在就選擇它的資料夾：「World of Warcraft」資料夾（在你的 Wine 字首或 Battle.net 安裝目錄內），或 _forever_ 資料夾。\n\n是：現在選擇資料夾。否：繼續查詢，稍後再點選 PLAY。
+MainStrings.cs	game.searching.ask.mac	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft; or inside your Wine prefix, CrossOver bottle or Whisky bottle for the Windows client), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	啟動器仍在查詢你的 WoW Forever 遊戲（最多半分鐘）。\n\n知道它在哪裡嗎？現在就選擇它的資料夾：「World of Warcraft」資料夾（通常在 /Applications/World of Warcraft；Windows 客戶端則在你的 Wine 字首、CrossOver 容器或 Whisky 容器內），或 _forever_ 資料夾。\n\n是：現在選擇資料夾。否：繼續查詢，稍後再點選 PLAY。
+MainStrings.cs	game.notfound	Your WoW Forever game was not found. Press PLAY to choose its folder (usually C:\\Program Files (x86)\\World of Warcraft), or Settings > Browse.	未找到你的 WoW Forever 遊戲。點選 PLAY 選擇其資料夾（通常為 C:\\Program Files (x86)\\World of Warcraft），或使用「設定 > 瀏覽」。
+MainStrings.cs	game.notfound.linux	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder), or Settings > Browse.	未找到你的 WoW Forever 遊戲。點選 PLAY 選擇其資料夾（「World of Warcraft」資料夾），或使用「設定 > 瀏覽」。
+MainStrings.cs	game.notfound.mac	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder, usually /Applications/World of Warcraft), or Settings > Browse.	未找到你的 WoW Forever 遊戲。點選 PLAY 選擇其資料夾（「World of Warcraft」資料夾，通常為 /Applications/World of Warcraft），或使用「設定 > 瀏覽」。
+MainStrings.cs	game.pick	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually C:\\Program Files (x86)\\World of Warcraft), or the _forever_ folder inside it.	請選擇你的 WoW Forever 遊戲資料夾：「World of Warcraft」資料夾（通常為 C:\\Program Files (x86)\\World of Warcraft），或其中的 _forever_ 資料夾。
+MainStrings.cs	game.pick.linux	Choose your WoW Forever game folder: the \"World of Warcraft\" folder, or the _forever_ folder inside it.	請選擇你的 WoW Forever 遊戲資料夾：「World of Warcraft」資料夾，或其中的 _forever_ 資料夾。
+MainStrings.cs	game.pick.mac	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft), or the _forever_ folder inside it.	請選擇你的 WoW Forever 遊戲資料夾：「World of Warcraft」資料夾（通常為 /Applications/World of Warcraft），或其中的 _forever_ 資料夾。
+MainStrings.cs	dpi.short	{0} is running: close it, then press PLAY again (it breaks the login to another PC).	{0} 正在執行：請先關閉它，再點選 PLAY（它會破壞到另一臺電腦的登入）。
+MainStrings.cs	import.legacy	Your settings moved over from the earlier launcher.	你的設定已從舊版啟動器遷移過來。
+MainStrings.cs	import.legacy.servers	Your settings and {0} server(s) moved over from the earlier launcher.	你的設定和 {0} 個伺服器已從舊版啟動器遷移過來。
+MainStrings.cs	pkg.temp.linux	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive. Extract the whole WoW-Forever-Bots-<version>-linux-x64.zip into a folder of your own (for example ~/WoWForeverBots) and open the launcher from there.	啟動器正從臨時資料夾執行：\n{0}\n\n從壓縮檔內部開啟時會出現這種情況。請把整個 WoW-Forever-Bots-<version>-linux-x64.zip 解壓縮到你自己的資料夾（例如 ~/WoWForeverBots），並從那裡啟動啟動器。
+MainStrings.cs	pkg.spaces.linux	MySQL cannot use this folder because its path has letters other than English ones:\n{0}\n\nMove the whole folder to a simple path such as ~/WoWForeverBots and open the launcher again.	MySQL 無法使用此資料夾，因為其路徑中含有非英文字母：\n{0}\n\n請把整個資料夾移動到簡單路徑，例如 ~/WoWForeverBots，然後重新開啟啟動器。
+MainStrings.cs	pkg.missing.linux	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-linux-x64.zip again into a new, empty folder (unzip it, or use Extract in your file manager), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	套件中有 {0} 個檔案缺失或不完整，例如：\n{1}\n\n壓縮檔未完全解壓縮。請重新把整個 WoW-Forever-Bots-<version>-linux-x64.zip 解壓縮到一個新的空資料夾（解壓縮，或在檔案管理器中使用「提取」），並從那裡啟動啟動器。\n\n完整下載是整個套件，而不是小的更新壓縮檔。
+MainStrings.cs	pkg.temp.mac	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive, or when macOS runs a downloaded app from a protected temporary copy (App Translocation). Extract the whole WoW-Forever-Bots-<version>-osx-arm64.zip into a folder of your own (for example ~/WoWForeverBots), run xattr -dr com.apple.quarantine on that folder in Terminal and open the launcher from there.	啟動器正從臨時資料夾執行：\n{0}\n\n從壓縮檔內部開啟時，或 macOS 從受保護的臨時副本執行已下載的應用（App Translocation）時會出現這種情況。請把整個 WoW-Forever-Bots-<version>-osx-arm64.zip 解壓縮到你自己的資料夾（例如 ~/WoWForeverBots），在終端中對該資料夾執行 xattr -dr com.apple.quarantine，並從那裡啟動啟動器。
+MainStrings.cs	pkg.missing.mac	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-osx-arm64.zip again into a new, empty folder (unzip it in Terminal, or double-click it in Finder), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	套件中有 {0} 個檔案缺失或不完整，例如：\n{1}\n\n壓縮檔未完全解壓縮。請重新把整個 WoW-Forever-Bots-<version>-osx-arm64.zip 解壓縮到一個新的空資料夾（在終端中解壓縮，或在訪達中雙擊），並從那裡啟動啟動器。\n\n完整下載是整個套件，而不是小的更新壓縮檔。
+MainStrings.cs	pkg.translocated	The launcher is running from a protected temporary copy that macOS makes of a downloaded app (App Translocation):\n{0}\n\nMove WoW Forever Launcher.app into your Applications folder (drag it there in Finder), then open it again from there.	啟動器正執行在 macOS 為已下載應用生成的受保護臨時副本中（App Translocation）：\n{0}\n\n請把 WoW Forever Launcher.app 移動到「應用程式」資料夾（在訪達中拖過去），然後從那裡重新開啟。
+MainStrings.cs	pkg.diskimage	The launcher is running from a disk image, which is read-only:\n{0}\n\nCopy the whole content into a folder of your own (for example ~/WoWForeverBots), eject the disk image and open the launcher from there.	啟動器正從只讀的磁碟映像中執行：\n{0}\n\n請把全部內容複製到你自己的資料夾（例如 ~/WoWForeverBots），推出磁碟映像，並從那裡啟動啟動器。
+MainStrings.cs	pkg.quarantined	macOS marked this package as downloaded from the internet and would block its programs:\n{0}\n\nIn Terminal run:\n\nxattr -dr com.apple.quarantine \"{0}\"\n\nthen open the launcher again.	macOS 將此套件標記為從網際網路下載，並會阻止其中的程式：\n{0}\n\n請在終端中執行：\n\nxattr -dr com.apple.quarantine "{0}"\n\n然後重新開啟啟動器。
+MainStrings.cs	update.none	You already have the newest version ({0}). Nothing to update.	你已是最新版本（{0}）。無需更新。
+MainStrings.cs	update	Update...	更新...
+MainStrings.cs	yes	Yes	是
+MainStrings.cs	no	No	否
+MainStrings.cs	ok	OK	確定
+MainStrings.cs	tray.show	Show	顯示
+MainStrings.cs	tray.quit	Quit	退出
+MainStrings.cs	tray.playing	The game is running.	遊戲正在執行。
+ServerStrings.cs	yes	Yes	是
+ServerStrings.cs	mysql.title	MySQL database	MySQL 資料庫
+ServerStrings.cs	mysql.what	The MySQL that came with this repack. The game servers keep their accounts and characters in it, so it has to run while they do. Stopping it under running servers makes them fail.	本整合包自帶的 MySQL。遊戲伺服器把帳號和角色儲存在其中，因此它必須在伺服器執行期間保持執行。在伺服器執行時停止它會導致伺服器出錯。
+ServerStrings.cs	mysql.btn.running	MySQL: running (port {0})	MySQL：執行中（連接埠 {0}）
+ServerStrings.cs	mysql.btn.stopped	MySQL: stopped	MySQL：已停止
+ServerStrings.cs	mysql.btn.starting	MySQL: starting...	MySQL：啟動中...
+ServerStrings.cs	mysql.btn.stopping	MySQL: stopping...	MySQL：停止中...
+ServerStrings.cs	mysql.btn.taken	MySQL: port {0} used by another program	MySQL：連接埠 {0} 被其他程式佔用
+ServerStrings.cs	mysql.info.running	pid {0}   port {1}	pid {0}   連接埠 {1}
+ServerStrings.cs	mysql.info.stopped	port {0}	連接埠 {0}
+ServerStrings.cs	mysql.info.taken	port {0} is held by another program (usually another MySQL on this PC)	連接埠 {0} 被其他程式佔用（通常是這臺電腦上的另一個 MySQL）
+ServerStrings.cs	mysql.ask.start	MySQL is not running. The game servers keep their accounts and characters in it and stop at once without it (port {0}).\n\nStart MySQL too?	MySQL 未執行。遊戲伺服器把帳號和角色儲存在其中，沒有它會立即停止（連接埠 {0}）。\n\n也啟動 MySQL 嗎？
+ServerStrings.cs	mysql.ask.stop	The game servers are running and need MySQL. Stop MySQL anyway?	遊戲伺服器正在執行且需要 MySQL。仍要停止 MySQL 嗎？
+ServerStrings.cs	mysql.ask.restart	The game servers are running and need MySQL. Restart MySQL anyway? They lose the database for a moment and may have to be restarted too.	遊戲伺服器正在執行且需要 MySQL。仍要重啟 MySQL 嗎？它們會短暫丟失失資料庫，可能也需要一併重啟。
+ServerStrings.cs	mysql.withserver	Stop MySQL too when I stop the server	停止伺服器時一併停止 MySQL
+ServerStrings.cs	mysql.keep.servers	MySQL keeps running: a game server is still using it.	MySQL 繼續執行：仍有遊戲伺服器在使用它。
+ServerStrings.cs	mysql.keep.backup	MySQL keeps running: a backup or restore is still using it.	MySQL 繼續執行：備份或還原仍在使用它。
+ServerStrings.cs	no	No	否
+ServerStrings.cs	tab.nonative	This server was not installed from a Bots repack, so the launcher cannot update it.\n\nDownload the newer server build from the project's releases page and replace the server files; characters and accounts stay in the database.\n\nOpen the releases page now?	該伺服器不是從機器人整合包安裝的，因此啟動器無法更新它。\n\n請從專案發布頁下載較新的伺服器版本並替換伺服器檔案；角色和帳號仍保留在資料庫中。\n\n現在開啟發布頁嗎？
+ServerStrings.cs	tab.noserver	No server folder is set yet. The server window asks for it.	尚未設定伺服器資料夾。伺服器視窗會詢問它。
+ServerStrings.cs	tab.hostneeds	Host for friends needs this PC's own server: set its folder in the Console menu first.	「好友聯機」需要這臺電腦自己的伺服器：請先在控制台選單中設定其資料夾。
+ServerStrings.cs	tab.notlocal	The selected server is not on this PC. Pick \"This PC (own server)\" on the right to control a server here.	所選伺服器不在這臺電腦上。請在右側選擇「這臺電腦（自有伺服器）」來管理此處的伺服器。
+ServerStrings.cs	tab.stopped	Stopped.	已停止。
+ServerStrings.cs	tab.failed.cancel	Cancelled.	已取消。
+ServerStrings.cs	acct.title	Create account	建立帳號
+ServerStrings.cs	acct.head	A login for the game on your server	你伺服器上的遊戲登入帳號
+ServerStrings.cs	acct.what	The account is made through your running server with its own console command. The server must be online. In the game you log in with the name and the password you choose here.	帳號透過正在執行的伺服器及其控制台命令建立。伺服器必須處於線上狀態。在遊戲中用你在此處設定的名稱和密碼登入。
+ServerStrings.cs	acct.gmbox	Game Master: this account gets the GM commands (.gm on, .tele and more)	遊戲管理員：此帳號取得 GM 指令（.gm on、.tele 等）
+ServerStrings.cs	acct.name	Account name	帳號名稱
+ServerStrings.cs	acct.pass	Password (6 to 16 characters)	密碼（6 到 16 個字元）
+ServerStrings.cs	acct.pass2	Password again	再次輸入密碼
+ServerStrings.cs	acct.create	Create	建立
+ServerStrings.cs	acct.differ	The two passwords differ.	兩次輸入的密碼不一致。
+ServerStrings.cs	acct.working	Creating the account. This waits for the server to finish starting...	正在建立帳號。此過程會等待伺服器完成啟動...
+ServerStrings.cs	acct.failed	The account was not created	帳號建立失敗
+ServerStrings.cs	gm.open	GM rights...	GM 權限...
+ServerStrings.cs	gm.title	GM rights	GM 權限
+ServerStrings.cs	gm.head	Give or take GM rights	授予或移除 GM 權限
+ServerStrings.cs	gm.what	Pick an account or type its name. The list needs the database running, Grant and Remove need the server online. The change counts from the next login.	選擇一個帳號或輸入其名稱。讀取清單需要資料庫正在執行，授予和移除需要伺服器上線。變更在下次登入時生效。
+ServerStrings.cs	gm.pick	Account	帳號
+ServerStrings.cs	gm.name	Or type its name	或輸入其名稱
+ServerStrings.cs	gm.grant	Grant GM	授予 GM
+ServerStrings.cs	gm.remove	Remove GM	移除 GM
+ServerStrings.cs	gm.refresh	Update list	重新整理清單
+ServerStrings.cs	gm.is	(GM)	（GM）
+ServerStrings.cs	gm.none	There is no account yet. Create one first.	還沒有帳號。請先建立一個。
+ServerStrings.cs	gm.noname	Pick an account or type its name.	請選擇一個帳號或輸入其名稱。
+ServerStrings.cs	gm.working	Changing the GM rights...	正在變更 GM 權限...
+ServerStrings.cs	pw.open	Password...	密碼...
+ServerStrings.cs	pw.title	Change password	變更密碼
+ServerStrings.cs	pw.head	Give an account a new password	為帳號設定新密碼
+ServerStrings.cs	pw.what	For any account of your server: pick it or type its name, then the new password twice. The old password is not needed. The server must be online.	適用於你伺服器上的任何帳號：選擇或輸入帳號名稱，然後輸入兩次新密碼。不需要舊密碼。伺服器必須在線。
+ServerStrings.cs	pw.old	Old password	舊密碼
+ServerStrings.cs	pw.new	New password (6 to 16 characters)	新密碼（6 到 16 個字元）
+ServerStrings.cs	pw.set	Set password	設定密碼
+ServerStrings.cs	pw.working	Changing the password...	正在變更密碼...
+ServerStrings.cs	pw.my.open	My account	我的帳號
+ServerStrings.cs	pw.my.title	My account	我的帳號
+ServerStrings.cs	pw.my.head	Your account on {0}	你在 {0} 上的帳號
+ServerStrings.cs	pw.my.what	Accounts on a friend's server are made by its host: ask them for one. To change your password, fill this in and press Copy, then paste the line into the game's chat.	好友伺服器上的帳號由伺服器主人建立：請向他索取。要變更密碼，請填寫這裡並按「複製」，然後把這一行貼到遊戲聊天框中。
+ServerStrings.cs	pw.copy	Copy	複製
+ServerStrings.cs	pw.my.noold	Type your old password.	請輸入舊密碼。
+ServerStrings.cs	pw.my.oldbad	The old password has a space in it, so it cannot go on a chat line. Ask the host to set a new one.	舊密碼中有空格，無法透過聊天送出。請讓伺服器主人為你設定新密碼。
+ServerStrings.cs	pw.my.copied	Copied. In the game press Enter, paste (Ctrl+V) and press Enter. The server answers \"The password was changed\". The clipboard is emptied in {0} minutes.\nForgot the old one? The host can set a new password for you.	已複製。在遊戲中按 Enter，貼上（Ctrl+V），再按 Enter。伺服器會回覆密碼已變更。剪貼簿將在 {0} 分鐘後清空。\n忘記舊密碼？伺服器主人可以為你設定新密碼。
+ServerStrings.cs	pw.my.nocopy	Could not copy. Type in the game's chat:  .bnetaccount password OLD NEW NEW	無法複製。請在遊戲聊天中輸入：  .bnetaccount password 舊密碼 新密碼 新密碼
+ServerStrings.cs	console.title	Console menu	控制台選單
+ServerStrings.cs	console.folder	Server folder (the one with bnetserver and worldserver)	伺服器資料夾（含 bnetserver 和 worldserver 的那個）
+ServerStrings.cs	console.browse	Browse...	瀏覽...
+ServerStrings.cs	console.log	Log	日誌
+ServerStrings.cs	console.world.conf	worldserver.conf	worldserver.conf
+ServerStrings.cs	console.login.conf	bnetserver.conf	bnetserver.conf
+ServerStrings.cs	console.send	Send	傳送
+ServerStrings.cs	console.command	Command for the world server's console	傳送給世界伺服器控制台的命令
+ServerStrings.cs	console.found	Server files found.	已找到伺服器檔案。
+ServerStrings.cs	console.remote	The server selected in the launcher is \"{0}\" ({1}). This window only manages the server running on this PC.	啟動器中選擇的伺服器是「{0}」（{1}）。此視窗只管理執行在這臺電腦上的伺服器。
+ServerStrings.cs	console.nosave	Could not save the server settings: {0}	無法儲存伺服器設定：{0}
+ServerStrings.cs	console.lamp.rest	REST	REST
+ServerStrings.cs	console.lamp.db	Database	資料庫
+ServerStrings.cs	console.external	 (external)	 （外部）
+ServerStrings.cs	console.inuse	in use by another program	正被其他程式使用
+ServerStrings.cs	console.backup	Backup now	立即備份
+ServerStrings.cs	console.backup.done	Backup made: backups\\{0}	備份已建立：backups\\{0}
+ServerStrings.cs	console.restore	Restore...	恢復...
+ServerStrings.cs	console.restore.none	No backups yet. Use \"Backup now\" first (updates also make one).	尚無備份。請先使用「立即備份」（更新時也會自動備份）。
+ServerStrings.cs	console.restore.ask	Restore the backup {0}?\n\nThe server is stopped, and your current accounts, characters and bots are replaced by the ones in the backup. Anything played since then is lost.	還原備份 {0} 嗎？\n\n伺服器將停止，你當前的帳號、角色和機器人會被備份中的內容替換。此後所有的遊戲進度都將丟失失。
+ServerStrings.cs	console.restore.running	Restoring {0}...	正在恢復 {0}...
+ServerStrings.cs	console.restore.done	Restored {0}. Start the server to play.	已恢復 {0}。啟動伺服器即可遊玩。
+ServerStrings.cs	console.script.failed	{0} did not finish (exit code {1}). The last lines in the log box say why. Fix that, then run it again.	{0} 未完成（退出代碼 {1}）。日誌框的最後幾行說明了原因。請先解決問題，然後重新執行。
+ServerStrings.cs	console.sent	Sent: {0}	已傳送：{0}
+ServerStrings.cs	console.logs.world	Server.log (world)	Server.log（世界）
+ServerStrings.cs	console.logs.login	Bnet.log (login)	Bnet.log（登入）
+ServerStrings.cs	console.logs.worldout	worldserver console output	worldserver 控制台輸出
+ServerStrings.cs	console.logs.loginout	bnetserver console output	bnetserver 控制台輸出
+ServerStrings.cs	add.title	Add a server	新增伺服器
+ServerStrings.cs	add.name	Name	名稱
+ServerStrings.cs	add.name.hint	e.g. a friend's server	例如：好友的伺服器
+ServerStrings.cs	add.address	Address	地址
+ServerStrings.cs	add.address.hint	IP address or host name	IP 地址或主機名
+ServerStrings.cs	add.portal	Portal name	門戶名稱
+ServerStrings.cs	add.portal.hint	ends in .actual.battle.net	以 .actual.battle.net 結尾
+ServerStrings.cs	add.key	Public key	公開金鑰
+ServerStrings.cs	add.key.hint	64 hex characters	64 個十六進位制字元
+ServerStrings.cs	add.group	Region group	區域分組
+ServerStrings.cs	add.group.hint	2-12, not 9	2-12，不能是 9
+ServerStrings.cs	add.link	How to join a friend (certificate, address)	如何加入好友（憑證、地址）
+ServerStrings.cs	add.ok	Add server	新增伺服器
+ServerStrings.cs	add.cancel	Cancel	取消
+ServerStrings.cs	add.err.name	Give the server a name.	請為伺服器取一個名稱。
+ServerStrings.cs	add.err.dup	A server with that name already exists.	同名伺服器已存在。
+ServerStrings.cs	add.err.address	Enter the IP address or host name of the server.	請輸入伺服器的 IP 地址或主機名。
+ServerStrings.cs	add.err.portal	The portal name must end in .actual.battle.net.	門戶名稱必須以 .actual.battle.net 結尾。
+ServerStrings.cs	add.err.key	The public key must be 64 hex characters.	公開金鑰必須是 64 個十六進位制字元。
+ServerStrings.cs	add.err.group	The region group must be 2-12 (not 9).	區域分組必須是 2-12（不能是 9）。
+DayNightStrings.cs	btn.daycycle	Day and night...	晝夜...
+DayNightStrings.cs	day.title	Day and night speed (experimental)	晝夜速度
+DayNightStrings.cs	day.what	Experimental: this speeds up the realm's in-game clock, but the sky in the game may not follow it (the clock runs fast while it does not get lighter or darker). 1x (normal) is the default, as on live. Events, resets and respawns keep the real clock.	你的領域上天空從白天到黑夜的變化速度。所有人看到的天空相同。只有天空會變化：事件、重置和重新整理仍按真實時間進行。
+DayNightStrings.cs	day.x1	1x (normal)	1 倍（正常）
+DayNightStrings.cs	day.x2	2x	2 倍
+DayNightStrings.cs	day.x3	3x	3 倍
+DayNightStrings.cs	day.x5	5x	5 倍
+DayNightStrings.cs	day.x10	10x	10 倍
+DayNightStrings.cs	day.now	Now: {0}. One day takes {1} hours.	當前：{0}。一天耗時 {1} 小時。
+DayNightStrings.cs	day.own	Now: your own speed = {0}. Choosing one above replaces it.	當前：你自己的速度 = {0}。選擇上方任一項會替換它。
+DayNightStrings.cs	day.later	But {0} sets the speed too and wins: take that line out of it.	但 {0} 也設定了速度並且優先生效：請把那一行從該檔案中移除。
+DayNightStrings.cs	day.time	In the game you can also type .time day, .time night or .time auto for your own character.	在遊戲中，你也可以為自己的角色輸入 .time day、.time night 或 .time auto。
+DayNightStrings.cs	day.saved	Saved: {0}.	已儲存：{0}。
+DayNightStrings.cs	day.restart	A running server restarts when you close this window, so the new speed takes effect.	關閉此視窗時，正在執行的伺服器會重啟，使新速度生效。
+MainStrings.cs	play.norunner	{0} is a Windows program and needs Proton or Wine here, and none was found. Install one (Steam Deck: GE-Proton with ProtonUp-Qt), pick it in Settings > Configure launch method, then press PLAY again.	{0} 是 Windows 程式，在這裡需要 Proton 或 Wine，但沒有找到。請安裝其中一個（Steam Deck：用 ProtonUp-Qt 安裝 GE-Proton），在 設定 > 設定啟動方式 中選擇它，然後再次點選 PLAY。
+MainStrings.cs	play.runnerchosen	No game start command was set: using {0} (change it in Settings > Configure launch method).	未設定遊戲啟動指令：將使用 {0}（可在 設定 > 設定啟動方式 中更改）。
+LocalizationTable.cs	bots.living	Living world	活力世界
+LocalizationTable.cs	bots.livingsub	{0} awake\nwhole continent\n16 GB or more	{0} 個活躍\n整個大陸\n16 GB 或更多
+LocalizationTable.cs	bots.livingsmall	whole continent\nneeds 16 GB\nthis PC: {0} GB	整個大陸\n需要 16 GB\n本機：{0} GB
+LocalizationTable.cs	bots.livingwhat	Living world: about 600 bots stay awake across the whole continent you are on, levelling and travelling even far from you. The server then uses about 6 to 7 GB of memory.	活力世界：約 600 個機器人在你所在的整個大陸上保持活躍，即使離你很遠也會升級和旅行。伺服器此時約使用 6 到 7 GB 記憶體。
+LocalizationTable.cs	bots.livingsaved	Bots now fill the whole continent you are on, not only the area around you.	現在機器人會遍布你所在的整個大陸，而不只是你周圍。
+LocalizationTable.cs	bots.livingalso	The Living world file ({0}) is there too, so the bots fill the whole continent.	活力世界檔案（{0}）也在，所以機器人會遍布整個大陸。
+LocalizationTable.cs	bots.livingtight	This PC has {0} GB of memory. Living world keeps about 600 bots awake across the whole continent: the server alone uses about 6 to 7 GB, and the game 3 to 5 GB more. It works with {0} GB, but close other big programs (browsers, other games) while you play.\n\nYes: use Living world.\nNo: keep the bots as they are.	本機有 {0} GB 記憶體。活力世界會讓約 600 個機器人在整個大陸上保持活躍：光是伺服器就約使用 6 到 7 GB，遊戲還需要 3 到 5 GB。{0} GB 可以執行，但遊戲時請關閉其他大型程式（瀏覽器、其他遊戲）。\n\n是：使用活力世界。\n否：保持機器人設定不變。
+LocalizationTable.cs	bots.livingunknown	The launcher could not read how much memory this PC has. Living world keeps about 600 bots awake across the whole continent and needs 16 GB of memory or more (24 GB to be comfortable): the server alone uses about 6 to 7 GB.\n\nYes: use Living world.\nNo: keep the bots as they are.	啟動器無法讀取本機的記憶體大小。活力世界會讓約 600 個機器人在整個大陸上保持活躍，需要 16 GB 或更多記憶體（24 GB 較寬裕）：光是伺服器就約使用 6 到 7 GB。\n\n是：使用活力世界。\n否：保持機器人設定不變。
+MainStrings.cs	update.download	Download	下載
+MainStrings.cs	update.fromzip	From a zip...	從 zip 安裝...
+MainStrings.cs	update.zip.pick	Choose the Bots repack zip	選擇機器人整合包 zip
+MainStrings.cs	update.zip.type	Bots repack	機器人整合包
+MainStrings.cs	update.zip.ask	Do you want to install an update package (zip) you already have instead? The server is stopped and restarted, characters are kept and a backup is made first.	要改為安裝你已有的更新包（zip）嗎？伺服器會停止並重新啟動，角色會保留，並會先建立備份。
+MainStrings.cs	update.copy	This launcher is an old copy: {0}, from {1}. Updates replace the launcher's own file, never a renamed or copied one.\n\nClose this window and start {2} instead (a shortcut may still point to the copy).	此啟動器是舊的副本：{0}，日期 {1}。更新只會取代啟動器的原始檔案，不會取代改名或複製的檔案。\n\n請關閉此視窗，改為啟動 {2}（捷徑可能仍指向該副本）。
+SetupText.cs	btn.back	Back	上一步
+SetupText.cs	btn.next	Next	下一步
+SetupText.cs	btn.finish	Finish	完成
+SetupText.cs	btn.cancel	Cancel	取消
+LocalizationTable.cs	build.olderplays	Your game is build {0}; this release is made for build {1}. Older builds still work, but if the login fails (a certificate error, for example), update the game with Battle.net (WoW Forever) first.	你的遊戲版本是 {0}；此版本是為 {1} 製作的。較舊的版本仍可使用，但如果登入失敗（例如憑證錯誤），請先用 Battle.net 更新遊戲（WoW Forever）。
+LocalizationTable.cs	relay.second	Playing \"{0}\" while your own server runs. If the game is cut off when it joins the realm, {0}'s realm hands out 127.0.0.1 as its address: set its realm address to that PC's network address.	你正在「{0}」上遊玩，同時自己的伺服器也在執行。如果進入伺服器時斷線，表示 {0} 給出的位址是 127.0.0.1：請把它的 realm 位址改為那台電腦的網路位址。
+SetupText.cs	welcome.setup	Set up my server	設定我的伺服器
+SetupText.cs	welcome.setup.what	Your own server with bots on this PC. A guided setup: game folder, start command, server folder, certificate, hosts line and your first account.	在這台電腦上執行你自己的機器人伺服器。逐步設定：遊戲資料夾、啟動指令、伺服器資料夾、憑證、hosts 行和你的第一個帳號。
+SetupText.cs	welcome.own.what	Nothing is made for you. For a server you built and run yourself on this PC: the setup asks for its folder and connects your game to it.	不會為你建立任何內容。適用於你在這台電腦上自行編譯並執行的伺服器：設定會詢問其資料夾，並讓遊戲連線到它。
+SetupText.cs	welcome.install	Install my server	安裝我的伺服器
+SetupText.cs	welcome.install.what	Your own server with bots on this PC, in one click: the database, your game's map data, the certificate, the add-on and the shortcuts. About 20 to 40 minutes the first time.	一鍵在這台電腦上架設你自己的機器人伺服器：資料庫、來自你遊戲的地圖資料、憑證、插件和捷徑。首次約需 20 到 40 分鐘。
+SetupText.cs	install.title	Install	安裝
+SetupText.cs	install.ready.head	Install WoW Forever Bots on this PC	在這台電腦上安裝 WoW Forever Bots
+SetupText.cs	install.ready.what	This folder is not installed yet. The install sets up the database, the certificate and the ForeverBots add-on, builds the map data from your own game, and starts the server.	此資料夾尚未安裝。安裝程式會設定資料庫、憑證和 ForeverBots 插件，用你自己的遊戲產生地圖資料，然後啟動伺服器。
+SetupText.cs	install.folder	Package folder	安裝包資料夾
+SetupText.cs	install.game	Game folder	遊戲資料夾
+SetupText.cs	install.space	Free space	可用空間
+SetupText.cs	install.browse	Browse...	瀏覽...
+SetupText.cs	install.game.looking	Looking for your game folder...	正在尋找遊戲資料夾...
+SetupText.cs	install.game.ok	✓ Build {0}: the server accepts this client	✓ 版本 {0}：伺服器接受此用戶端
+SetupText.cs	install.game.none	No game folder found. Press Browse and choose the folder of your WoW Forever game.	找不到遊戲資料夾。請按「瀏覽」，選擇你的 WoW Forever 遊戲資料夾。
+SetupText.cs	install.game.untested	! Build {0} is newer than this package was tested with. Install asks whether to play it anyway, at your own risk.	! 版本 {0} 比此安裝包測試過的版本更新。安裝時會詢問是否仍要使用，風險自負。
+SetupText.cs	install.game.bad	✗ Build {0}: this server does not accept it. Choose another game folder.	✗ 版本 {0}：此伺服器不接受。請選擇其他遊戲資料夾。
+SetupText.cs	install.space.ok	{0} free. About 50 GB are needed while the game data is built; 3 GB stay.	可用 {0}。產生遊戲資料時約需 50 GB；完成後佔用 3 GB。
+SetupText.cs	install.space.low	Only {0} free, about 50 GB are needed. Free some space before you install.	僅剩 {0}。產生遊戲資料時約需 50 GB。請先釋放空間，否則安裝可能中斷。
+SetupText.cs	install.space.unknown	About 50 GB are needed while the game data is built; 3 GB stay.	產生遊戲資料時約需 50 GB；完成後佔用 3 GB。
+SetupText.cs	install.note.win	About 20 to 40 minutes the first time. Windows asks for permission when a step needs it: the certificate and the hosts line, and the add-on if the game folder is protected.	首次約需 20 到 40 分鐘。某些步驟需要時，Windows 會詢問權限：憑證和 hosts 行，以及遊戲資料夾受保護時的插件。
+SetupText.cs	install.note.linux	About 20 to 40 minutes the first time. Your system asks for your password when a step needs it (certificate and hosts entry).	首次約需 20 到 40 分鐘。某些步驟（憑證和 hosts 項目）需要時，系統會要求輸入密碼。
+SetupText.cs	install.note.mac	About 20 to 40 minutes the first time. Your Mac asks for your password when a step needs it (certificate and hosts entry).	首次約需 20 到 40 分鐘。某些步驟（憑證和 hosts 項目）需要時，Mac 會要求輸入密碼。
+SetupText.cs	install.btn.install	Install	安裝
+SetupText.cs	install.btn.retry	Try again	重試
+SetupText.cs	install.btn.log	Open log	開啟日誌
+SetupText.cs	install.btn.account	Create account	建立帳號
+SetupText.cs	install.cancelled	The install was stopped. The steps that are done are kept.	安裝已停止。已完成的步驟會保留。
+SetupText.cs	install.run.head	Installing... step {0} of {1}	正在安裝... 第 {0} 步，共 {1} 步
+SetupText.cs	install.run.starting	Starting the install...	正在開始安裝...
+SetupText.cs	install.run.slow	The slow part: 10 to 20 minutes. You can minimise this window; the install keeps running.	最慢的一步：10 到 20 分鐘。你可以最小化此視窗，安裝會繼續進行。
+SetupText.cs	install.run.perm	A permission window may be waiting for you (certificate and hosts entry). Answer it so the install can go on.	可能有一個權限視窗正在等待你的確認（憑證和 hosts 項目）。請回應，安裝才能繼續。
+SetupText.cs	install.done.head	The install is finished	安裝已完成
+SetupText.cs	install.done.next	Next: create your account, then press PLAY.	下一步：建立帳號，然後按「立即進入遊戲」。
+SetupText.cs	install.fail.head	The install stopped at step {0} of {1}	安裝在第 {0} 步（共 {1} 步）停止
+SetupText.cs	install.fail.nostart	The install did not start	安裝未能開始
+SetupText.cs	install.fail.fix	Fix that, then press Try again: the steps already done are kept.	請解決該問題，然後按「重試」：已完成的步驟會保留。
+SetupText.cs	install.cancel.ask	Stop the install?\n\nThe steps that are done are kept. Press Install again to go on from there.	停止安裝嗎？\n\n已完成的步驟會保留。再按一次「安裝」即可從該處繼續。
+SetupText.cs	install.cancel.yes	Stop the install	停止安裝
+SetupText.cs	install.cancel.no	Keep installing	繼續安裝
+SetupText.cs	install.step.1	Checking the folder	檢查資料夾
+SetupText.cs	install.step.2	Finding your WoW Forever game folder	尋找 WoW Forever 遊戲資料夾
+SetupText.cs	install.step.3	Setting up the database	設定資料庫
+SetupText.cs	install.step.4	Game data (maps) from your own client	從你的用戶端產生遊戲資料（地圖）
+SetupText.cs	install.step.5	Certificate and hosts entry	憑證和 hosts 項目
+SetupText.cs	install.step.6	Installing the ForeverBots add-on	安裝 ForeverBots 插件
+SetupText.cs	install.step.7	Application menu and desktop shortcuts	應用程式選單和桌面捷徑
+SetupText.cs	install.step.7.win	Start Menu and Desktop shortcuts	開始功能表和桌面捷徑
+SetupText.cs	install.step.7.mac	Applications and Desktop shortcuts	應用程式和桌面捷徑
+SetupText.cs	install.step.8	Starting the server	啟動伺服器
+SetupText.cs	install.data	Game data	遊戲資料
+SetupText.cs	install.data.browse	Folder with game data (an install folder or its server/data)	包含遊戲資料的資料夾（安裝資料夾或其中的 server/data）
+SetupText.cs	install.data.looking	Looking for game data of an earlier install...	正在尋找先前安裝的遊戲資料...
+SetupText.cs	install.data.extract	Extract from my game (10 to 20 minutes)	從我的遊戲中擷取（10 到 20 分鐘）
+SetupText.cs	install.data.none	No game data of an earlier install was found next to this folder. Browse to pick one.	在此資料夾旁找不到先前安裝的遊戲資料。按「瀏覽」可自行選擇。
+SetupText.cs	install.data.none.picked	No game data in that folder.	該資料夾中沒有遊戲資料。
+SetupText.cs	install.data.counts	{0} map files, {1} pathfinding maps	{0} 個地圖檔案，{1} 個尋路地圖
+SetupText.cs	install.data.unfinished	 (not finished)	（未完成）
+SetupText.cs	install.data.copy	Copy the complete data of {0} (skips the extraction)	複製 {0} 的完整資料（跳過擷取）
+SetupText.cs	install.data.finish	Copy the unfinished data of {0}, build what is missing	複製 {0} 的未完成資料，並產生缺少的部分
+SetupText.cs	install.data.fresh	Do not copy: extract everything from my game	不複製：全部從我的遊戲中擷取
+SetupText.cs	install.data.fresh.info	Takes 10 to 20 minutes and about 45 GB of free space while it runs.	需要 10 到 20 分鐘，執行期間約佔用 45 GB 可用空間。
+SetupText.cs	install.data.keep	Keep the game data of this folder (skips the extraction)	保留此資料夾中的遊戲資料（跳過擷取）
+SetupText.cs	install.data.continue	Continue where the extraction stopped	從上次停止的地方繼續擷取
+SetupText.cs	install.data.again	Delete it and extract the game data again	刪除並重新擷取遊戲資料
+SetupText.cs	install.data.again.info	The data in this folder is deleted first. Takes 10 to 20 minutes.	會先刪除此資料夾中的資料。需要 10 到 20 分鐘。
+SetupText.cs	install.data.own	Already in this folder: {0}.	此資料夾中已有：{0}。
+SetupText.cs	install.data.own.partial	Not finished in this folder: {0}. Only what is missing is built.	此資料夾中未完成：{0}。只會產生缺少的部分。
+SetupText.cs	install.data.stale	Not used: {0} ({1}).	未使用：{0}（{1}）。
+SetupText.cs	install.data.stale.own	This folder's data was {0}. It is kept; extract again if the server does not start.	此資料夾中資料的狀態：{0}。資料會保留；如果伺服器無法啟動，請重新擷取。
+StartHelpStrings.cs	help.runtime.old	This PC has an old Microsoft Visual C++ runtime (version {0}). The server and the map tools can crash with it.\n\nInstall the current one from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	此電腦上的 Microsoft Visual C++ 執行階段版本過舊（{0}），可能導致伺服器和地圖工具當機。\n\n現在安裝 Microsoft 的最新版本嗎？大約 25 MB，Windows 會要求一次權限。您的角色不受影響。
+StartHelpStrings.cs	help.runtime.missing	A part of the Microsoft Visual C++ runtime is missing on this PC ({0}). The database and the server cannot start without it.\n\nInstall it from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	此電腦缺少 Microsoft Visual C++ 執行階段的一部分（{0}）。沒有它，資料庫和伺服器無法啟動。\n\n現在從 Microsoft 安裝嗎？大約 25 MB，Windows 會要求一次權限。您的角色不受影響。
+StartHelpStrings.cs	help.runtime.work	Installing the Microsoft Visual C++ runtime. Press Yes when Windows asks...	正在安裝 Microsoft Visual C++ 執行階段。Windows 詢問時請按「是」……
+StartHelpStrings.cs	help.runtime.failed	The Microsoft Visual C++ runtime could not be installed, or Windows still uses the old files.\n\nRestart the PC and open the launcher again. If the question comes back, download the installer from Microsoft, run it and choose Install or Repair.	無法安裝 Microsoft Visual C++ 執行階段，或者 Windows 仍在使用舊檔案。\n\n請重新啟動電腦並再次開啟啟動器。如果再次出現此提示，請從 Microsoft 下載安裝程式，執行後選擇「安裝」或「修復」。
+StartHelpStrings.cs	help.btn.install	Install	安裝
+StartHelpStrings.cs	help.btn.download	Download	下載
+StartHelpStrings.cs	help.btn.later	Later	稍後

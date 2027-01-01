@@ -1,0 +1,146 @@
+using System.Globalization;
+using WowForeverLauncher.Core.Localization;
+
+namespace WowForeverLauncher.App.Server;
+
+/// <summary>
+/// Texts of the SERVER tab and its windows that the original had no key for (it ran PowerShell scripts there; the native launcher does the work
+/// itself), plus the English literals of the original's Add dialog. English and Russian; every other text comes from <see cref="Localizer"/>.
+/// </summary>
+internal static class ServerStrings
+{
+    private static readonly Dictionary<string, (string En, string Ru)> Table = new()
+    {
+        ["yes"] = ("Yes", "Да"),
+        ["mysql.title"] = ("MySQL database", "База данных MySQL"),
+        ["mysql.what"] = ("The MySQL that came with this repack. The game servers keep their accounts and characters in it, so it has to run while they do. Stopping it under running servers makes them fail.", "MySQL, которая идёт в комплекте с этой сборкой. В ней серверы хранят аккаунты и персонажей, поэтому она должна работать, пока работают они. Если остановить её под работающими серверами, они упадут."),
+        ["mysql.btn.running"] = ("MySQL: running (port {0})", "MySQL: работает (порт {0})"),
+        ["mysql.btn.stopped"] = ("MySQL: stopped", "MySQL: остановлена"),
+        ["mysql.btn.starting"] = ("MySQL: starting...", "MySQL: запускается..."),
+        ["mysql.btn.stopping"] = ("MySQL: stopping...", "MySQL: останавливается..."),
+        ["mysql.btn.taken"] = ("MySQL: port {0} used by another program", "MySQL: порт {0} занят другой программой"),
+        ["mysql.info.running"] = ("pid {0}   port {1}", "pid {0}   порт {1}"),
+        ["mysql.info.stopped"] = ("port {0}", "порт {0}"),
+        ["mysql.info.taken"] = ("port {0} is held by another program (usually another MySQL on this PC)", "порт {0} занят другой программой (обычно другой MySQL на этом ПК)"),
+        ["mysql.ask.start"] = ("MySQL is not running. The game servers keep their accounts and characters in it and stop at once without it (port {0}).\n\nStart MySQL too?", "MySQL не запущена. В ней игровые серверы хранят аккаунты и персонажей, без неё они сразу останавливаются (порт {0}).\n\nЗапустить и MySQL?"),
+        ["mysql.ask.stop"] = ("The game servers are running and need MySQL. Stop MySQL anyway?", "Игровые серверы работают и используют MySQL. Всё равно остановить MySQL?"),
+        ["mysql.ask.restart"] = ("The game servers are running and need MySQL. Restart MySQL anyway? They lose the database for a moment and may have to be restarted too.", "Игровые серверы работают и используют MySQL. Всё равно перезапустить MySQL? Серверы на время потеряют базу данных, возможно, их тоже придётся перезапустить."),
+        ["mysql.withserver"] = ("Stop MySQL too when I stop the server", "Останавливать и MySQL, когда я останавливаю сервер"),
+        ["mysql.keep.servers"] = ("MySQL keeps running: a game server is still using it.", "MySQL продолжает работать: её ещё использует игровой сервер."),
+        ["mysql.keep.backup"] = ("MySQL keeps running: a backup or restore is still using it.", "MySQL продолжает работать: идёт создание или восстановление резервной копии."),
+        ["no"] = ("No", "Нет"),
+        ["tab.nonative"] = ("This server was not installed from a Bots repack, so the launcher cannot update it.\n\nDownload the newer server build from the project's releases page and replace the server files; characters and accounts stay in the database.\n\nOpen the releases page now?", "Этот сервер установлен не из сборки Bots, поэтому лаунчер не может его обновить.\n\nСкачайте новую сборку сервера на странице релизов проекта и замените файлы сервера; персонажи и аккаунты остаются в базе данных.\n\nОткрыть страницу релизов?"),
+        ["tab.noserver"] = ("No server folder is set yet. The server window asks for it.", "Папка сервера ещё не задана. Её спросит окно сервера."),
+        ["tab.hostneeds"] = ("Host for friends needs this PC's own server: set its folder in the Console menu first.", "Для «Игры с друзьями» нужен собственный сервер на этом ПК: сначала задайте его папку в консольном меню."),
+        ["tab.notlocal"] = ("The selected server is not on this PC. Pick \"This PC (own server)\" on the right to control a server here.", "Выбранный сервер не на этом ПК. Выберите «This PC (own server)» справа, чтобы управлять сервером здесь."),
+        ["tab.stopped"] = ("Stopped.", "Остановлено."),
+        ["tab.failed.cancel"] = ("Cancelled.", "Отменено."),
+        ["acct.title"] = ("Create account", "Создать аккаунт"),
+        ["acct.head"] = ("A login for the game on your server", "Аккаунт для игры на вашем сервере"),
+        ["acct.what"] = ("The account is made through your running server with its own console command. The server must be online. In the game you log in with the name and the password you choose here.", "Аккаунт создаётся через ваш запущенный сервер его собственной консольной командой. Сервер должен быть в сети. В игре вы входите с именем и паролем, которые зададите здесь."),
+        // a player account unless this is ticked (1 Dec 2026; before, only the A option in the server window made a GM)
+        ["acct.gmbox"] = ("Game Master: this account gets the GM commands (.gm on, .tele and more)", "Гейм-мастер: аккаунт получит команды ГМ (.gm on, .tele и другие)"),
+        ["acct.name"] = ("Account name", "Имя аккаунта"),
+        ["acct.pass"] = ("Password (6 to 16 characters)", "Пароль (от 6 до 16 символов)"),
+        ["acct.pass2"] = ("Password again", "Пароль ещё раз"),
+        ["acct.create"] = ("Create", "Создать"),
+        ["acct.differ"] = ("The two passwords differ.", "Пароли не совпадают."),
+        ["acct.working"] = ("Creating the account. This waits for the server to finish starting...", "Создаю аккаунт. Это ждёт, пока сервер закончит запуск..."),
+        ["acct.failed"] = ("The account was not created", "Аккаунт не создан"),
+        ["gm.open"] = ("GM rights...", "Права ГМ..."),
+        ["gm.title"] = ("GM rights", "Права ГМ"),
+        ["gm.head"] = ("Give or take GM rights", "Выдать или забрать права ГМ"),
+        ["gm.what"] = ("Pick an account or type its name. The list needs the database running, Grant and Remove need the server online. The change counts from the next login.",
+            "Выберите аккаунт или введите его имя. Для списка нужна запущенная база данных, для «Выдать» и «Забрать» нужен сервер в сети. Изменение действует со следующего входа."),
+        ["gm.pick"] = ("Account", "Аккаунт"),
+        ["gm.name"] = ("Or type its name", "Или введите имя"),
+        ["gm.grant"] = ("Grant GM", "Выдать ГМ"),
+        ["gm.remove"] = ("Remove GM", "Забрать ГМ"),
+        ["gm.refresh"] = ("Update list", "Обновить список"),
+        ["gm.is"] = ("(GM)", "(ГМ)"),
+        ["gm.none"] = ("There is no account yet. Create one first.", "Аккаунтов пока нет. Сначала создайте аккаунт."),
+        ["gm.noname"] = ("Pick an account or type its name.", "Выберите аккаунт или введите его имя."),
+        ["gm.working"] = ("Changing the GM rights...", "Меняю права ГМ..."),
+        // account passwords (10 Dec 2026): the host changes any account through the console, a friend their own through the game's chat
+        ["pw.open"] = ("Password...", "Пароль..."),
+        ["pw.title"] = ("Change password", "Сменить пароль"),
+        ["pw.head"] = ("Give an account a new password", "Задать аккаунту новый пароль"),
+        ["pw.what"] = ("For any account of your server: pick it or type its name, then the new password twice. The old password is not needed. The server must be online.",
+            "Для любого аккаунта вашего сервера: выберите его или введите имя, затем дважды новый пароль. Старый пароль не нужен. Сервер должен быть в сети."),
+        ["pw.old"] = ("Old password", "Старый пароль"),
+        ["pw.new"] = ("New password (6 to 16 characters)", "Новый пароль (от 6 до 16 символов)"),
+        ["pw.set"] = ("Set password", "Задать пароль"),
+        ["pw.working"] = ("Changing the password...", "Меняю пароль..."),
+        ["pw.my.open"] = ("My account", "Мой аккаунт"),
+        ["pw.my.title"] = ("My account", "Мой аккаунт"),
+        ["pw.my.head"] = ("Your account on {0}", "Ваш аккаунт на {0}"),
+        ["pw.my.what"] = ("Accounts on a friend's server are made by its host: ask them for one. To change your password, fill this in and press Copy, then paste the line into the game's chat.",
+            "Аккаунты на сервере друга создаёт его хозяин: попросите его. Чтобы сменить пароль, заполните поля, нажмите «Копировать» и вставьте строку в чат игры."),
+        ["pw.copy"] = ("Copy", "Копировать"),
+        ["pw.my.noold"] = ("Type your old password.", "Введите старый пароль."),
+        ["pw.my.oldbad"] = ("The old password has a space in it, so it cannot go on a chat line. Ask the host to set a new one.",
+            "В старом пароле есть пробел, поэтому его нельзя отправить в чат. Попросите хозяина сервера задать новый."),
+        ["pw.my.copied"] = ("Copied. In the game press Enter, paste (Ctrl+V) and press Enter. The server answers \"The password was changed\". The clipboard is emptied in {0} minutes.\nForgot the old one? The host can set a new password for you.",
+            "Скопировано. В игре нажмите Enter, вставьте (Ctrl+V) и нажмите Enter. Сервер ответит, что пароль изменён. Буфер обмена очистится через {0} мин.\nЗабыли старый? Хозяин сервера может задать вам новый пароль."),
+        ["pw.my.nocopy"] = ("Could not copy. Type in the game's chat:  .bnetaccount password OLD NEW NEW", "Не удалось скопировать. Введите в чате игры:  .bnetaccount password СТАРЫЙ НОВЫЙ НОВЫЙ"),
+        ["console.title"] = ("Console menu", "Консольное меню"),
+        ["console.folder"] = ("Server folder (the one with bnetserver and worldserver)", "Папка сервера (в которой bnetserver и worldserver)"),
+        ["console.browse"] = ("Browse...", "Обзор..."),
+        ["console.log"] = ("Log", "Журнал"),
+        ["console.world.conf"] = ("worldserver.conf", "worldserver.conf"),
+        ["console.login.conf"] = ("bnetserver.conf", "bnetserver.conf"),
+        ["console.send"] = ("Send", "Отправить"),
+        ["console.command"] = ("Command for the world server's console", "Команда для консоли мирового сервера"),
+        ["console.found"] = ("Server files found.", "Файлы сервера найдены."),
+        ["console.remote"] = ("The server selected in the launcher is \"{0}\" ({1}). This window only manages the server running on this PC.", "В лаунчере выбран сервер «{0}» ({1}). Это окно управляет только сервером на этом ПК."),
+        ["console.nosave"] = ("Could not save the server settings: {0}", "Не удалось сохранить настройки сервера: {0}"),
+        ["console.lamp.rest"] = ("REST", "REST"),
+        ["console.lamp.db"] = ("Database", "База данных"),
+        ["console.external"] = (" (external)", " (внешний)"),
+        ["console.inuse"] = ("in use by another program", "занят другой программой"),
+        ["console.backup"] = ("Backup now", "Резервная копия"),
+        ["console.backup.done"] = ("Backup made: backups\\{0}", "Резервная копия готова: backups\\{0}"),
+        ["console.restore"] = ("Restore...", "Восстановить..."),
+        ["console.restore.none"] = ("No backups yet. Use \"Backup now\" first (updates also make one).", "Резервных копий пока нет. Сначала нажмите «Резервная копия» (обновления тоже делают её)."),
+        ["console.restore.ask"] = ("Restore the backup {0}?\n\nThe server is stopped, and your current accounts, characters and bots are replaced by the ones in the backup. Anything played since then is lost.", "Восстановить резервную копию {0}?\n\nСервер будет остановлен, а текущие аккаунты, персонажи и боты будут заменены сохранёнными в копии. Всё, что было сыграно после неё, пропадёт."),
+        ["console.restore.running"] = ("Restoring {0}...", "Восстановление {0}..."),
+        ["console.restore.done"] = ("Restored {0}. Start the server to play.", "Копия {0} восстановлена. Запустите сервер, чтобы играть."),
+        ["console.script.failed"] = ("{0} did not finish (exit code {1}). The last lines in the log box say why. Fix that, then run it again.", "{0} не завершился (код {1}). Причина указана в последних строках журнала. Устраните её и запустите снова."),
+        ["console.sent"] = ("Sent: {0}", "Отправлено: {0}"),
+        ["console.logs.world"] = ("Server.log (world)", "Server.log (мир)"),
+        ["console.logs.login"] = ("Bnet.log (login)", "Bnet.log (вход)"),
+        ["console.logs.worldout"] = ("worldserver console output", "вывод консоли worldserver"),
+        ["console.logs.loginout"] = ("bnetserver console output", "вывод консоли bnetserver"),
+        ["add.title"] = ("Add a server", "Добавить сервер"),
+        ["add.name"] = ("Name", "Название"),
+        ["add.name.hint"] = ("e.g. a friend's server", "например, сервер друга"),
+        ["add.address"] = ("Address", "Адрес"),
+        ["add.address.hint"] = ("IP address or host name", "IP-адрес или имя хоста"),
+        ["add.portal"] = ("Portal name", "Имя портала"),
+        ["add.portal.hint"] = ("ends in .actual.battle.net", "заканчивается на .actual.battle.net"),
+        ["add.key"] = ("Public key", "Публичный ключ"),
+        ["add.key.hint"] = ("64 hex characters", "64 шестнадцатеричных символа"),
+        ["add.group"] = ("Region group", "Группа региона"),
+        ["add.group.hint"] = ("2-12, not 9", "2-12, но не 9"),
+        ["add.link"] = ("How to join a friend (certificate, address)", "Как подключиться к другу (сертификат, адрес)"),
+        ["add.ok"] = ("Add server", "Добавить"),
+        ["add.cancel"] = ("Cancel", "Отмена"),
+        ["add.err.name"] = ("Give the server a name.", "Укажите название сервера."),
+        ["add.err.dup"] = ("A server with that name already exists.", "Сервер с таким названием уже есть."),
+        ["add.err.address"] = ("Enter the IP address or host name of the server.", "Введите IP-адрес или имя хоста сервера."),
+        ["add.err.portal"] = ("The portal name must end in .actual.battle.net.", "Имя портала должно заканчиваться на .actual.battle.net."),
+        ["add.err.key"] = ("The public key must be 64 hex characters.", "Публичный ключ должен состоять из 64 шестнадцатеричных символов."),
+        ["add.err.group"] = ("The region group must be 2-12 (not 9).", "Группа региона должна быть от 2 до 12 (кроме 9)."),
+    };
+
+    public static string T(string key) => T(key, Localizer.Current.Language);
+
+    public static string T(string key, string language)
+    {
+        if (!Table.TryGetValue(key, out var entry))
+            return Localizer.Current.Has(key) ? Localizer.Current.T(key) : key;
+        return Localizer.Pick("ServerStrings.cs", key, entry, language);
+    }
+
+    public static string T(string key, params object[] args) => string.Format(CultureInfo.CurrentCulture, T(key), args);
+}

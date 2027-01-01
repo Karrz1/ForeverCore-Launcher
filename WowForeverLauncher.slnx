@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WowForeverLauncher.Core/WowForeverLauncher.Core.csproj" />
+    <Project Path="src/WowForeverLauncher.App/WowForeverLauncher.App.csproj" />
+    <Project Path="src/WowForeverLauncher.Trust.WinePrefix/WowForeverLauncher.Trust.WinePrefix.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WowForeverLauncher.Core.Tests/WowForeverLauncher.Core.Tests.csproj" />
+    <Project Path="tests/WowForeverLauncher.App.Tests/WowForeverLauncher.App.Tests.csproj" />
+  </Folder>
+</Solution>

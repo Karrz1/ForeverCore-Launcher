@@ -1,0 +1,14 @@
+using System;
+namespace WoWForeverBots;
+public static class HostState
+{
+	public static byte[] HexBytes(string hex)
+	{
+		byte[] array = new byte[hex.Length / 2];
+		for (int i = 0; i < array.Length; i++)
+		{
+			array[i] = Convert.ToByte(hex.Substring(i * 2, 2), 16);
+		}
+		return array;
+	}
+}

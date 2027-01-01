@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>WowForeverLauncher.Core</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WowForeverLauncher.Core.Tests" />
+  </ItemGroup>
+  <!-- the player's settings file template (the package's copy wins when it is there) -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\tools\repack\templates\zz-9-local.conf" LogicalName="LocalSettingsTemplate.conf" Link="Config\zz-9-local.conf" />
+  </ItemGroup>
+  <!-- the players' translations (French, Spanish, Simplified and Traditional Chinese, Korean): Localization/LauncherTranslations.cs -->
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\Translations\*.tsv" LogicalName="Translations.%(Filename).tsv" />
+  </ItemGroup>
+  <!-- the macOS client workspace: the shared hook source, the hook template and the trust bridge -->
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\mac-client\*.c" LogicalName="WowForeverLauncher.Core.Resources.mac-client.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Resources\mac-client\*.h" LogicalName="WowForeverLauncher.Core.Resources.mac-client.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Resources\mac-client\*.dylib" LogicalName="WowForeverLauncher.Core.Resources.mac-client.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Resources\mac-client\*.json" LogicalName="WowForeverLauncher.Core.Resources.mac-client.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <!-- some parts of the native Mac client workspace are not in this repository: Resources/mac-client/README.md -->
+  <Target Name="NoteMissingMacClientParts" BeforeTargets="BeforeBuild"
+          Condition="!Exists('Resources\mac-client\forever-trust.dylib') Or !Exists('Resources\mac-client\hook-template.json')">
+    <Message Importance="high" Text="This build can't prepare the native Mac client: see src/WowForeverLauncher.Core/Resources/mac-client/README.md. Windows and Linux are not affected." />
+  </Target>
+  <!-- release signing: public keys only (Update/ReleaseKeys/README.txt); a file with a private part stops the build -->
+  <ItemGroup>
+    <ReleaseKeyFile Include="Update\ReleaseKeys\*.xml" />
+    <EmbeddedResource Include="Update\ReleaseKeys\*.xml" LogicalName="ReleaseKeys.%(Filename).xml" />
+  </ItemGroup>
+  <Target Name="RefusePrivateReleaseKeys" BeforeTargets="BeforeBuild" Condition="'@(ReleaseKeyFile)' != ''">
+    <Error Condition="$([System.IO.File]::ReadAllText('%(ReleaseKeyFile.FullPath)').Contains('&lt;D&gt;'))"
+           Text="%(ReleaseKeyFile.Identity) holds a PRIVATE key. Only the public key (Modulus and Exponent) belongs in Update\ReleaseKeys." />
+  </Target>
+</Project>

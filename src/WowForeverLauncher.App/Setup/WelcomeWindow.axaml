@@ -1,0 +1,22 @@
+<skin:ForeverWindow xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:skin="using:WowForeverLauncher.App.Skin"
+                    x:Class="WowForeverLauncher.App.Setup.WelcomeWindow"
+                    Title="Welcome"
+                    WindowStartupLocation="CenterOwner"
+                    DesignWidth="680" DesignHeight="404" DragHeight="56" LanguageLeft="500" ArtName="setup" ShowLogo="False" ShowLanguageButtons="True">
+  <!-- The original StartForm (680 x 520): title in the framed header, the question, three buttons with what each one does on its right. -->
+  <Canvas Width="680" Height="520">
+    <skin:PanelHeader x:Name="TitleText" Canvas.Left="24" Canvas.Top="130" PointSize="16" Outlined="False" />
+    <skin:OutlineText x:Name="HeadText" Canvas.Left="44" Canvas.Top="196" Width="592" Height="26" Kind="Head" PointSize="13" Color="White" />
+
+    <skin:FButton x:Name="SetupButton" Canvas.Left="44" Canvas.Top="242" Width="230" Height="40" />
+    <skin:OutlineText x:Name="SetupWhat" Canvas.Left="288" Canvas.Top="232" Width="348" Height="60" CenterVertically="True" Kind="Label" PointSize="9.5" />
+
+    <skin:FButton x:Name="JoinButton" Canvas.Left="44" Canvas.Top="316" Width="230" Height="40" />
+    <skin:OutlineText x:Name="JoinWhat" Canvas.Left="288" Canvas.Top="306" Width="348" Height="60" CenterVertically="True" Kind="Label" PointSize="9.5" />
+
+    <skin:FButton x:Name="OwnButton" Canvas.Left="44" Canvas.Top="390" Width="230" Height="40" />
+    <skin:OutlineText x:Name="OwnWhat" Canvas.Left="288" Canvas.Top="380" Width="348" Height="60" CenterVertically="True" Kind="Label" PointSize="9.5" />
+  </Canvas>
+</skin:ForeverWindow>

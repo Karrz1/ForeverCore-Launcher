@@ -1,0 +1,947 @@
+# French launcher texts by Nekorasu77 (GitHub issue #19 on Karrz1/Karrz-playerbots-wow-forever), 21 Nov 2026. Columns: file, key, English, French.
+LocalizationTable.cs	app	WoW Forever Bots	WoW Forever Bots
+LocalizationTable.cs	tab.news	News	Actualités
+LocalizationTable.cs	tab.notes	Patch Notes	Notes de mise à jour
+LocalizationTable.cs	tab.server	Server	Serveur
+LocalizationTable.cs	tab.settings	Settings	Paramètres
+LocalizationTable.cs	tab.ai	Bots	Bots
+LocalizationTable.cs	news.empty	No news yet. News and patch notes are read from the release page on GitHub when the launcher can reach it.	Aucune actualité pour le moment. Les actualités et les notes de mise à jour sont récupérées sur GitHub lorsque le lanceur peut accéder à la page des versions.
+LocalizationTable.cs	btn.start	Start server	Démarrer le serveur
+LocalizationTable.cs	btn.stop	Stop server	Arrêter le serveur
+LocalizationTable.cs	btn.restart	Restart	Redémarrer
+LocalizationTable.cs	btn.autorestart	Auto-restart	Redémarrage automatique
+LocalizationTable.cs	btn.update	Update	Mettre à jour
+LocalizationTable.cs	btn.account	Create account	Créer un compte
+LocalizationTable.cs	btn.settingsfile	Bots / settings	Bots / paramètres
+LocalizationTable.cs	btn.backup	Backup now	Sauvegarder maintenant
+LocalizationTable.cs	btn.console	Console menu	Console
+LocalizationTable.cs	btn.add	Add...	Ajouter...
+LocalizationTable.cs	btn.remove	Remove	Supprimer
+LocalizationTable.cs	btn.join	Join a friend	Rejoindre un ami
+LocalizationTable.cs	btn.browse	Browse...	Parcourir...
+LocalizationTable.cs	btn.close	Close	Fermer
+LocalizationTable.cs	btn.play	PLAY NOW	JOUER
+LocalizationTable.cs	btn.ingame	IN GAME	EN JEU
+LocalizationTable.cs	play.sub	FOREVER BOTS	BOTS FOREVER
+LocalizationTable.cs	play.sub.running	GAME RUNNING	JEU EN COURS
+LocalizationTable.cs	play.sub.offline	SERVER OFFLINE	SERVEUR HORS LIGNE
+LocalizationTable.cs	server.hint	Auto-restart: {0}   (the server is started again by itself if it crashes)	Redémarrage automatique : {0}   (le serveur redémarre tout seul en cas de plantage)
+LocalizationTable.cs	server.on	on	activé
+LocalizationTable.cs	server.off	off	désactivé
+LocalizationTable.cs	status.title	Realm status	État du royaume
+LocalizationTable.cs	status.online	Online	En ligne
+LocalizationTable.cs	status.starting	Starting	Démarrage
+LocalizationTable.cs	status.offline	Offline	Hors ligne
+LocalizationTable.cs	status.checking	Checking...	Vérification...
+LocalizationTable.cs	status.login	Login	Connexion
+LocalizationTable.cs	status.world	World	Monde
+LocalizationTable.cs	status.noanswer	no answer	aucune réponse
+LocalizationTable.cs	status.ms	{0} ms	{0} ms
+LocalizationTable.cs	status.server	SERVER	SERVEUR
+LocalizationTable.cs	status.autorestart	Auto-restart	Redémarrage automatique
+LocalizationTable.cs	msg.keepopen	Keep this window open while you play.	Gardez cette fenêtre ouverte pendant que vous jouez.
+LocalizationTable.cs	msg.ready	READY. If your first attempt to enter failed, enter again without closing the game.	PRÊT. Si votre première tentative de connexion a échoué, réessayez sans fermer le jeu.
+LocalizationTable.cs	msg.starting	The server is starting.	Le serveur démarre.
+LocalizationTable.cs	msg.startingfirst	The server is starting. The first start after an update takes a few minutes.	Le serveur démarre. Le premier démarrage après une mise à jour peut prendre quelques minutes.
+LocalizationTable.cs	msg.offline.local	The server is offline. Press Start server in the Server tab.	Le serveur est hors ligne. Cliquez sur Démarrer le serveur dans l'onglet Serveur.
+LocalizationTable.cs	msg.offline.remote	This server does not answer. Check the address in the Server tab.	Ce serveur ne répond pas. Vérifiez l'adresse dans l'onglet Serveur.
+LocalizationTable.cs	msg.gamestarting	Starting the game...	Lancement du jeu...
+LocalizationTable.cs	version.known	Bots repack {0}	Repack Bots {0}
+LocalizationTable.cs	version.ownbuild	Server: own build	Serveur : version personnelle
+LocalizationTable.cs	version.none	No server package installed yet	Aucun repack de serveur installé
+LocalizationTable.cs	version.unknown	Not an installed repack (version unknown)	Repack non reconnu (version inconnue)
+LocalizationTable.cs	version.new	Bots repack {0} is out	Le repack Bots {0} est disponible
+LocalizationTable.cs	set.folder	Game folder (_forever_ or _classic_beta_)	Dossier du jeu (_forever_ ou _classic_beta_)
+LocalizationTable.cs	set.folder.none	(not set, press Browse...)	(non défini, cliquez sur Parcourir...)
+LocalizationTable.cs	set.tray	Hide to the tray while the game runs	Réduire dans la zone de notification pendant le jeu
+LocalizationTable.cs	set.update	Read news and check for a new repack on start	Lire les actualités et vérifier les mises à jour au démarrage
+LocalizationTable.cs	set.autostart	Start the server when the launcher opens	Démarrer le serveur à l'ouverture du lanceur
+LocalizationTable.cs	set.look	Look	Apparence
+LocalizationTable.cs	set.language	Language	Langue
+LocalizationTable.cs	look.ember	Horde	Horde
+LocalizationTable.cs	look.slate	Alliance	Alliance
+LocalizationTable.cs	look.nightelf	Night Elf	Elfe de la nuit
+LocalizationTable.cs	nav.home	Home	Accueil
+LocalizationTable.cs	nav.multi	Multiplayer	Multijoueur
+LocalizationTable.cs	news.read	Read news	Lire les actualités
+LocalizationTable.cs	multi.join	Play on a friend's server: paste the join code your friend sent you.	Jouer sur le serveur d'un ami : collez le code de connexion qu'il vous a envoyé.
+LocalizationTable.cs	multi.host	Let friends play on this PC's server: turn it on and send them the join code.	Permettre à vos amis de jouer sur le serveur de ce PC : activez l'hébergement et envoyez-leur le code de connexion.
+LocalizationTable.cs	play.build	Build: {0}	Version : {0}
+LocalizationTable.cs	play.check	Check for updates	Rechercher des mises à jour
+LocalizationTable.cs	play.checking	Checking for updates...	Recherche de mises à jour...
+LocalizationTable.cs	play.files	Game files	Fichiers du jeu
+LocalizationTable.cs	play.builds	Supported client builds	Versions du client prises en charge
+LocalizationTable.cs	play.uptodate	Your build is up to date.	Votre version est à jour.
+LocalizationTable.cs	play.checkfail	Could not refresh release information.	Impossible d'actualiser les informations de version.
+LocalizationTable.cs	discord.title	Join our Discord	Rejoindre notre Discord
+LocalizationTable.cs	discord.sub	Help, News & Bug Reports	Aide, actualités et signalement de bogues
+LocalizationTable.cs	task.start	Starting the server. The first start after an install or update can take several minutes...	Démarrage du serveur. Le premier démarrage après une installation ou une mise à jour peut prendre plusieurs minutes...
+LocalizationTable.cs	task.stop	Saving characters and stopping the server (up to a minute)...	Sauvegarde des personnages et arrêt du serveur (jusqu'à une minute)...
+LocalizationTable.cs	task.restart	Restarting the server...	Redémarrage du serveur...
+LocalizationTable.cs	task.update	Updating. Please do not close this window...	Mise à jour en cours. Ne fermez pas cette fenêtre...
+LocalizationTable.cs	task.backup	Making a backup of accounts, characters and bots...	Sauvegarde des comptes, des personnages et des bots...
+LocalizationTable.cs	task.done	Done.	Terminé.
+LocalizationTable.cs	update.cmd	The update could not be started from the launcher. Close the launcher and double-click Update-WoWForever.cmd in the main folder: it does the same update.	Impossible de lancer la mise à jour depuis le lanceur. Fermez-le et double-cliquez sur Update-WoWForever.cmd dans le dossier principal : ce script effectue la même mise à jour.
+LocalizationTable.cs	update.relaunch	The launcher was updated too. It now closes and opens again.	Le lanceur a aussi été mis à jour. Il va se fermer puis se rouvrir.
+LocalizationTable.cs	task.failed	That did not finish. The lines above say why. If they don't help, run Bug-Report in the main folder and post the zip in #bug-report on our Discord.	L'opération n'a pas abouti. Les lignes ci-dessus expliquent pourquoi. Si elles ne suffisent pas, lancez Bug-Report dans le dossier principal et publiez le zip dans #bug-report sur notre Discord.
+LocalizationTable.cs	task.busy	Something is already running. Wait until it is finished.	Une opération est déjà en cours. Attendez qu'elle se termine.
+LocalizationTable.cs	task.running	Working...	Opération en cours...
+LocalizationTable.cs	task.autoreston	Auto-restart is ON: the server is started again by itself if it crashes.	Redémarrage automatique ACTIVÉ : le serveur redémarre tout seul en cas de plantage.
+LocalizationTable.cs	task.autorestoff	Auto-restart is off. The server keeps running; if it crashes it stays down until you start it.	Redémarrage automatique désactivé. Le serveur continue de fonctionner ; en cas de plantage, il restera arrêté jusqu'à votre intervention.
+LocalizationTable.cs	task.alreadyup	The server is already running.	Le serveur fonctionne déjà.
+LocalizationTable.cs	task.alreadydown	The server is not running.	Le serveur est déjà arrêté.
+LocalizationTable.cs	ask.update	A new version is out. Install it now?\n\nThe server stops, a backup is made, the new files go in and the server starts again. Your characters, accounts and your own settings stay.\n\nThe first start can take several minutes. Don't close the launcher while it works.	Une nouvelle version est disponible. L'installer maintenant ?\n\nLe serveur s'arrête, une sauvegarde est créée, les nouveaux fichiers sont installés et le serveur redémarre. Vos personnages, vos comptes et vos propres réglages sont conservés.\n\nLe premier démarrage peut prendre plusieurs minutes. Ne fermez pas le launcher pendant l'opération.
+LocalizationTable.cs	ask.update.game	The game is running. Close it first, then update.	Le jeu est en cours. Fermez-le avant de lancer la mise à jour.
+LocalizationTable.cs	ask.stop	Stop the server now? Anyone playing on it is disconnected.	Arrêter le serveur maintenant ? Tous les joueurs connectés seront déconnectés.
+LocalizationTable.cs	ask.remove	Remove '{0}' from the list?	Retirer « {0} » de la liste ?
+LocalizationTable.cs	remove.untrust.failed	This PC still trusts the certificate of '{0}': {1}\n\nRemove the server from the list anyway? Its certificate then stays trusted.	Ce PC fait encore confiance au certificat de « {0} » : {1}\n\nRetirer quand même le serveur de la liste ? Son certificat restera alors approuvé.
+LocalizationTable.cs	ask.closegame	The game is still running. If you close this window the login key is no longer re-applied when you log out and in again. Close anyway?	Le jeu est toujours en cours. Si vous fermez cette fenêtre, la clé de connexion ne sera plus réappliquée lors d'une reconnexion. Fermer quand même ?
+LocalizationTable.cs	ask.closeserver	The server is still running. It keeps running after this window is closed. Close the launcher?	Le serveur fonctionne toujours. Il continuera après la fermeture de cette fenêtre. Fermer le lanceur ?
+LocalizationTable.cs	ask.serveroffline	The server does not seem to be online. Start the game anyway?	Le serveur semble hors ligne. Lancer le jeu quand même ?
+LocalizationTable.cs	ask.untrustedhost	This PC does not trust this server's certificate yet, so the game will say \"disconnected\" (BLZ51901016) at login.\n\nOn the server PC open Host for friends and copy the join code. Here press Join a friend, paste the code and press Join. That sets this server up here.\n\nStart the game anyway?	Ce PC ne fait pas encore confiance au certificat de ce serveur. Le jeu affichera donc « disconnected » (BLZ51901016) à la connexion.\n\nSur le PC qui héberge le serveur, ouvrez Héberger pour des amis et copiez le code de connexion. Ici, cliquez sur Rejoindre un ami, collez le code et cliquez sur Rejoindre pour configurer ce serveur.\n\nLancer le jeu quand même ?
+LocalizationTable.cs	err.searching	Still looking for your WoW Forever game (at most half a minute). Press PLAY again in a moment.	Recherche de votre jeu WoW Forever en cours (une trentaine de secondes au maximum). Réessayez en cliquant sur JOUER dans un instant.
+LocalizationTable.cs	err.nofolder	Choose your game folder (_forever_ with Wow.exe, or _classic_beta_ with WowB.exe) to play.	Choisissez le dossier du jeu (_forever_ avec Wow.exe ou _classic_beta_ avec WowB.exe) pour jouer.
+LocalizationTable.cs	err.gamerunning	The game is already running. Close it first.	Le jeu est déjà lancé. Fermez-le d'abord.
+LocalizationTable.cs	err.wrongflavor	This game folder would load the data of another WoW installed in the same place ({1}), not WoW Forever, and stop with an error:\n{0}\n\nChoose the _forever_ folder of the WoW Forever game Battle.net installed, not a copy of it.	Ce dossier chargerait les données d'un autre WoW installé au même endroit ({1}), et non celles de WoW Forever, ce qui provoquerait une erreur :\n{0}\n\nChoisissez le dossier _forever_ du jeu WoW Forever installé par Battle.net, pas une copie.
+LocalizationTable.cs	pkg.temp	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the zip. Right-click the zip, choose Extract All, and open WoWForeverLauncher.exe in the unpacked folder.	Le lanceur s'exécute depuis un dossier temporaire :\n{0}\n\nCela arrive quand on l'ouvre directement depuis le fichier ZIP. Faites un clic droit sur le ZIP, choisissez Extraire tout, puis ouvrez WoWForeverLauncher.exe dans le dossier extrait.
+LocalizationTable.cs	pkg.missing	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe zip was not fully unpacked. Unpack the whole zip again into a new, empty folder without spaces, such as C:\\WoWForever (right-click the zip, Extract All), and open the launcher from there.\n\nThe full download is WoW-Forever-Bots-<version>.zip, not the small update zip.	Il manque {0} fichier(s) du paquet ou leur extraction est incomplète, par exemple :\n{1}\n\nLe ZIP n'a pas été entièrement extrait. Extrayez-le de nouveau dans un dossier vide sans espaces dans son chemin, par exemple C:\\WoWForever (clic droit sur le ZIP, Extraire tout), puis lancez le programme depuis ce dossier.\n\nLe téléchargement complet est WoW-Forever-Bots-<version>.zip, pas le petit fichier de mise à jour.
+LocalizationTable.cs	pkg.spaces	This folder has a space in its path:\n{0}\n\nThe server can't run from there. Move the whole folder to a path without spaces, such as C:\\WoWForever, and open the launcher again.	Le chemin de ce dossier contient un espace :\n{0}\n\nLe serveur ne peut pas fonctionner à cet emplacement. Déplacez le dossier complet vers un chemin sans espaces, comme C:\\WoWForever, puis relancez le programme.
+LocalizationTable.cs	pkg.cloud	This folder is inside OneDrive:\n{0}\n\nOneDrive copies the database to the internet while the server writes it, which can break it and lose characters. Move the whole folder out of OneDrive (Windows often keeps the Desktop and Documents in it), to a path such as C:\\WoWForever, and open the launcher again.	Ce dossier se trouve dans OneDrive :\n{0}\n\nOneDrive copie la base de données sur internet pendant que le serveur y écrit, ce qui peut l'endommager et faire perdre des personnages. Déplacez le dossier complet hors de OneDrive (Windows y place souvent le Bureau et les Documents), par exemple vers C:\\WoWForever, puis relancez le lanceur.
+LocalizationTable.cs	port.busy	Port {0} is already in use by another program.	Le port {0} est déjà utilisé par un autre programme.
+LocalizationTable.cs	port.busy.by	Port {0} is already in use by {1}.	Le port {0} est déjà utilisé par {1}.
+LocalizationTable.cs	port.reserved	Port {0} is reserved by Windows (Hyper-V/WSL). Restart the PC, or in an admin terminal run: net stop winnat, then net start winnat.	Le port {0} est réservé par Windows (Hyper-V/WSL). Redémarrez le PC ou, dans un terminal administrateur, lancez : net stop winnat, puis net start winnat.
+LocalizationTable.cs	port.forwarded	Port {0} is taken by a port forwarding rule in Windows ({1}), not by a program, so the server cannot use it. If you do not need the rule, right-click Start, open Terminal (Admin) and run:\n{2}\nThen start the server again.	Le port {0} est pris par une règle de redirection de port de Windows ({1}), pas par un programme : le serveur ne peut pas l'utiliser. Si vous n'avez pas besoin de cette règle, faites un clic droit sur Démarrer, ouvrez Terminal (administrateur) et lancez :\n{2}\nPuis redémarrez le serveur.
+LocalizationTable.cs	patch.applied	Server key applied.	Clé du serveur appliquée.
+LocalizationTable.cs	patch.again	Server key applied again.	Clé du serveur réappliquée.
+LocalizationTable.cs	patch.waiting	Log in now: the server key is applied when you press Log in.	Connectez-vous : la clé du serveur sera appliquée lorsque vous cliquerez sur Connexion.
+LocalizationTable.cs	patch.retry	Could not write the key; trying again.	Impossible d'écrire la clé ; nouvelle tentative.
+LocalizationTable.cs	patch.several	The game holds more than one set of login keys; waiting until one is left. If the login fails, close the game and press PLAY again.	Le jeu contient plusieurs jeux de clés de connexion ; en attente qu'il n'en reste qu'un. Si la connexion échoue, fermez le jeu et cliquez de nouveau sur JOUER.
+LocalizationTable.cs	patch.late	Press Log in in the game; the server key is applied then. If the login fails, log in again.	Cliquez sur Connexion dans le jeu ; la clé du serveur sera appliquée à ce moment-là. Si la connexion échoue, réessayez.
+LocalizationTable.cs	patch.open	Could not open the game process. Start the launcher as the same Windows user as the game.	Impossible d'ouvrir le processus du jeu. Exécutez le lanceur sous le même compte Windows que le jeu.
+LocalizationTable.cs	info.name	Name	Nom
+LocalizationTable.cs	info.address	Address	Adresse
+LocalizationTable.cs	info.portal	Portal name	Nom du portail
+LocalizationTable.cs	info.group	Region group	Groupe de régions
+LocalizationTable.cs	info.ports	Login port {0}, world port {1}	Port de connexion {0}, port du monde {1}
+LocalizationTable.cs	bots.title	Bots	Bots
+LocalizationTable.cs	bots.what	Wandering bots: how many bots live in the world around you. More bots need more memory.	Bots itinérants : nombre de bots présents dans le monde autour de vous. Plus de bots nécessitent davantage de mémoire.
+LocalizationTable.cs	bots.master	Bots on (untick: no bots of any kind, as if the server had none)	Bots activés (décochez pour désactiver tous les bots, comme si le serveur n'en avait aucun)
+LocalizationTable.cs	bots.nowmasteroff	Now: bots are off, a plain server. No bots of any kind: none in the world, no bots you call yourself, no dungeon finder or battleground bots, no auction house bot.	État actuel : bots désactivés, serveur classique. Aucun bot : ni dans le monde, ni à invoquer, ni pour les donjons, champs de bataille ou l'hôtel des ventes.
+LocalizationTable.cs	bots.savedmasteroff	Saved: bots off. The server starts with no bots at all, the auction house bot included.	Enregistré : bots désactivés. Le serveur démarrera sans aucun bot, y compris celui de l'hôtel des ventes.
+LocalizationTable.cs	bots.savedmasteron	Saved: bots on. The wandering bots below are as you set them.	Enregistré : bots activés. Les bots itinérants suivent les réglages ci-dessous.
+LocalizationTable.cs	bots.masterlater	But {0} sets Playerbot.Enable too and wins: take that line out of it.	Mais {0} définit aussi Playerbot.Enable et prévaut : supprimez cette ligne de ce fichier.
+LocalizationTable.cs	bots.ram	This PC has {0} GB: {1} fits it best.	Ce PC dispose de {0} Go : {1} lui convient le mieux.
+LocalizationTable.cs	bots.low	Low	Faible
+LocalizationTable.cs	bots.default	Normal (the server's default)	Normal (réglage par défaut du serveur)
+LocalizationTable.cs	bots.ownsize	your own numbers (up to {0} awake)	valeurs personnalisées (jusqu'à {0} bots actifs)
+LocalizationTable.cs	bots.toomany	This PC has {0} GB of memory. Bots are set to {1}, which is made for 16 GB or more: the server, its bots and the game together can fill the memory and make the whole PC freeze.\n\nYes: switch to Low (best for this PC) and start.\nNo: keep it and start.\n\nThis question comes once for this setting; the Bots / settings button changes it any time.	Ce PC dispose de {0} Go de mémoire. Le réglage {1} des bots est prévu pour 16 Go ou plus : le serveur, ses bots et le jeu peuvent saturer la mémoire et bloquer le PC.\n\nOui : passer au niveau Faible (recommandé pour ce PC) et démarrer.\nNon : conserver ce réglage et démarrer.\n\nCette question ne s'affiche qu'une fois pour ce réglage ; le bouton Bots / paramètres permet de le modifier à tout moment.
+LocalizationTable.cs	bots.normal	Normal	Normal
+LocalizationTable.cs	bots.high	High	Élevé
+LocalizationTable.cs	bots.off	Off	Désactivés
+LocalizationTable.cs	bots.offsub	no wandering bots\nyour bots still come	aucun bot itinérant\nvos bots restent disponibles
+LocalizationTable.cs	bots.nowoff	Now: Off: no wandering bots. Your own bots, dungeon finder and battleground bots still come.	État actuel : désactivés. Aucun bot itinérant ; vos propres bots, ceux des donjons et des champs de bataille restent disponibles.
+LocalizationTable.cs	bots.savedoff	Saved: Off. A World bots pick made in game (ForeverBots panel) wins over this until Use config file is pressed there.	Enregistré : désactivés. Un choix de bots itinérants fait en jeu (panneau ForeverBots) prévaut jusqu'à ce que vous y cliquiez sur Utiliser le fichier de configuration.
+LocalizationTable.cs	bots.sub	{0} awake\n{1} per zone	{0} actifs\n{1} par zone
+LocalizationTable.cs	bots.ram0	under 16 GB	moins de 16 Go
+LocalizationTable.cs	bots.ram1	16 GB or more	16 Go ou plus
+LocalizationTable.cs	bots.ram2	32 GB or more	32 Go ou plus
+LocalizationTable.cs	bots.numbers	up to {0} awake, {1} per zone, {2} in a city	jusqu'à {0} actifs, {1} par zone, {2} en ville
+LocalizationTable.cs	bots.best	best for this PC	recommandé pour ce PC
+LocalizationTable.cs	bots.now	Now: {0}: {1}.	État actuel : {0} : {1}.
+LocalizationTable.cs	bots.own	Now: your own numbers: {0}. Choosing one above replaces them.	État actuel : valeurs personnalisées : {0}. Un choix ci-dessus les remplacera.
+LocalizationTable.cs	bots.none	Now: no Bots lines yet, so the server uses its older bot numbers. Choosing one above sets them.	État actuel : aucune ligne de configuration des bots ; le serveur utilise donc ses anciennes valeurs. Un choix ci-dessus les définira.
+LocalizationTable.cs	bots.later	But {0} sets bot numbers too and wins: take those lines out of it.	Mais {0} définit aussi le nombre de bots et prévaut : supprimez ces lignes de ce fichier.
+LocalizationTable.cs	bots.adopted	{0} set bot numbers too and won over {1}. Its numbers are now in {1} and its lines are turned off (the old file is kept as .bak). The server uses the same numbers as before.	{0} définissait aussi le nombre de bots et prévalait sur {1}. Ses valeurs ont été transférées dans {1} et les anciennes lignes ont été désactivées (sauvegarde .bak conservée). Le serveur utilise toujours les mêmes valeurs.
+LocalizationTable.cs	bots.lateroff	The same lines in {0} were turned off, so this choice is the one the server uses.	Les mêmes lignes dans {0} ont été désactivées : ce choix sera donc utilisé par le serveur.
+LocalizationTable.cs	realm.adopted	{0} set GameType too and won over {1}. Its value is now in {1} and its line is turned off (the old file is kept as .bak). The realm type stays the same.	{0} définissait aussi GameType et prévalait sur {1}. Sa valeur a été transférée dans {1} et l'ancienne ligne a été désactivée (sauvegarde .bak conservée). Le type de royaume reste inchangé.
+LocalizationTable.cs	bots.where	(These lines are in {0}.)	(Ces lignes figurent dans {0}.)
+LocalizationTable.cs	bots.saved	Saved: {0}: {1}.	Enregistré : {0} : {1}.
+LocalizationTable.cs	bots.tidied	{0} line(s) in your settings file would have stopped the server and were turned off (the old file is {1}.bak).	{0} ligne(s) de votre fichier de configuration auraient empêché le serveur de démarrer et ont été désactivées (ancien fichier : {1}.bak).
+LocalizationTable.cs	bots.failed	Could not save: {0}	Impossible d'enregistrer : {0}
+LocalizationTable.cs	bots.restart	A running server restarts when you close this window, so the bots change.	Le serveur en cours d'exécution redémarrera à la fermeture de cette fenêtre pour appliquer les bots.
+LocalizationTable.cs	bots.file	Edit the settings file	Modifier le fichier de configuration
+LocalizationTable.cs	btn.realmtype	Realm type...	Type de royaume...
+LocalizationTable.cs	realm.title	Realm type	Type de royaume
+LocalizationTable.cs	realm.what	The rules for fighting other players on your realm. The game's realm list shows the type after the server restarts.	Règles de combat entre joueurs sur votre royaume. La liste des royaumes du jeu affichera le type après le redémarrage du serveur.
+LocalizationTable.cs	realm.normal	Normal	Normal
+LocalizationTable.cs	realm.pvp	PvP	JcJ
+LocalizationTable.cs	realm.rp	RP	JdR
+LocalizationTable.cs	realm.rppvp	RP-PvP	JdR-JcJ
+LocalizationTable.cs	realm.ffa	FFA PvP	JcJ libre
+LocalizationTable.cs	realm.d0	Players of the other faction can attack you only when you turn PvP on yourself.	Les joueurs de l'autre faction ne peuvent vous attaquer que si vous activez vous-même le JcJ.
+LocalizationTable.cs	realm.d1	In contested zones and enemy lands players of the other faction can attack you at any time.	Dans les zones contestées et les territoires ennemis, les joueurs de l'autre faction peuvent vous attaquer à tout moment.
+LocalizationTable.cs	realm.d6	Role-play realm; fighting players works as on Normal.	Royaume de jeu de rôle ; les combats entre joueurs suivent les règles du mode Normal.
+LocalizationTable.cs	realm.d8	Role-play realm; fighting players works as on PvP.	Royaume de jeu de rôle ; les combats entre joueurs suivent les règles du mode JcJ.
+LocalizationTable.cs	realm.d16	Everyone can attack everyone outside cities and inns, your own faction too. The realm list shows it as PvP.	Tout le monde peut attaquer tout le monde hors des villes et des auberges, même dans sa faction. La liste des royaumes indique JcJ.
+LocalizationTable.cs	realm.onefaction	A new character must be of the same faction as the account's other characters here; characters you already have stay.	Un nouveau personnage doit appartenir à la même faction que les autres personnages du compte sur ce royaume ; les personnages existants ne changent pas.
+LocalizationTable.cs	realm.now	Now: {0}.	État actuel : {0}.
+LocalizationTable.cs	realm.own	Now: your own GameType = {0}. Choosing one above replaces it.	État actuel : votre GameType = {0}. Un choix ci-dessus le remplacera.
+LocalizationTable.cs	realm.later	But {0} sets GameType too and wins: take that line out of it.	Mais {0} définit aussi GameType et prévaut : supprimez cette ligne de ce fichier.
+LocalizationTable.cs	realm.saved	Saved: {0}.	Enregistré : {0}.
+LocalizationTable.cs	realm.restart	A running server restarts when you close this window, so the new type takes effect.	Le serveur redémarrera à la fermeture de cette fenêtre pour appliquer le nouveau type de royaume.
+LocalizationTable.cs	chat.close	Close	Fermer
+LocalizationTable.cs	ru.nopack	Battle.net has not downloaded Russian for this game yet, so it starts in English this time. In Battle.net: WoW Forever, the gear next to Play, Game Settings, Game Languages: Text Language Russian (and Spoken Language if you like). Let it download, then press PLAY here again.	Battle.net n'a pas encore téléchargé les fichiers russes de ce jeu : il démarrera donc en anglais cette fois. Dans Battle.net : WoW Forever, roue dentée près de Jouer, Paramètres du jeu, Langues du jeu : choisissez Russe pour la langue du texte (et de l'audio si vous le souhaitez). Attendez le téléchargement, puis cliquez de nouveau sur JOUER ici.
+LocalizationTable.cs	build.hint	Update the game with Battle.net (WoW Forever), then choose its folder: the one with _forever_ (Wow.exe) or _classic_beta_ (WowB.exe).	Mettez le jeu à jour dans Battle.net (WoW Forever), puis choisissez son dossier : celui qui contient _forever_ (Wow.exe) ou _classic_beta_ (WowB.exe).
+LocalizationTable.cs	build.newer.update	The newest Bots repack ({0}) works with build {1}: press Update on the Server tab to get it.	Le dernier repack Bots ({0}) prend en charge la version {1} : cliquez sur Mettre à jour dans l'onglet Serveur pour l'obtenir.
+LocalizationTable.cs	build.newer.wait	Battle.net has updated the game to build {0}, newer than this repack knows. A repack update for it usually follows soon (see our Discord).	Battle.net a mis à jour le jeu vers la version {0}, plus récente que celles reconnues par ce repack. Une mise à jour du repack devrait arriver bientôt (voir notre Discord).
+LocalizationTable.cs	build.older	Update the game with Battle.net (WoW Forever) to build {0}.	Mettez WoW Forever à jour dans Battle.net vers la version {0}.
+LocalizationTable.cs	build.ask	The game in {0} is build {1}. This server is set up for {2}.\n\n{3}\n\nWith another build you can log in, but the realm list may stay empty. {4}	Le jeu dans {0} est en version {1}. Ce serveur est configuré pour {2}.\n\n{3}\n\nAvec une autre version, la connexion peut fonctionner, mais la liste des royaumes risque de rester vide. {4}
+LocalizationTable.cs	build.ask.play	Start the game anyway?	Lancer le jeu quand même ?
+LocalizationTable.cs	build.ask.folder	Use this folder anyway?	Utiliser ce dossier quand même ?
+LocalizationTable.cs	build.untested.title	Untested game build	Version du jeu non testée
+LocalizationTable.cs	build.untested	The game ({0}) is build {1}. Battle.net has updated it to a build this repack has not been tested with yet (it knows {2}).\n\nYou can play it anyway, AT YOUR OWN RISK:\n- the game can crash or disconnect,\n- some things can look or work wrong (visual bugs, missing or odd game data),\n- it is not supported: please report what you see in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nThis PC's server will let build {1} in from now on (it restarts if it is running). You are asked only once for this build; Settings, Untested builds takes it back.\n\nPlay build {1} anyway?	Le jeu ({0}) est en version {1}. Battle.net l'a mis à jour vers une version que ce repack n'a pas encore testée (il connaît {2}).\n\nVous pouvez quand même jouer À VOS RISQUES ET PÉRILS :\n- le jeu peut planter ou se déconnecter,\n- certains éléments peuvent mal s'afficher ou fonctionner (bogues visuels, données manquantes ou étranges),\n- cette version n'est pas prise en charge : signalez vos observations dans #bug-report sur notre Discord.\n\nUne mise à jour du repack pour cette version arrive généralement peu après et remplacera ce réglage.\n\nLe serveur de ce PC acceptera désormais la version {1} (il redémarrera s'il fonctionne déjà). Cette question ne sera posée qu'une seule fois pour cette version ; le menu Paramètres, Versions non testées, permet d'annuler.\n\nJouer avec la version {1} quand même ?
+LocalizationTable.cs	untested.restarting	Restarting the server so it lets in build {0}; the game starts by itself when it is up.	Redémarrage du serveur pour accepter la version {0} ; le jeu se lance tout seul dès qu'il est prêt.
+LocalizationTable.cs	untested.playing	Untested build {0}, at your own risk: report problems in #bug-report.	Version non testée {0}, à vos risques : signalez les problèmes dans #bug-report.
+LocalizationTable.cs	btn.untested	Untested builds	Versions non testées
+LocalizationTable.cs	btn.repair	Repair	Réparer
+LocalizationTable.cs	repair.tip	Server does not start right, or no realm in the game? Stops it cleanly, puts its settings right and starts it again. Characters, accounts and your own settings are kept.	Le serveur démarre mal ou aucun royaume n'apparaît ? Cette fonction l'arrête proprement, corrige ses paramètres et le redémarre. Les personnages, les comptes et vos réglages personnels sont conservés.
+LocalizationTable.cs	repair.ask	Repair the server now? It is stopped (characters are saved), its settings are put right and it starts again. Anyone playing on it is disconnected.	Réparer le serveur maintenant ? Il sera arrêté (avec sauvegarde des personnages), ses paramètres seront corrigés et il redémarrera. Tous les joueurs seront déconnectés.
+LocalizationTable.cs	repair.game	Close the game first, then press Repair.	Fermez le jeu avant de cliquer sur Réparer.
+LocalizationTable.cs	task.repair	Repairing the server: stop, check the settings, start. This can take several minutes...	Réparation du serveur : arrêt, vérification des paramètres, démarrage. Cela peut prendre plusieurs minutes...
+LocalizationTable.cs	btn.respawn.on	Fast respawns: on	Réapparition rapide : activée
+LocalizationTable.cs	btn.respawn.off	Fast respawns: off	Réapparition rapide : désactivée
+LocalizationTable.cs	respawn.tip	On: mobs come back sooner in low-level zones, and quest mobs, herbs, ore and open-world mobs also sooner the more players are in the zone. Off (the default): everything respawns at its normal time. Click to switch.	Activé : les monstres réapparaissent plus vite dans les zones de bas niveau ; les monstres de quête, les plantes, les minerais et les créatures du monde réapparaissent aussi plus rapidement à mesure que le nombre de joueurs dans la zone augmente. Désactivé (par défaut) : délais normaux. Cliquez pour changer.
+LocalizationTable.cs	respawn.saved	Fast respawns are now {0}. This takes effect the next time the server starts, or right away if you type .reload config in the server window.	Réapparition rapide : {0}. Le changement prendra effet au prochain démarrage du serveur, ou immédiatement avec la commande .reload config dans sa console.
+LocalizationTable.cs	respawn.word.on	on	activée
+LocalizationTable.cs	respawn.word.off	off	désactivée
+LocalizationTable.cs	respawn.later	{0} also sets Respawn.DynamicMode and wins: take that line out of it.	{0} définit aussi Respawn.DynamicMode et prévaut : supprimez cette ligne de ce fichier.
+LocalizationTable.cs	host.builds	New game build	Nouvelle version du jeu
+LocalizationTable.cs	untested.title	Untested game builds	Versions du jeu non testées
+LocalizationTable.cs	untested.what	Builds newer than this repack knows ({1}) that this PC's server lets in anyway, at the players' own risk (crashes, disconnects, visual bugs). Only newer {0} builds can be added. A repack update that knows a build removes it here.	Versions plus récentes que celles reconnues par ce repack ({1}), que le serveur de ce PC autorise à vos risques (plantages, déconnexions et bogues visuels possibles). Seules les versions {0} plus récentes peuvent être ajoutées. Une mise à jour qui prend en charge une version la retire d'ici.
+LocalizationTable.cs	untested.list	Let in now:	Versions actuellement autorisées :
+LocalizationTable.cs	untested.none	None: only the builds this repack knows are let in.	Aucune : seules les versions reconnues par ce repack sont autorisées.
+LocalizationTable.cs	untested.build	Build number (for example 70700):	Numéro de version (par exemple 70700) :
+LocalizationTable.cs	untested.add	Allow	Autoriser
+LocalizationTable.cs	untested.remove	Stop letting in the selected build	Ne plus autoriser la version sélectionnée
+LocalizationTable.cs	build.untested.host	Let players on build {0} into this PC's server? This repack has not been tested with that build yet (it knows {1}).\n\nThey play AT THEIR OWN RISK: the game can crash or disconnect, and some things can look or work wrong (visual bugs, missing or odd game data). Tell them to report problems in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nLet build {0} in?	Autoriser les joueurs en version {0} sur le serveur de ce PC ? Ce repack n'a pas encore testé cette version (il connaît {1}).\n\nIls jouent À LEURS RISQUES ET PÉRILS : plantages, déconnexions et anomalies visuelles ou de données sont possibles. Dites-leur de signaler les problèmes dans #bug-report sur notre Discord.\n\nUne mise à jour du repack pour cette version devrait arriver bientôt et remplacera ce réglage.\n\nAutoriser la version {0} ?
+LocalizationTable.cs	untested.bad	\"{0}\" is not a build number. Type only the last number of the game version, for example 70700.	« {0} » n'est pas un numéro de version. Entrez uniquement le dernier nombre de la version du jeu, par exemple 70700.
+LocalizationTable.cs	untested.have	Build {0} is already let in.	La version {0} est déjà autorisée.
+LocalizationTable.cs	untested.notnewer	Build {0} can't be added: only {1} builds newer than {2} can be played untested. Older builds: update the game with Battle.net.	Impossible d'ajouter la version {0} : seules les versions {1} plus récentes que {2} sont autorisées sans test. Pour les anciennes versions, mettez le jeu à jour dans Battle.net.
+LocalizationTable.cs	untested.added	Build {0} is let in after the server restarts.	La version {0} sera autorisée après le redémarrage du serveur.
+LocalizationTable.cs	untested.removed	Build {0} is no longer let in after the server restarts.	La version {0} ne sera plus autorisée après le redémarrage du serveur.
+LocalizationTable.cs	untested.restart	Changes take effect when the server restarts (the launcher restarts a running server when you close this window).	Les modifications prendront effet après le redémarrage du serveur (le lanceur redémarrera un serveur actif à la fermeture de cette fenêtre).
+LocalizationTable.cs	ai.tier.cpu	No graphics card	Sans carte graphique
+LocalizationTable.cs	ai.tier.low	Low	Faible
+LocalizationTable.cs	ai.tier.med	Medium	Moyen
+LocalizationTable.cs	ai.tier.high	High	Élevé
+LocalizationTable.cs	ai.need.cpu	any PC	n'importe quel PC
+LocalizationTable.cs	ai.need.card	card {0} GB+	carte de {0} Go ou plus
+LocalizationTable.cs	ai.box	Bots	Bots
+LocalizationTable.cs	ai.box.on	On: {0}	Activés : {0}
+LocalizationTable.cs	ai.box.off	Off (click to set up)	Désactivés (cliquez pour configurer)
+LocalizationTable.cs	ai.box.other	On (from another folder)	Activés (depuis un autre dossier)
+LocalizationTable.cs	ai.suggested	suggested	recommandé
+LocalizationTable.cs	ai.pc.card	This PC: graphics card {0} GB, memory {1} GB. Suggested: {2}.	Ce PC : carte graphique de {0} Go, mémoire de {1} Go. Recommandation : {2}.
+LocalizationTable.cs	ai.pc.nocard	This PC: graphics card not found, memory {0} GB. Suggested: {1}.	Ce PC : carte graphique introuvable, mémoire de {0} Go. Recommandation : {1}.
+LocalizationTable.cs	ai.what	Bots talk like players: they answer whispers and party chat, remember you, like or dislike you, and do what you ask when they want to (fight, cast spells, follow, sit, dance...). Pick what this PC can run.	Les bots discutent comme des joueurs : ils répondent aux messages privés et au groupe, se souviennent de vous, vous apprécient ou non, et exécutent vos demandes s'ils en ont envie (combattre, lancer des sorts, suivre, s'asseoir, danser...). Choisissez ce que votre PC peut faire fonctionner.
+LocalizationTable.cs	ai.swear	Bots may swear (rude words only, never slurs)	Autoriser les jurons des bots (grossièretés seulement, jamais d'insultes discriminatoires)
+LocalizationTable.cs	ai.on.download	Download and turn on	Télécharger et activer
+LocalizationTable.cs	ai.on	Turn on	Activer
+LocalizationTable.cs	ai.on.change	Apply the change	Appliquer la modification
+LocalizationTable.cs	ai.on.again	Check and turn on	Vérifier et activer
+LocalizationTable.cs	ai.off	Turn off	Désactiver
+LocalizationTable.cs	ai.remove	Remove models	Supprimer les modèles
+LocalizationTable.cs	ai.state.on	Bot chat is on: {0} ({1})	Discussion des bots activée : {0} ({1})
+LocalizationTable.cs	ai.state.off	Bot chat is off	Discussion des bots désactivée
+LocalizationTable.cs	ai.state.oldchat	The old bot chat is on ({0}): turn on bot chat to replace it	Ancien système de discussion des bots activé ({0}) : activez la nouvelle discussion des bots pour le remplacer
+LocalizationTable.cs	ai.run.on	Running now.	En cours d'exécution.
+LocalizationTable.cs	ai.state.other	Bot chat is running from another folder	Discussion des bots exécutée depuis un autre dossier
+LocalizationTable.cs	ai.run.other	A chat program from another folder answers for the bots: {0}, {1} at a time. Turn off stops it.	Un programme de discussion situé dans un autre dossier répond pour les bots : {0}, {1} à la fois. Désactiver l'arrête.
+LocalizationTable.cs	ai.run.other.realmoff	A chat program from another folder is running, but this server has bot chat off, so bots don't use it. Turn off stops it.	Un programme de discussion est lancé depuis un autre dossier, mais la discussion des bots est désactivée sur ce serveur ; les bots ne l'utilisent donc pas. Désactiver arrête ce programme.
+LocalizationTable.cs	ai.other.note	To set bot chat up here instead, press Turn off first: it stops the other chat program.	Pour configurer la discussion des bots ici, cliquez d'abord sur Désactiver : cela arrêtera l'autre programme de discussion.
+LocalizationTable.cs	ai.other.ask	A chat program from another folder already answers for the bots. Press Turn off first (it stops that program), then press this button again.	Un programme de discussion situé dans un autre dossier répond déjà pour les bots. Cliquez d'abord sur Désactiver (cela l'arrêtera), puis réessayez.
+LocalizationTable.cs	ai.run.starting	Starting with the server...	Démarrage avec le serveur...
+LocalizationTable.cs	ai.run.withserver	They start with the server.	Ils démarrent avec le serveur.
+LocalizationTable.cs	ai.run.nopython	The server runs, but the chat program is missing: press Check and turn on.	Le serveur fonctionne, mais le programme de discussion est manquant : cliquez sur Vérifier et activer.
+LocalizationTable.cs	ai.run.realmoff	The server setting is off: press Check and turn on.	Le paramètre du serveur est désactivé : cliquez sur Vérifier et activer.
+LocalizationTable.cs	ai.download	Turning it on downloads what is missing: Ollama (about 1 GB, ollama.com), the model ({0} GB) and a small Python (about 11 MB, python.org). All free.	L'activation télécharge les éléments manquants : Ollama (environ 1 Go, ollama.com), le modèle ({0} Go) et une petite installation de Python (environ 11 Mo, python.org). Tout est gratuit.
+LocalizationTable.cs	ai.kept	The setting is kept: bot chat starts with the server until you turn it off.	Ce réglage est conservé : la discussion des bots démarre avec le serveur jusqu'à sa désactivation.
+LocalizationTable.cs	ai.local	Everything runs on this PC: nothing you say to bots is sent anywhere. Ollama runs only while the server runs.	Tout fonctionne sur ce PC : rien de ce que vous dites aux bots n'est envoyé ailleurs. Ollama ne fonctionne que lorsque le serveur tourne.
+LocalizationTable.cs	ai.later	Note: {0} set these lines too and was read later; its lines are turned off now, a copy is kept as .bak.	Remarque : {0} définissait aussi ces lignes et était lu plus tard ; elles sont maintenant désactivées, avec une copie .bak conservée.
+LocalizationTable.cs	ai.guide	Guide: what to ask bots, licences, by hand	Guide : quoi demander aux bots, licences et configuration manuelle
+LocalizationTable.cs	ai.step.check	Looking for Ollama...	Recherche d'Ollama...
+LocalizationTable.cs	ai.step.download	Downloading Ollama...	Téléchargement d'Ollama...
+LocalizationTable.cs	ai.step.install	Installing Ollama (a minute or two)...	Installation d'Ollama (une à deux minutes)...
+LocalizationTable.cs	ai.step.starting	Starting Ollama...	Démarrage d'Ollama...
+LocalizationTable.cs	ai.step.model	Downloading the model {0}...	Téléchargement du modèle {0}...
+LocalizationTable.cs	ai.step.python	Downloading Python for the chat program...	Téléchargement de Python pour le programme de discussion...
+LocalizationTable.cs	ai.step.verify	Checking the download...	Vérification du téléchargement...
+LocalizationTable.cs	ai.step.saving	Saving the server setting...	Enregistrement du paramètre du serveur...
+LocalizationTable.cs	ai.step.remove	Removing {0}...	Suppression de {0}...
+LocalizationTable.cs	ai.mb	{0} of {1} MB	{0} sur {1} Mo
+LocalizationTable.cs	ai.retry	Download stopped ({3}): trying again ({0} of {1}) in {2} s...	Téléchargement interrompu ({3}) : nouvelle tentative ({0} sur {1}) dans {2} s...
+LocalizationTable.cs	ai.short	the connection closed at {0} of {1} MB	connexion fermée à {0} sur {1} Mo
+LocalizationTable.cs	ai.err.signed	The downloaded Ollama installer is not signed by Ollama ({0}), so it was not run and was deleted. Press the button again, or install Ollama yourself from ollama.com.	Le programme d'installation d'Ollama téléchargé n'est pas signé par Ollama ({0}). Il n'a pas été exécuté et a été supprimé. Réessayez ou installez Ollama depuis ollama.com.
+LocalizationTable.cs	ai.err.unsigned	no valid signature	signature non valide
+LocalizationTable.cs	ai.needrepack	This launcher is not in the WoW Forever folder, so it has no server here to set up. Open WoWForeverLauncher.exe in the main WoW Forever folder (the one with the repack folder) to turn bot chat on.	Ce lanceur ne se trouve pas dans le dossier WoW Forever ; aucun serveur ne peut donc être configuré ici. Ouvrez WoWForeverLauncher.exe depuis le dossier principal de WoW Forever (celui qui contient le repack) pour activer la discussion des bots.
+LocalizationTable.cs	ai.done.on	Bot chat is on: {0} ({1}).	Discussion des bots activée : {0} ({1}).
+LocalizationTable.cs	ai.done.off	Bot chat is off.	Discussion des bots désactivée.
+LocalizationTable.cs	ai.done.removed	Bot chat is off and the models are removed. Ollama itself stays installed (Windows Settings, Apps removes it).	Discussion des bots désactivée et modèles supprimés. Ollama reste installé (désinstallez-le dans Paramètres Windows, Applications).
+LocalizationTable.cs	ai.done.next	It takes effect when the server starts.	Le changement prendra effet au démarrage du serveur.
+LocalizationTable.cs	ai.done.next.restart	It takes effect when the server restarts.	Le changement prendra effet au redémarrage du serveur.
+LocalizationTable.cs	ai.ask.restart	The server is running. Restart it now so the bots use this? Players in the game are disconnected for about a minute.	Le serveur fonctionne. Le redémarrer maintenant pour que les bots utilisent ce réglage ? Les joueurs seront déconnectés pendant environ une minute.
+LocalizationTable.cs	ai.ask.remove	Turn bot chat off and remove the downloaded models and Python to free disk space?	Désactiver la discussion des bots et supprimer les modèles et Python téléchargés pour libérer de l'espace disque ?
+LocalizationTable.cs	ai.ask.cancel	A bot chat download is running. Stop it and close? What is downloaded so far is kept.	Un téléchargement pour la discussion des bots est en cours. L'arrêter et fermer ? Les données déjà téléchargées seront conservées.
+LocalizationTable.cs	ai.cancelled	Stopped. Press the button again to continue; finished downloads are kept.	Arrêté. Cliquez de nouveau sur le bouton pour reprendre ; les téléchargements terminés sont conservés.
+LocalizationTable.cs	ai.err.noserve	Ollama is installed but does not answer. Start Ollama from the Start menu and try again.	Ollama est installé mais ne répond pas. Démarrez Ollama depuis le menu Démarrer, puis réessayez.
+LocalizationTable.cs	ai.err.install	Ollama's installer did not finish (code {0}). You can install it from ollama.com yourself, then press the button again.	L'installation d'Ollama n'a pas abouti (code {0}). Vous pouvez l'installer depuis ollama.com, puis réessayer.
+LocalizationTable.cs	chat.err.pull	The model download failed: {0}	Échec du téléchargement du modèle : {0}
+LocalizationTable.cs	chat.retry	The connection broke off ({0}). Trying again in {1} s (try {2} of {3})...	Connexion interrompue ({0}). Nouvelle tentative dans {1} s (essai {2} sur {3})...
+LocalizationTable.cs	chat.err.download	Ollama could not be downloaded: {0} Press the button again later; it carries on where it stopped.	Impossible de télécharger Ollama : {0} Réessayez plus tard ; le téléchargement reprendra où il s'est arrêté.
+LocalizationTable.cs	chat.err.short	the download stopped at {0} of {1} MB.	téléchargement interrompu à {0} sur {1} Mo.
+LocalizationTable.cs	chat.ask.remove	Remove the downloaded llama3.2 models to free disk space? Bot chat is switched off too.	Supprimer les modèles llama3.2 téléchargés pour libérer de l'espace disque ? La discussion des bots sera aussi désactivée.
+LocalizationTable.cs	chat.ask.cancel	Stop now? What is downloaded so far is kept.	Arrêter maintenant ? Les données déjà téléchargées seront conservées.
+LocalizationTable.cs	ai.err.pull	The model {0} could not be downloaded: {1}. A newer Ollama may be needed (ollama.com).	Impossible de télécharger le modèle {0} : {1}. Une version plus récente d'Ollama peut être nécessaire (ollama.com).
+LocalizationTable.cs	ai.err.python	Python could not be set up ({0}). Check the internet connection and press the button again.	Impossible de configurer Python ({0}). Vérifiez votre connexion Internet et réessayez.
+LocalizationTable.cs	btn.host	Host for friends	Héberger pour des amis
+LocalizationTable.cs	btn.hostset	Host for friends...	Héberger pour des amis...
+LocalizationTable.cs	set.host.on	On: friends can join \"{0}\"	Activé : les amis peuvent rejoindre « {0} »
+LocalizationTable.cs	host.start	Start the server on the Server tab: friends can join while it runs.	Démarrez le serveur dans l'onglet Serveur : vos amis pourront le rejoindre tant qu'il fonctionne.
+LocalizationTable.cs	set.host.off	Off: only this PC plays here	Désactivé : seul ce PC peut jouer ici
+LocalizationTable.cs	set.host.needinstall	Finish the install (Install.cmd) to host	Terminez l'installation (Install.cmd) pour héberger
+LocalizationTable.cs	host.needinstall	Host for friends needs this PC's own server, and its install has not finished. Run Install.cmd in the main folder and let it finish; then Host for friends works here.	Pour héberger des amis, ce PC doit disposer de son propre serveur, dont l'installation n'est pas terminée. Exécutez Install.cmd dans le dossier principal jusqu'au bout ; l'hébergement sera ensuite disponible.
+LocalizationTable.cs	host.needfiles	Host for friends needs the repack's files next to the launcher (repack\\HostForOthers.ps1 is missing). Open WoWForeverLauncher.exe from the main repack folder, or unpack the whole zip again.	L'hébergement nécessite les fichiers du repack à côté du lanceur (repack\\HostForOthers.ps1 est manquant). Ouvrez WoWForeverLauncher.exe depuis le dossier principal du repack ou extrayez de nouveau l'ensemble du ZIP.
+LocalizationTable.cs	info.code	Friends can join: Host for friends shows the code	Les amis peuvent rejoindre : Héberger pour des amis affiche le code
+LocalizationTable.cs	host.title	Host for friends (beta)	Héberger pour des amis (bêta)
+LocalizationTable.cs	host.state.off	Only this PC can play on your server	Seul ce PC peut jouer sur votre serveur
+LocalizationTable.cs	host.state.on	Friends can join \"{0}\"	Les amis peuvent rejoindre « {0} »
+LocalizationTable.cs	host.name	My server name (your friends see it in their launcher)	Nom de mon serveur (visible par les amis dans leur lanceur)
+LocalizationTable.cs	host.name.note	Change it any time; the code changes with it.	Modifiable à tout moment ; le code changera également.
+LocalizationTable.cs	host.what	Turn this on and your launcher makes a join code. Send the code to a friend: they paste it into Join a friend in their launcher and are on your server, no files or settings to swap. Off puts everything back.	Activez cette option pour obtenir un code de connexion. Envoyez-le à un ami : il le colle dans Rejoindre un ami sur son lanceur et peut accéder à votre serveur, sans remplacer de fichiers ni modifier de paramètres. Désactiver remet tout comme avant.
+LocalizationTable.cs	host.code	Join code: send it to your friends (Discord, a message)	Code de connexion : envoyez-le à vos amis (Discord ou message)
+LocalizationTable.cs	host.copy	Copy	Copier
+LocalizationTable.cs	host.copied	The code is copied. Paste it into a message to your friend.	Code copié. Collez-le dans un message à votre ami.
+LocalizationTable.cs	host.where	Internet address {0}, home network {1}	Adresse Internet {0}, réseau local {1}
+LocalizationTable.cs	host.on	Turn on	Activer
+LocalizationTable.cs	host.off	Turn off	Désactiver
+LocalizationTable.cs	host.safety	Friends get only the game ports of this PC (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. The code holds your internet address: give it only to people you trust.	Vos amis n'ont accès qu'aux ports de jeu de ce PC (1119, 8081, 8085) ; la base de données reste inaccessible et la clé privée de votre certificat ne quitte jamais ce PC. Le code contient votre adresse Internet : ne le partagez qu'avec des personnes de confiance.
+LocalizationTable.cs	host.accounts	Each friend needs an account on your server: Server tab, Create account. Give the code only to people you trust.	Chaque ami doit disposer d'un compte sur votre serveur : onglet Serveur, Créer un compte. Ne partagez le code qu'avec des personnes de confiance.
+LocalizationTable.cs	host.ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet: in Windows Firewall, and in your router when it allows that. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	Autoriser les amis à rejoindre ce serveur ?\n\nLes ports de connexion et du monde (TCP 1119, 8081, 8085) de ce PC seront ouverts sur Internet : dans le pare-feu Windows et dans le routeur si celui-ci le permet. La base de données restera inaccessible. Windows demandera une autorisation une fois.\n\nNe communiquez le code qu'à des personnes de confiance. Vous pourrez désactiver cette option ici à tout moment.
+LocalizationTable.cs	host.step.script	Setting up the server for friends (Windows asks for permission)...	Configuration du serveur pour les amis (Windows demande une autorisation)...
+LocalizationTable.cs	host.step.router	Asking your router to open the ports...	Demande d'ouverture des ports au routeur...
+LocalizationTable.cs	host.step.address	Checking your internet address...	Vérification de votre adresse Internet...
+LocalizationTable.cs	host.done.on	Done: send the code to your friends	Terminé : envoyez le code à vos amis
+LocalizationTable.cs	host.done.off	Done: only this PC can play on the server again. The ports are closed again.	Terminé : seul ce PC peut de nouveau jouer sur le serveur. Les ports ont été refermés.
+LocalizationTable.cs	host.failed	That did not work	Échec de l'opération
+LocalizationTable.cs	host.err.script	The setup stopped: {0}	La configuration s'est interrompue : {0}
+LocalizationTable.cs	host.err.nocode	No code could be made: the internet address or certs\\ca.pem is missing.	Impossible de créer un code : l'adresse Internet ou certs\\ca.pem est manquante.
+LocalizationTable.cs	host.router.ok	Your router opened the ports by itself. Friends on the internet and in your home network can join.	Votre routeur a ouvert les ports automatiquement. Les amis sur Internet et sur votre réseau local peuvent vous rejoindre.
+LocalizationTable.cs	host.router.manual	Your router did not open the ports by itself. Friends in your home network can join now; for friends on the internet forward TCP 1119, 8081 and 8085 to {0} in your router (Port forwarding / Virtual server).	Votre routeur n'a pas ouvert les ports automatiquement. Les amis du réseau local peuvent déjà vous rejoindre ; pour ceux sur Internet, redirigez les ports TCP 1119, 8081 et 8085 vers {0} dans le routeur (Redirection de ports / Serveur virtuel).
+LocalizationTable.cs	host.cgnat	Your internet provider shares one internet address between many homes (CGNAT), so friends on the internet cannot reach this PC. Friends in your home network can join. For others: Turn off, Turn on again and pick Radmin VPN / ZeroTier.	Votre fournisseur Internet partage une adresse entre plusieurs foyers (CGNAT). Les amis sur Internet ne peuvent donc pas accéder directement à ce PC. Ceux du réseau local peuvent vous rejoindre. Pour les autres : désactivez puis réactivez l'hébergement et choisissez Radmin VPN / ZeroTier.
+LocalizationTable.cs	host.newaddress	Your internet address changed since last time, so the code changed too. Send your friends the new one.	Votre adresse Internet a changé depuis la dernière fois ; le code a donc changé. Envoyez le nouveau à vos amis.
+LocalizationTable.cs	host.restart	The server restarts when you close this window, so it uses the new settings.	Le serveur redémarrera à la fermeture de cette fenêtre pour utiliser les nouveaux paramètres.
+LocalizationTable.cs	host.ask.way	How do you want friends to reach your server?\n\nYes: Cloudflare tunnel (recommended). Nothing to set up in your router; a new code each time you turn it on.\n\nNo: port forwarding. Your router has to forward TCP 1119, 8081 and 8085 to this PC.\n\nCancel: do nothing.	Comment vos amis doivent-ils accéder à votre serveur ?\n\nOui : tunnel Cloudflare (recommandé). Aucun réglage du routeur ; nouveau code à chaque activation.\n\nNon : redirection de ports. Le routeur doit rediriger les ports TCP 1119, 8081 et 8085 vers ce PC.\n\nAnnuler : ne rien faire.
+LocalizationTable.cs	host.ask.way.tunnelonly	Friends will reach your server through a Cloudflare tunnel (nothing to set up in your router; a new code each time you turn it on).\n\nPress OK to continue.	Vos amis accéderont à votre serveur par un tunnel Cloudflare (aucun réglage de routeur ; nouveau code à chaque activation).\n\nCliquez sur OK pour continuer.
+LocalizationTable.cs	host.what.all	Turn this on and your launcher makes one join code for every way in: your home network, Radmin VPN / ZeroTier when it is on, your internet address (the router ports) and a Cloudflare tunnel as a backup. Your friend pastes the code into Join a friend; their launcher uses the first way that gets through.	Activez cette option pour créer un code unique regroupant tous les accès : réseau local, Radmin VPN / ZeroTier s'il fonctionne, adresse Internet (ports du routeur) et tunnel Cloudflare en secours. Votre ami colle ce code dans Rejoindre un ami ; son lanceur utilise la première méthode disponible.
+LocalizationTable.cs	host.ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened: in Windows Firewall, and in your router when it allows that. A Cloudflare tunnel is opened too, as a backup. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	Autoriser les amis à rejoindre ce serveur ?\n\nLes ports de connexion et du monde (TCP 1119, 8081, 8085) de ce PC seront ouverts dans le pare-feu Windows et, si possible, sur le routeur. Un tunnel Cloudflare sera aussi ouvert en secours. La base de données restera inaccessible. Windows demandera une autorisation une fois.\n\nNe partagez le code qu'avec des personnes de confiance. Vous pourrez désactiver cette option à tout moment.
+LocalizationTable.cs	host.all.router.ok	Router: ports opened.	Routeur : ports ouverts.
+LocalizationTable.cs	host.all.router.manual	Router: ports not opened by itself (forward TCP 1119, 8081, 8085 to {0} for the direct way).	Routeur : ports non ouverts automatiquement (redirigez les ports TCP 1119, 8081 et 8085 vers {0} pour un accès direct).
+LocalizationTable.cs	host.all.cgnat	Your provider shares one internet address (CGNAT): no direct way from the internet.	Votre fournisseur partage une adresse Internet (CGNAT) : accès direct depuis Internet impossible.
+LocalizationTable.cs	host.all.vpn	{0}: on, friends in your network get in through it.	{0} : activé, les amis de votre réseau peuvent passer par cette connexion.
+LocalizationTable.cs	host.all.novpn	Friends in Russia who cannot get in: both install Radmin VPN, join one network, then Turn off and on here.	Si vos amis en Russie ne peuvent pas se connecter : installez tous Radmin VPN, rejoignez le même réseau, puis désactivez et réactivez l'hébergement ici.
+LocalizationTable.cs	host.all.tunnel.no	Cloudflare backup: off ({0}).	Secours Cloudflare : désactivé ({0}).
+LocalizationTable.cs	host.all.blocked	cannot be reached from here	inaccessible depuis ce PC
+LocalizationTable.cs	host.where.cf	Cloudflare backup	Secours Cloudflare
+LocalizationTable.cs	join.err.allways	No way to {0} got through: {1}\n\nIf you are in Russia (or behind a strict network): you and your friend both install Radmin VPN (free, radmin-vpn.com) and join the same network. Your friend turns hosting off and on and sends you the new code.	Aucune méthode ne permet de joindre {0} : {1}\n\nSi vous êtes en Russie (ou derrière un réseau restrictif) : installez Radmin VPN (gratuit, radmin-vpn.com) sur les deux PC et rejoignez le même réseau. Votre ami désactive puis réactive l'hébergement et vous transmet son nouveau code.
+LocalizationTable.cs	host.vpn.none	No Radmin VPN, ZeroTier, Tailscale or Hamachi network is on on this PC.\n\nInstall Radmin VPN (free, radmin-vpn.com), create a network, give your friends its name and password, and wait until it says you are connected. Then press Turn on again.	Aucun réseau Radmin VPN, ZeroTier, Tailscale ou Hamachi n'est actif sur ce PC.\n\nInstallez Radmin VPN (gratuit, radmin-vpn.com), créez un réseau, transmettez son nom et son mot de passe à vos amis et attendez que l'état indique Connecté. Cliquez ensuite de nouveau sur Activer.
+LocalizationTable.cs	host.vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) are allowed in Windows Firewall (Windows asks for permission once); the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	Autoriser les amis à rejoindre ce serveur via {0} ?\n\nIls accéderont à ce PC à l'adresse {1} dans {0}. Les ports de connexion et du monde (TCP 1119, 8081, 8085) seront autorisés dans le pare-feu Windows (autorisation demandée une fois) ; la base de données restera inaccessible. Aucun réglage du routeur ne sera modifié.\n\nVos amis devront être connectés au même réseau {0}.
+LocalizationTable.cs	host.vpn.ok	Friends in your {0} network can join now with the code.	Les amis connectés à votre réseau {0} peuvent maintenant vous rejoindre avec le code.
+LocalizationTable.cs	host.where.vpn	Shared network address {0}, home network {1}	Adresse du réseau partagé {0}, réseau local {1}
+LocalizationTable.cs	host.what.vpn	Turn this on and your launcher makes a join code with this PC's Radmin VPN / ZeroTier address. Friends in the same network paste it into Join a friend and are on your server. No router setup and no Cloudflare.	Activez cette option pour créer un code de connexion contenant l'adresse Radmin VPN / ZeroTier de ce PC. Les amis du même réseau le collent dans Rejoindre un ami et accèdent à votre serveur. Aucun réglage du routeur ni tunnel Cloudflare.
+LocalizationTable.cs	host.safety.vpn	Only people in your Radmin VPN / ZeroTier network can reach the game ports (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. Give the code only to people you trust.	Seuls les membres de votre réseau Radmin VPN / ZeroTier peuvent accéder aux ports de jeu (1119, 8081, 8085) ; la base de données reste inaccessible et la clé privée de votre certificat ne quitte pas ce PC. Ne donnez le code qu'aux personnes de confiance.
+LocalizationTable.cs	host.mode.direct	Port forwarding	Redirection de ports
+LocalizationTable.cs	host.mode.note	Port forwarding: for a router that forwards TCP 1119, 8081 and 8085 to this PC. Press it again for the tunnel (no router setup).	Redirection de ports : pour un routeur qui redirige les ports TCP 1119, 8081 et 8085 vers ce PC. Cliquez de nouveau pour choisir le tunnel (sans configuration du routeur).
+LocalizationTable.cs	tunnel.what	Turn this on and your launcher opens a tunnel through Cloudflare and makes a join code. Send the code to a friend: they paste it into Join a friend and are on your server. Nothing to set up in your router.	Activez cette option pour ouvrir un tunnel via Cloudflare et créer un code de connexion. Envoyez le code à un ami : il le colle dans Rejoindre un ami et accède à votre serveur. Aucun réglage du routeur nécessaire.
+LocalizationTable.cs	tunnel.safety	The tunnel goes out from this PC to Cloudflare, so no port is opened in your router or firewall and your home address is not in the code. Friends reach only the game ports; the database stays closed.	Le tunnel relie ce PC à Cloudflare en sortie : aucun port n'est ouvert sur le routeur ou dans le pare-feu, et votre adresse personnelle ne figure pas dans le code. Les amis accèdent uniquement aux ports du jeu ; la base de données reste inaccessible.
+LocalizationTable.cs	tunnel.ask.on	Let friends join this server?\n\nYour launcher starts Cloudflare's free tunnel program (cloudflared, downloaded once, about 55 MB). It connects out to Cloudflare, so your router and firewall stay closed. It runs only while hosting is on.\n\nThe code changes each time you turn this on. Only give it to people you trust.	Autoriser les amis à rejoindre ce serveur ?\n\nLe lanceur démarrera le programme de tunnel gratuit de Cloudflare (cloudflared, téléchargement unique d'environ 55 Mo). Il établit une connexion sortante avec Cloudflare ; le routeur et le pare-feu restent fermés. Il ne fonctionne que pendant l'hébergement.\n\nLe code change à chaque activation. Ne le donnez qu'à des personnes de confiance.
+LocalizationTable.cs	tunnel.step.download	Downloading the tunnel program (once, about 55 MB): {0}%	Téléchargement du programme de tunnel (une seule fois, environ 55 Mo) : {0} %
+LocalizationTable.cs	tunnel.step.open	Opening the tunnel...	Ouverture du tunnel...
+LocalizationTable.cs	tunnel.step.close	Closing the tunnel...	Fermeture du tunnel...
+LocalizationTable.cs	tunnel.ok	The tunnel is open. Friends anywhere can join while this PC and the server run.	Le tunnel est ouvert. Vos amis peuvent se connecter de partout tant que ce PC et le serveur fonctionnent.
+LocalizationTable.cs	tunnel.done.off	Done: the tunnel is closed and only this PC can play on the server again.	Terminé : le tunnel est fermé et seul ce PC peut de nouveau jouer sur le serveur.
+LocalizationTable.cs	tunnel.where	Through Cloudflare: {0} (your home address stays hidden)	Via Cloudflare : {0} (votre adresse personnelle reste masquée)
+LocalizationTable.cs	tunnel.newcode	The tunnel had to reconnect and got a new name, so the code changed. Send your friends the new one.	Le tunnel s'est reconnecté et a reçu un nouveau nom ; le code a changé. Envoyez le nouveau à vos amis.
+LocalizationTable.cs	tunnel.err.ended	The tunnel closed by itself. Press Turn on to open a new one.	Le tunnel s'est fermé tout seul. Cliquez sur Activer pour en ouvrir un nouveau.
+LocalizationTable.cs	tunnel.err.download	The tunnel program could not be downloaded ({0}). Check your internet connection and try again.	Impossible de télécharger le programme de tunnel ({0}). Vérifiez votre connexion Internet et réessayez.
+LocalizationTable.cs	tunnel.err.gaveup	Cloudflare did not keep the tunnel open after several tries. Try again later, or use Port forwarding.	Cloudflare n'a pas réussi à maintenir le tunnel ouvert après plusieurs essais. Réessayez plus tard ou utilisez la redirection de ports.
+LocalizationTable.cs	tunnel.step.check	Checking that Cloudflare can be reached...	Vérification de l'accès à Cloudflare...
+LocalizationTable.cs	tunnel.err.blocked	Cloudflare tunnels cannot be reached from your network (it may be blocked where you are). Pick Shared VPN (Radmin VPN / ZeroTier) or Port forwarding under Connection instead.	Les tunnels Cloudflare sont inaccessibles depuis votre réseau (ils sont peut-être bloqués). Choisissez VPN partagé (Radmin VPN / ZeroTier) ou Redirection de ports dans Connexion.
+LocalizationTable.cs	tunnel.err.noname	Cloudflare gave no tunnel name within a minute. Check your internet connection and try again.	Cloudflare n'a fourni aucun nom de tunnel après une minute. Vérifiez votre connexion Internet et réessayez.
+LocalizationTable.cs	host.pick.title	Connection: how friends reach your server	Connexion : comment les amis accèdent à votre serveur
+LocalizationTable.cs	host.pick.auto	Automatic	Automatique
+LocalizationTable.cs	host.pick.tunnel	Cloudflare tunnel	Tunnel Cloudflare
+LocalizationTable.cs	host.pick.direct	Port forwarding	Redirection de ports
+LocalizationTable.cs	host.pick.vpn	Shared VPN	VPN partagé
+LocalizationTable.cs	host.pick.auto.note	Every way at once in one code: home network, your internet address (the router opens the ports by itself when it can), Radmin VPN / ZeroTier when it is on, and a Cloudflare tunnel. Your friend's launcher uses the first one that gets through.	Tous les moyens d'accès regroupés dans un code : réseau local, adresse Internet (avec ouverture automatique des ports si possible), Radmin VPN / ZeroTier s'il est actif et tunnel Cloudflare. Le lanceur de votre ami utilise la première méthode qui fonctionne.
+LocalizationTable.cs	host.pick.noserver	Automatic, Port forwarding and Shared VPN need this PC's server folder (the one with bnetserver.conf): set it under Settings... > Folders. The Cloudflare tunnel works without it.	Les modes Automatique, Redirection de ports et VPN partagé nécessitent le dossier du serveur de ce PC (avec bnetserver.conf) : définissez-le sous Paramètres... > Dossiers. Le tunnel Cloudflare fonctionne sans celui-ci.
+LocalizationTable.cs	host.pick.tunnel.note	Nothing to set up: no router, no firewall rule. Cloudflare gives a new address each time you turn it on. Needs Cloudflare's port 7844 open on your network; slow or blocked in some countries.	Aucune configuration : ni routeur, ni règle de pare-feu. Cloudflare donne une nouvelle adresse à chaque activation. Le port 7844 de Cloudflare doit être accessible ; il peut être lent ou bloqué dans certains pays.
+LocalizationTable.cs	host.pick.direct.note	Friends connect straight to your internet address. The router opens TCP 1119, 8081 and 8085 by itself (UPnP) or you forward them to this PC. Fastest; needs a real internet address (no CGNAT).	Les amis se connectent directement à votre adresse Internet. Le routeur ouvre automatiquement les ports TCP 1119, 8081 et 8085 (UPnP), ou vous les redirigez manuellement vers ce PC. Méthode la plus rapide ; nécessite une vraie adresse Internet (sans CGNAT).
+LocalizationTable.cs	host.pick.vpn.note	You and your friends join the same network in Radmin VPN, ZeroTier, Tailscale or Hamachi first. No router, no Cloudflare: works where Cloudflare is blocked.	Vous et vos amis devez d'abord rejoindre le même réseau sur Radmin VPN, ZeroTier, Tailscale ou Hamachi. Ni routeur ni Cloudflare : fonctionne là où Cloudflare est bloqué.
+LocalizationTable.cs	host.all.edge	Cloudflare's tunnel port 7844 is blocked on this network	Le port de tunnel Cloudflare 7844 est bloqué sur ce réseau
+LocalizationTable.cs	tunnel.err.edge	This network blocks Cloudflare's tunnel port 7844 (a firewall, antivirus, VPN or your provider), so the tunnel cannot open. Pick Port forwarding or Shared VPN under Connection, or allow cloudflared through the firewall.	Ce réseau bloque le port 7844 du tunnel Cloudflare (pare-feu, antivirus, VPN ou fournisseur Internet), ce qui empêche son ouverture. Choisissez Redirection de ports ou VPN partagé dans Connexion, ou autorisez cloudflared dans le pare-feu.
+LocalizationTable.cs	tunnel.wait.name	Opening the tunnel: asking Cloudflare for an address ({0} s)...	Ouverture du tunnel : demande d'adresse à Cloudflare ({0} s)...
+LocalizationTable.cs	tunnel.wait.edge	Opening the tunnel: address received, connecting to Cloudflare ({0} s)...	Ouverture du tunnel : adresse reçue, connexion à Cloudflare ({0} s)...
+LocalizationTable.cs	tunnel.wait.http2	Opening the tunnel: trying again over TCP ({0} s)...	Ouverture du tunnel : nouvelle tentative via TCP ({0} s)...
+LocalizationTable.cs	tunnel.err.why	The tunnel did not open: {0} (details: {1}). Pick another way under Connection, or try again.	Impossible d'ouvrir le tunnel : {0} (détails : {1}). Choisissez une autre méthode dans Connexion ou réessayez.
+LocalizationTable.cs	tunnel.err.port	Port {0} on this PC is already in use, so your friend's server cannot be reached through it. Close the program that uses it.	Le port {0} de ce PC est déjà utilisé ; le serveur de votre ami est donc inaccessible par ce port. Fermez le programme qui l'utilise.
+LocalizationTable.cs	tunnel.err.portby	Port {0} on this PC is already used by {1}, so your friend's server cannot be reached through it. Close {1} (or stop it in Task Manager, Details tab) and press Play again.	Le port {0} de ce PC est déjà utilisé par {1} ; le serveur de votre ami est donc inaccessible par ce port. Fermez {1} (ou arrêtez-le dans le Gestionnaire des tâches, onglet Détails), puis cliquez de nouveau sur Jouer.
+LocalizationTable.cs	tunnel.err.portreserved	Windows keeps port {0} for itself right now (Hyper-V, WSL or Docker reserve ports, and that can change after a restart or a Windows update), so no program can use it. Fix: right-click Start, open Terminal (Admin) and run these two lines: net stop winnat   then   net start winnat. Then press Play again.	Windows réserve actuellement le port {0} (Hyper-V, WSL ou Docker peuvent réserver des ports après un redémarrage ou une mise à jour Windows), empêchant tout programme de l'utiliser. Solution : cliquez droit sur Démarrer, ouvrez Terminal (administrateur) et exécutez ces deux commandes : net stop winnat   puis   net start winnat. Cliquez ensuite de nouveau sur Jouer.
+LocalizationTable.cs	tunnel.err.noanswer	{0}'s tunnel does not answer. Is hosting still on? The code changes each time your friend turns hosting on: ask for the current one.	Le tunnel de {0} ne répond pas. L'hébergement est-il toujours actif ? Le code change à chaque activation chez votre ami : demandez-lui le code actuel.
+LocalizationTable.cs	tunnel.err.serveroff	{0}'s tunnel is open but their server is not running. Ask them to start it.	Le tunnel de {0} est ouvert, mais son serveur est arrêté. Demandez-lui de le démarrer.
+LocalizationTable.cs	tunnel.err.ports	{0}'s server runs only in part: port {1} does not answer yet. Wait a minute and press Join again.	Le serveur de {0} ne fonctionne qu'en partie : le port {1} ne répond pas encore. Attendez une minute, puis cliquez de nouveau sur Rejoindre.
+LocalizationTable.cs	tunnel.ask.stopown	Your own server uses the same game ports as the way to \"{0}\". Stop your own server and play on \"{0}\"?	Votre propre serveur utilise les mêmes ports de jeu que la connexion à « {0} ». Arrêter votre serveur pour jouer sur « {0} » ?
+LocalizationTable.cs	start.title	Welcome	Bienvenue
+LocalizationTable.cs	start.head	How do you want to play?	Comment souhaitez-vous jouer ?
+LocalizationTable.cs	start.install	Install the repack	Installer le repack
+LocalizationTable.cs	start.install.what	Your own server with bots on this PC. Sets up the server and reads the maps from your WoW Forever client (20 to 40 minutes, Windows asks for permission once).	Votre propre serveur avec des bots sur ce PC. Configure le serveur et extrait les cartes depuis votre client WoW Forever (20 à 40 minutes, autorisation Windows demandée une fois).
+LocalizationTable.cs	start.install.download	Your own server with bots on this PC. This download is the launcher only: the button opens the download page of the full repack.	Votre propre serveur avec des bots sur ce PC. Ce téléchargement ne contient que le lanceur : le bouton ouvre la page de téléchargement du repack complet.
+LocalizationTable.cs	start.join	Join a friend's server	Rejoindre le serveur d'un ami
+LocalizationTable.cs	start.join.what	Nothing is installed. Paste the join code your friend sent you and play on their server.	Rien n'est installé. Collez le code envoyé par votre ami pour jouer sur son serveur.
+LocalizationTable.cs	start.own	Use my own server	Utiliser mon propre serveur
+LocalizationTable.cs	start.own.what	Nothing is installed. For a server you built and run yourself, on this PC or another one: the launcher only connects your game to it.	Rien n'est installé. Pour un serveur que vous avez créé et gérez vous-même, sur ce PC ou un autre : le lanceur y connecte seulement le jeu.
+LocalizationTable.cs	start.own.next	\"This PC (own server)\" is picked for a server on this PC. For a server on another PC press Add... on the Server tab.\n\nThe game checks your server's certificate: trust your server's ca.pem once on this PC (repack\\JOIN-A-FRIEND.md in the source, step 1). Start your server yourself, then press PLAY NOW.	« Ce PC (serveur personnel) » est sélectionné pour un serveur sur ce PC. Pour un serveur sur un autre PC, cliquez sur Ajouter... dans l'onglet Serveur.\n\nLe jeu vérifie le certificat du serveur : approuvez une fois son fichier ca.pem sur ce PC (repack\\JOIN-A-FRIEND.md dans les sources, étape 1). Démarrez vous-même le serveur, puis cliquez sur JOUER.
+LocalizationTable.cs	start.own.start	This launcher connects to a server you run yourself, so it does not start one. Start your worldserver and bnetserver, then press PLAY NOW.	Ce lanceur se connecte à un serveur que vous gérez ; il ne le démarre donc pas. Démarrez worldserver et bnetserver, puis cliquez sur JOUER.
+LocalizationTable.cs	start.join.start	This launcher only joins friends' servers, so there is no server here to start.	Ce lanceur ne fait que rejoindre les serveurs de vos amis : il n'y a donc aucun serveur local à démarrer.
+LocalizationTable.cs	start.getrepack	For your own server with bots, download the full repack. Open its download page now?	Pour avoir votre propre serveur avec des bots, téléchargez le repack complet. Ouvrir sa page de téléchargement maintenant ?
+LocalizationTable.cs	start.askinstall	Install the repack now? It sets up your own server with bots on this PC (20 to 40 minutes, Windows asks for permission once).	Installer le repack maintenant ? Il configurera votre serveur avec des bots sur ce PC (20 à 40 minutes, autorisation Windows demandée une fois).
+LocalizationTable.cs	moved.status	This folder was moved (it was installed in {0}). Please run Install.cmd once.	Ce dossier a été déplacé (il était installé dans {0}). Exécutez Install.cmd une fois.
+LocalizationTable.cs	moved.ask	This folder was moved. It was installed in {0} and is now in {1}.\n\nPlease run Install.cmd once in this folder. It keeps your characters and bots, and puts the new place into the server settings, the shortcuts and the certificate the game checks. Until then the server does not start.\n\nRun it now? (Windows asks for permission once.)	Ce dossier a été déplacé : il était installé dans {0} et se trouve maintenant dans {1}.\n\nExécutez Install.cmd une fois dans ce dossier. Vos personnages et vos bots seront conservés, et le nouvel emplacement sera enregistré dans les paramètres du serveur, les raccourcis et le certificat vérifié par le jeu. Tant que cela n'est pas fait, le serveur ne démarrera pas.\n\nLancer l'installation maintenant ? (Windows demandera une autorisation une fois.)
+LocalizationTable.cs	join.title	Join a friend	Rejoindre un ami
+LocalizationTable.cs	join.head	Paste your friend's join code	Collez le code de connexion de votre ami
+LocalizationTable.cs	join.what	Your friend's launcher shows the code under Settings, Host for friends. It finds their server and sets up everything here.	Le lanceur de votre ami affiche ce code dans Paramètres, Héberger pour des amis. Il permet de trouver son serveur et de tout configurer ici.
+LocalizationTable.cs	join.go	Join	Rejoindre
+LocalizationTable.cs	join.play	Done	Terminé
+LocalizationTable.cs	join.manual	Type the details by hand...	Saisir les informations manuellement...
+LocalizationTable.cs	join.safety	Your friend's server certificate is checked against the code and trusted only for names under actual.battle.net, so it cannot vouch for any other website. Removing the server later removes the certificate too.	Le certificat du serveur de votre ami est vérifié à l'aide du code et n'est approuvé que pour les noms sous actual.battle.net ; il ne peut pas authentifier d'autres sites. La suppression du serveur retirera aussi ce certificat.
+LocalizationTable.cs	join.nogame	Your WoW Forever game was not found on this PC. Close this window, open Settings and press Browse... to choose the game folder (the one with _forever_ in it), then press PLAY NOW. Log in with the account your friend made for you.	Votre jeu WoW Forever est introuvable sur ce PC. Fermez cette fenêtre, ouvrez Paramètres et cliquez sur Parcourir... pour choisir le dossier du jeu (celui contenant _forever_), puis cliquez sur JOUER. Connectez-vous avec le compte créé pour vous par votre ami.
+LocalizationTable.cs	join.account	Log in with the account your friend made for you on their server. Press PLAY NOW with the server picked on the right.	Connectez-vous avec le compte créé pour vous sur le serveur de votre ami. Cliquez sur JOUER après avoir sélectionné son serveur à droite.
+LocalizationTable.cs	join.step.find	Looking for {0}...	Recherche de {0}...
+LocalizationTable.cs	join.step.ports	Checking the game ports...	Vérification des ports du jeu...
+LocalizationTable.cs	join.step.trust	Trusting your friend's certificate (Windows asks for permission)...	Approbation du certificat de votre ami (Windows demande une autorisation)...
+LocalizationTable.cs	join.done	\"{0}\" is added and picked	« {0} » a été ajouté et sélectionné
+LocalizationTable.cs	join.failed	Could not join	Connexion impossible
+LocalizationTable.cs	join.err.code	That is not a join code. It starts with WFB- and comes from your friend's launcher (Settings, Host for friends).	Ce n'est pas un code de connexion. Il commence par WFB- et se trouve dans le lanceur de votre ami (Paramètres, Héberger pour des amis).
+LocalizationTable.cs	join.err.address	That looks like an address, not a join code. Use Type the details by hand for an address.	Cela ressemble à une adresse, pas à un code de connexion. Utilisez Saisir les informations manuellement pour une adresse.
+LocalizationTable.cs	join.err.noanswer	{0} does not answer at {1}. Is their server running and hosting turned on? If they are not in your home network, their router must forward TCP 1119, 8081 and 8085 to their PC.	{0} ne répond pas à l'adresse {1}. Son serveur fonctionne-t-il et l'hébergement est-il activé ? S'il n'est pas sur votre réseau local, son routeur doit rediriger les ports TCP 1119, 8081 et 8085 vers son PC.
+LocalizationTable.cs	join.err.ports	The login answers but port {0} does not: your friend's firewall or router lets only part of the game in.	La connexion répond, mais pas le port {0} : le pare-feu ou le routeur de votre ami ne laisse passer qu'une partie du trafic du jeu.
+LocalizationTable.cs	join.err.cert	Your friend's server certificate was not accepted: {0}	Le certificat du serveur de votre ami a été refusé : {0}
+LocalizationTable.cs	join.err.nochain	the server sent no certificate authority	le serveur n'a transmis aucune autorité de certification
+LocalizationTable.cs	join.err.otherca	it is not the one in the code (an old code, or another server at that address)	elle ne correspond pas à celle du code (code périmé ou autre serveur à cette adresse)
+LocalizationTable.cs	join.err.badcert	it could not be read	impossible de le lire
+LocalizationTable.cs	join.err.notca	it is not a certificate authority	ce n'est pas une autorité de certification
+LocalizationTable.cs	join.err.unlimited	it is not limited to actual.battle.net, so it is never trusted	il n'est pas limité à actual.battle.net ; il n'est donc jamais approuvé
+LocalizationTable.cs	join.err.notsigned	the server certificate is not signed by it	le certificat du serveur n'est pas signé par cette autorité
+LocalizationTable.cs	join.err.leafname	the server's name is not under actual.battle.net	le nom du serveur n'appartient pas au domaine actual.battle.net
+LocalizationTable.cs	join.err.declined	The certificate was not trusted, so the game could not log in. Press Join to ask again.	Le certificat n'a pas été approuvé ; le jeu n'a donc pas pu se connecter. Cliquez sur Rejoindre pour réessayer.
+LocalizationTable.cs	join.err.trust	Windows did not add the certificate (permission refused?). Press Join to try again.	Windows n'a pas ajouté le certificat (autorisation refusée ?). Cliquez sur Rejoindre pour réessayer.
+LocalizationTable.cs	join.ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nWindows asks for permission once.	Faire confiance au serveur « {0} » ?\n\nSon certificat correspond à celui du code fourni par votre ami (empreinte {1}). Il peut uniquement authentifier les noms sous actual.battle.net, jamais d'autres sites.\n\nWindows demandera une autorisation une fois.
+LocalizationTable.cs	add.ca.ask	Trust the certificate of \"{0}\" on this PC?\n\nThe game checks the server's certificate and drops the connection when this PC does not trust it. This one came from the server's login port (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nSay yes only for a server you know (your own on another PC, or a friend's). Windows asks for permission once.	Faire confiance au certificat du serveur « {0} » sur ce PC ?\n\nLe jeu vérifie le certificat du serveur et coupe la connexion si ce PC ne lui fait pas confiance. Ce certificat provient du port de connexion du serveur (empreinte {1}). Il ne peut authentifier que les noms sous actual.battle.net, jamais d'autres sites.\n\nAcceptez uniquement pour un serveur que vous connaissez (le vôtre sur un autre PC ou celui d'un ami). Windows demandera une autorisation une fois.
+LocalizationTable.cs	add.ca.noanswer	The server was added, but its certificate could not be read: {0} port {1} did not answer ({2}).\n\nThe game checks that certificate. On the server PC, Host for friends must be on (or Host-For-Others.cmd run) so other PCs can reach it. Then remove this entry and add it again, or trust the server's certs\\ca.pem on this PC by hand. Easiest: ask your friend for a join code and use Join a friend.	Le serveur a été ajouté, mais son certificat n'a pas pu être lu : {0}, port {1}, ne répond pas ({2}).\n\nLe jeu vérifie ce certificat. Sur le PC serveur, Héberger pour des amis doit être activé (ou Host-For-Others.cmd exécuté) pour autoriser les autres PC. Supprimez ensuite cette entrée et ajoutez-la de nouveau, ou approuvez manuellement le fichier certs\\ca.pem du serveur sur ce PC. Le plus simple : demandez un code de connexion à votre ami et utilisez Rejoindre un ami.
+LocalizationTable.cs	add.ca.bad	The server was added, but its certificate is not one the launcher trusts for you: {1}\n\nIf \"{0}\" is your own server, trust its certs\\ca.pem on this PC by hand.	Le serveur a été ajouté, mais le lanceur ne peut pas approuver son certificat : {1}\n\nSi « {0} » est votre propre serveur, approuvez manuellement son fichier certs\\ca.pem sur ce PC.
+LocalizationTable.cs	add.ca.portal	The server's certificate is for {0}, but the portal name you entered is {1}: the game will refuse it. Remove this entry and add it again with {0}.	Le certificat du serveur correspond à {0}, mais vous avez saisi {1} comme nom de portail : le jeu le refusera. Supprimez cette entrée et ajoutez-la avec {0}.
+LocalizationTable.cs	add.ca.trustfail	Windows did not add the certificate (permission refused?). Remove this entry and add it again to retry.	Windows n'a pas ajouté le certificat (autorisation refusée ?). Supprimez cette entrée et ajoutez-la de nouveau pour réessayer.
+LocalizationTable.cs	btn.gamesettings	Game settings...	Paramètres du jeu...
+LocalizationTable.cs	game.title	Game settings	Paramètres du jeu
+LocalizationTable.cs	game.what	1 = normal, 2 = double, 0.5 = half. Saved in your own settings file, which updates never change.	1 = normal, 2 = double, 0,5 = moitié. Enregistrés dans votre fichier de configuration personnel, que les mises à jour ne modifient jamais.
+LocalizationTable.cs	game.xp	Experience	Expérience
+LocalizationTable.cs	game.drops	Item drop chance	Chances d'obtenir des objets
+LocalizationTable.cs	game.gold	Gold from mobs	Or obtenu sur les monstres
+LocalizationTable.cs	game.rep	Reputation	Réputation
+LocalizationTable.cs	game.honor	Honor	Honneur
+LocalizationTable.cs	game.discovery	Recipe discovery chance	Chances de découvrir des recettes
+LocalizationTable.cs	game.skill	Skill-ups	Progression des compétences
+LocalizationTable.cs	game.skill.normal	Normal	Normal
+LocalizationTable.cs	game.skill.easy	Easy	Facile
+LocalizationTable.cs	game.skill.veryeasy	Very easy	Très facile
+LocalizationTable.cs	game.skill.own	Own ({0})	Personnalisé ({0})
+LocalizationTable.cs	game.mining	Times a mining vein can be mined	Nombre d'exploitations d'un filon de minerai
+LocalizationTable.cs	game.deposit	Auction deposit (0 = free)	Dépôt à l'hôtel des ventes (0 = gratuit)
+LocalizationTable.cs	game.cut	Auction house cut (0 = none)	Commission de l'hôtel des ventes (0 = aucune)
+LocalizationTable.cs	game.auctiontime	Auction length	Durée des enchères
+LocalizationTable.cs	game.mail	Mail with items or gold arrives at once	Réception immédiate du courrier avec objets ou or
+LocalizationTable.cs	game.mixed	(mixed)	(valeurs mixtes)
+LocalizationTable.cs	game.save	Save	Enregistrer
+LocalizationTable.cs	game.standard	Standard values	Valeurs par défaut
+LocalizationTable.cs	game.standard.note	Standard values filled in. Press Save to keep them.	Valeurs par défaut renseignées. Cliquez sur Enregistrer pour les conserver.
+LocalizationTable.cs	game.bad	{0}: type a number from {1} to {2}.	{0} : saisissez un nombre entre {1} et {2}.
+LocalizationTable.cs	game.nothing	Nothing changed.	Aucune modification.
+LocalizationTable.cs	game.saved	Saved in {0}. A running server restarts when you close the Bots window.	Enregistré dans {0}. Un serveur actif redémarre à la fermeture de la fenêtre Bots.
+LocalizationTable.cs	game.restart	A change takes effect when the server restarts (done for you when you close the Bots window).	Une modification prend effet après le redémarrage du serveur (effectué automatiquement à la fermeture de la fenêtre Bots).
+LocalizationTable.cs	update.failed	The launcher could not update itself: {0}	Le lanceur n'a pas pu se mettre à jour : {0}
+LocalizationTable.cs	update.ask.self	Update the launcher to version {0} now? It downloads the new program, checks its signature, replaces itself and opens again.	Mettre à jour le lanceur vers la version {0} maintenant ? Le nouveau programme sera téléchargé, sa signature vérifiée, puis il remplacera l'ancien et se rouvrira.
+BotStrings.cs	ai.log	Log	Journal
+BotStrings.cs	ai.logback	Back	Retour
+BotStrings.cs	ai.stop	Stop	Arrêter
+BotStrings.cs	ai.nolog	(nothing in the log yet)	(aucune entrée dans le journal pour le moment)
+BotStrings.cs	ai.model	Model:	Modèle :
+BotStrings.cs	ai.model.size	{0} GB, {1}	{0} Go, {1}
+BotStrings.cs	ai.model.big	too big for this PC: slow	trop gros pour ce PC : lent
+BotStrings.cs	ai.model.here	already on this PC	déjà présent sur ce PC
+BotStrings.cs	ai.model.tier	the pick for {0}	le modèle recommandé pour {0}
+BotStrings.cs	ai.model.any	any Ollama model	n'importe quel modèle Ollama
+BotStrings.cs	ai.model.any2	downloaded when turned on	téléchargé lors de l'activation
+BotStrings.cs	ai.model.empty	pick a model or type its name	choisissez un modèle ou saisissez son nom
+BotStrings.cs	ai.model.bad	not a model name	nom de modèle invalide
+BotStrings.cs	ai.err.model	Pick a model in the list, or type the name of an Ollama model (as on ollama.com, e.g. gemma4:12b).	Choisissez un modèle dans la liste ou saisissez le nom d'un modèle Ollama (comme sur ollama.com, par exemple gemma4:12b).
+BotStrings.cs	ai.download.unix	Turning it on downloads what is missing: Ollama (about 1.5 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your system (python3 with venv). All free.	L'activation télécharge les éléments manquants : Ollama (environ 1,5 Go, github.com/ollama) et le modèle ({0} Go). Python 3 provient de votre système (python3 avec venv). Tout est gratuit.
+BotStrings.cs	ai.download.unix.mac	Turning it on downloads what is missing: Ollama (about 0.2 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your Mac (brew install python). All free.	L'activation télécharge les éléments manquants : Ollama (environ 0,2 Go, github.com/ollama) et le modèle ({0} Go). Python 3 provient de votre Mac (brew install python). Tout est gratuit.
+BotStrings.cs	ai.busy.keep	The chat program could not be kept running: {0}	Impossible de maintenir le programme de discussion en cours d'exécution : {0}
+BotStrings.cs	ai.service.btn	Chat service...	Discussion...
+BotStrings.cs	ai.service.title	Chat service	Service de discussion
+BotStrings.cs	ai.service.ollama	This PC (Ollama)	Ce PC (Ollama)
+BotStrings.cs	ai.service.remote	Another PC with Ollama	Un autre PC avec Ollama
+BotStrings.cs	ai.service.api	My own chat service	Mon propre service de discussion
+BotStrings.cs	ai.service.program	My own program	Mon propre programme
+BotStrings.cs	ai.service.ollama.note	Free, and nothing leaves this PC. The tiers and the Model list in the tab pick the model.	Gratuit, et aucune donnée ne quitte ce PC. Les niveaux et la liste des modèles dans l'onglet déterminent le modèle utilisé.
+BotStrings.cs	ai.service.remote.note	Your own server or a stronger PC on your network: the models are downloaded there, and this tab watches it.	Votre propre serveur ou un PC plus puissant sur votre réseau : les modèles y sont téléchargés et cet onglet surveille leur état.
+BotStrings.cs	ai.service.api.note	Any OpenAI-style address: another PC with Ollama, LM Studio, or an online service with your key.	N'importe quelle adresse compatible avec l'API OpenAI : un autre PC avec Ollama, LM Studio ou un service en ligne avec votre clé.
+BotStrings.cs	ai.service.program.note	Your own program answers for the bots: the server's bridge and its actions are turned on, ours is not started.	Votre propre programme répond pour les bots : la passerelle du serveur et ses actions sont activées, mais notre programme n'est pas lancé.
+BotStrings.cs	ai.service.url	Address:	Adresse :
+BotStrings.cs	ai.service.model	Model:	Modèle :
+BotStrings.cs	ai.service.key	Key:	Clé :
+BotStrings.cs	ai.service.all	Also download all four tier models there (about {0} GB)	Télécharger également les quatre modèles de niveau sur ce PC (environ {0} Go)
+BotStrings.cs	ai.service.keynote	Leave the key empty if the service has none. It is kept only on this PC, in {0}.	Laissez la clé vide si le service n'en exige pas. Elle reste uniquement sur ce PC, dans {0}.
+BotStrings.cs	ai.service.prognote	Your program reads and writes the files in {0}. The guide (README.txt in {1}) says how.	Votre programme lit et écrit les fichiers dans {0}. Le guide (README.txt dans {1}) explique comment faire.
+BotStrings.cs	ai.service.ok	OK	OK
+BotStrings.cs	ai.service.cancel	Cancel	Annuler
+BotStrings.cs	ai.err.service.url	Type the service's address, starting with http:// or https:// (for example http://192.168.1.20:11434/v1), and its model name.	Saisissez l'adresse du service, commençant par http:// ou https:// (par exemple http://192.168.1.20:11434/v1), ainsi que le nom de son modèle.
+BotStrings.cs	ai.err.service.model	Type the model name the service uses (for example gpt-4o-mini).	Saisissez le nom du modèle utilisé par le service (par exemple gpt-4o-mini).
+BotStrings.cs	ai.err.service.key	The key has a space, a quote or a # in it: copy it again.	La clé contient un espace, un guillemet ou un # : copiez-la de nouveau.
+BotStrings.cs	ai.err.remote.addr	Type the other PC's address, for example 192.168.1.20 or 192.168.1.20:11434, and pick a model.	Saisissez l'adresse de l'autre PC, par exemple 192.168.1.20 ou 192.168.1.20:11434, puis choisissez un modèle.
+BotStrings.cs	ai.state.api	Bot chat is on: your own chat service ({0})	Discussion des bots activée : votre propre service de discussion ({0})
+BotStrings.cs	ai.state.program	Bot chat is on: your own program	Discussion des bots activée : votre propre programme
+BotStrings.cs	ai.state.remote	Bot chat is on: {0} ({1}) on {2}	Discussion des bots activée : {0} ({1}) sur {2}
+BotStrings.cs	ai.run.program	Your program answers in the server's BotBridge folder.	Votre programme répond dans le dossier BotBridge du serveur.
+BotStrings.cs	ai.box.api	On: own service	Activés : service personnel
+BotStrings.cs	ai.box.program	On: own program	Activés : programme personnel
+BotStrings.cs	ai.model.notused	not used now	non utilisé actuellement
+BotStrings.cs	ai.model.there	already on that PC	déjà présent sur cet autre PC
+BotStrings.cs	ai.done.api	Bot chat is on: your own chat service ({0}).	Discussion des bots activée : votre propre service de discussion ({0}).
+BotStrings.cs	ai.done.program	Bot chat is on: your own program answers.	Discussion des bots activée : votre propre programme répond.
+BotStrings.cs	ai.done.remote	Bot chat is on: {0} ({1}) on {2}.	Discussion des bots activée : {0} ({1}) sur {2}.
+BotStrings.cs	ai.download.api	Turning it on downloads only a small Python (about 11 MB) if it is missing. Nothing is installed for the model.	L'activation télécharge seulement une petite installation de Python (environ 11 Mo) si elle est manquante. Aucun modèle n'est installé.
+BotStrings.cs	ai.download.api.unix	Turning it on asks the service once. Python 3 comes from your system (python3 with venv). Nothing is installed for the model.	L'activation interroge le service une fois. Python 3 provient de votre système (python3 avec venv). Aucun modèle n'est installé.
+BotStrings.cs	ai.download.api.unix.mac	Turning it on asks the service once. Python 3 comes from your Mac (brew install python). Nothing is installed for the model.	L'activation interroge le service une fois. Python 3 provient de votre Mac (brew install python). Aucun modèle n'est installé.
+BotStrings.cs	ai.download.program	Nothing to download: the server's bridge is turned on and your program answers.	Aucun téléchargement : la passerelle du serveur est activée et votre programme répond.
+BotStrings.cs	ai.download.remote	Turning it on downloads the model ({0} GB) onto that PC if it is missing, and a small Python here. Nothing is installed on this PC for Ollama.	L'activation télécharge le modèle ({0} Go) sur l'autre PC s'il manque, ainsi qu'une petite installation de Python ici. Ollama n'est pas installé sur ce PC.
+BotStrings.cs	ai.download.remote.unix	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your system (python3 with venv). Nothing is installed on this PC for Ollama.	L'activation télécharge le modèle ({0} Go) sur l'autre PC s'il manque. Python 3 provient de votre système (python3 avec venv). Ollama n'est pas installé sur ce PC.
+BotStrings.cs	ai.download.remote.unix.mac	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your Mac (brew install python). Nothing is installed on this PC for Ollama.	L'activation télécharge le modèle ({0} Go) sur l'autre PC s'il manque. Python 3 provient de votre Mac (brew install python). Ollama n'est pas installé sur ce PC.
+BotStrings.cs	ai.local.api	What players say to bots is sent to your chat service ({0}).	Les paroles des joueurs adressées aux bots sont envoyées à votre service de discussion ({0}).
+BotStrings.cs	ai.local.program	Your own program decides where chat goes.	Votre programme décide où les discussions sont envoyées.
+BotStrings.cs	ai.local.remote	What players say to bots goes to the Ollama at {0}, on your own network.	Les paroles des joueurs adressées aux bots sont envoyées à Ollama à l'adresse {0}, sur votre propre réseau.
+BotStrings.cs	ai.remote.card	({0} of {1} GB on its card)	({0} sur {1} Go sur sa carte graphique)
+BotStrings.cs	ai.remote.none	Another PC with Ollama: set its address with chat service...	Autre PC avec Ollama : définissez son adresse dans Service de discussion...
+BotStrings.cs	ai.remote.looking	Looking at {0}...	Vérification de {0}...
+BotStrings.cs	ai.remote.down	{0}: Ollama does not answer.	{0} : Ollama ne répond pas.
+BotStrings.cs	ai.remote.up	{0}: Ollama {1} answers, {2} models there, none loaded now.	{0} : Ollama {1} répond, {2} modèles présents, aucun chargé actuellement.
+BotStrings.cs	ai.remote.busy	{0}: Ollama {1}, {2} models, now: {3}	{0} : Ollama {1}, {2} modèles, actuellement : {3}
+BotStrings.cs	noserver	There is no server of its own to set up here: {0} does not exist. Set FOREVER_SERVER_DIR to the server folder (the one with worldserver.conf).	Aucun serveur personnel à configurer ici : {0} n'existe pas. Définissez FOREVER_SERVER_DIR sur le dossier du serveur (celui contenant worldserver.conf).
+BotStrings.cs	game.noconfig	No server folder is set up, so there are no game settings to edit here. Choose the server folder in the Server window first.	Aucun dossier de serveur n'est défini : les paramètres du jeu ne peuvent donc pas être modifiés ici. Choisissez d'abord le dossier dans la fenêtre Serveur.
+BotStrings.cs	game.nodir	The server folder \"{0}\" does not exist. Choose it again in the Server window.	Le dossier du serveur « {0} » n'existe pas. Choisissez-le de nouveau dans la fenêtre Serveur.
+BotStrings.cs	untested.yourgame	Your game ({0}) is build {1}, which is not tested yet. Press Allow to play it at your own risk.	Votre jeu ({0}) est en version {1}, qui n'a pas encore été testée. Cliquez sur Autoriser pour jouer à vos risques.
+BotStrings.cs	start.group	How to start the game	Mode de lancement du jeu
+BotStrings.cs	start.command	Launch command  ({exe} {args} {gameDir})	Commande de lancement ({exe} {args} {gameDir})
+BotStrings.cs	start.env	Environment (KEY=VALUE per line)	Variables d'environnement (CLÉ=VALEUR par ligne)
+BotStrings.cs	start.process	Game process name (only if it differs from the exe)	Nom du processus du jeu (seulement s'il diffère du programme)
+BotStrings.cs	start.intro	Choose how the launcher starts the game: a ready-made command for the tool you use, or your own. {exe} is the game program, {args} its arguments, {gameDir} its folder.	Choisissez comment le lanceur démarre le jeu : commande prédéfinie adaptée à votre outil ou commande personnalisée. {exe} représente le programme du jeu, {args} ses arguments et {gameDir} son dossier.
+BotStrings.cs	start.preset	Ready-made command	Commande prédéfinie
+BotStrings.cs	start.direct	Runs the game directly	Lance directement le jeu
+BotStrings.cs	start.uses	Starts the game with {0}	Lance le jeu avec {0}
+BotStrings.cs	start.check	Check	Vérifier
+BotStrings.cs	start.save	Save	Enregistrer
+BotStrings.cs	start.cancel	Cancel	Annuler
+BotStrings.cs	yes	Yes	Oui
+BotStrings.cs	no	No	Non
+BotStrings.cs	ok	OK	OK
+BotStrings.cs	pick.folder	Game folder (the one that contains Wow.exe)	Dossier du jeu (celui qui contient Wow.exe)
+HostStrings.cs	ways.title	Settings	Paramètres
+HostStrings.cs	settings	Settings...	Paramètres...
+HostStrings.cs	working	Working...	Opération en cours...
+HostStrings.cs	kit	Friend kit	Kit pour amis
+HostStrings.cs	kit.tip	A zip with ca.pem, instructions and join scripts, for a friend who joins without the join code. Never contains ca.key.	Archive ZIP contenant ca.pem, des instructions et des scripts de connexion pour un ami qui rejoint sans code. Ne contient jamais ca.key.
+HostStrings.cs	back	Back	Retour
+HostStrings.cs	tab.address	Address	Adresse
+HostStrings.cs	tab.folders	Folders	Dossiers
+HostStrings.cs	tab.cert	Certificate and hosts	Certificat et fichier hosts
+HostStrings.cs	mode.auto	My internet address	Mon adresse Internet
+HostStrings.cs	mode.auto.note	Looked up each time you turn hosting on. Friends anywhere reach you through the ports your router forwards.	Recherchée à chaque activation de l'hébergement. Les amis de partout peuvent accéder au serveur via les ports redirigés par votre routeur.
+HostStrings.cs	mode.lan	Home network only	Réseau local uniquement
+HostStrings.cs	mode.lan.note	Only players in your home network can join. Nothing to set up in your router.	Seuls les joueurs de votre réseau local peuvent vous rejoindre. Aucun réglage du routeur nécessaire.
+HostStrings.cs	mode.custom	This name or address:	Ce nom ou cette adresse :
+HostStrings.cs	custom.hint	myserver.duckdns.org	monserveur.duckdns.org
+HostStrings.cs	vpn	VPN address (optional)	Adresse VPN (facultatif)
+HostStrings.cs	vpn.hint	Radmin VPN / ZeroTier address of this PC	Adresse Radmin VPN / ZeroTier de ce PC
+HostStrings.cs	realm	Realm id	Identifiant du royaume
+HostStrings.cs	dir.server	Server folder (contains bnetserver.conf and worldserver.conf)	Dossier du serveur (contient bnetserver.conf et worldserver.conf)
+HostStrings.cs	dir.certs	Certificate folder (chain.pem, server.key, ca.pem, ca.key; keep ca.key private)	Dossier des certificats (chain.pem, server.key, ca.pem, ca.key ; gardez ca.key privé)
+HostStrings.cs	browse	Browse...	Parcourir...
+HostStrings.cs	portal	Portal	Portail
+HostStrings.cs	portal.note	The login page name; ends in .{0}	Nom de la page de connexion ; se termine par .{0}
+HostStrings.cs	pick.server	Server folder	Dossier du serveur
+HostStrings.cs	pick.certs	Certificate folder	Dossier des certificats
+HostStrings.cs	cert.gen	Generate	Générer
+HostStrings.cs	cert.regen	Regenerate (new CA)	Régénérer (nouvelle autorité)
+HostStrings.cs	cert.renew	Renew server certificate	Renouveler le certificat du serveur
+HostStrings.cs	cert.renew.tip	New server certificate under the same CA: friends keep trusting it.	Nouveau certificat de serveur sous la même autorité : vos amis continueront de lui faire confiance.
+HostStrings.cs	cert.trust	Trust on this PC	Faire confiance sur ce PC
+HostStrings.cs	cert.untrust	Remove trust	Retirer l'approbation
+HostStrings.cs	hosts.add	Point the portal at this PC	Faire pointer le portail vers ce PC
+HostStrings.cs	hosts.remove	Remove the line	Supprimer la ligne
+HostStrings.cs	sum.cert	Certificate for {0}, valid until {1} ({2}).	Certificat pour {0}, valide jusqu'au {1} ({2}).
+HostStrings.cs	sum.cert.none	No certificate yet: make one under Settings...	Aucun certificat : créez-en un dans Paramètres...
+HostStrings.cs	sum.cert.bad	The certificate files cannot be read.	Impossible de lire les fichiers de certificat.
+HostStrings.cs	sum.trust.no	The CA is not trusted in {0} yet: the game will refuse the certificate.	L'autorité de certification n'est pas encore approuvée sur {0} : le jeu refusera le certificat.
+HostStrings.cs	sum.hosts.no	{0} is not in the hosts file yet.	{0} n'est pas encore dans le fichier hosts.
+HostStrings.cs	days.left	{0} days left	Il reste {0} jours
+HostStrings.cs	days.expired	expired	expiré
+HostStrings.cs	full.cert	Certificate for {0}, valid until {1} ({2}).\nCA fingerprint (SHA-256): {3}	Certificat pour {0}, valide jusqu'au {1} ({2}).\nEmpreinte de l'autorité (SHA-256) : {3}
+HostStrings.cs	full.cert.bad	The certificate files in {0} cannot be read: {1}	Impossible de lire les certificats dans {0} : {1}
+HostStrings.cs	full.cert.none	No certificate yet in {0}. Generate one: a CA of your own, limited to names under {1}, and a certificate for the portal.	Aucun certificat dans {0}. Générez-en un : une autorité personnelle limitée aux noms sous {1}, et un certificat pour le portail.
+HostStrings.cs	full.trust.yes	The CA is trusted in {0}.	L'autorité de certification est approuvée sur {0}.
+HostStrings.cs	full.trust.no	The CA is NOT trusted in {0} yet: the game will refuse the server's certificate.	L'autorité de certification n'est PAS encore approuvée sur {0} : le jeu refusera le certificat du serveur.
+HostStrings.cs	full.hosts.no	{0} is not in the hosts file ({1}). bnetserver and the game need it to find the login server.	{0} n'est pas dans le fichier hosts ({1}). bnetserver et le jeu en ont besoin pour trouver le serveur de connexion.
+HostStrings.cs	full.hosts.yes	{0} → {1} in {2}.	{0} → {1} dans {2}.
+HostStrings.cs	log.nosave	Could not save the hosting settings: {0}	Impossible d'enregistrer les paramètres d'hébergement : {0}
+HostStrings.cs	log.failed	Failed: {0}	Échec : {0}
+HostStrings.cs	log.portal	The portal must end in .{0}.	Le nom du portail doit se terminer par .{0}.
+HostStrings.cs	ask.newca	This makes a new certificate authority. Friends who trusted the old one need a new friend kit. This PC stops trusting the old one. Continue?	Cela crée une nouvelle autorité de certification. Les amis qui faisaient confiance à l'ancienne auront besoin d'un nouveau kit. Ce PC cesse de faire confiance à l'ancienne. Continuer ?
+HostStrings.cs	log.oldca	This PC still trusts the old certificate authority, so no new one was made: {0}	Ce PC fait encore confiance à l'ancienne autorité de certification, aucune nouvelle n'a donc été créée : {0}
+HostStrings.cs	log.certs	Certificates written to {0}.	Certificats écrits dans {0}.
+HostStrings.cs	log.conf.ok	bnetserver.conf now points at the new files. Restart the server.	bnetserver.conf pointe maintenant vers les nouveaux fichiers. Redémarrez le serveur.
+HostStrings.cs	log.conf.manual	Point CertificatesFile at {0} and PrivateKeyFile at {1} in bnetserver.conf.	Définissez CertificatesFile sur {0} et PrivateKeyFile sur {1} dans bnetserver.conf.
+HostStrings.cs	log.renewed	New server certificate written under the same CA. Restart the server; friends need nothing new.	Nouveau certificat de serveur créé sous la même autorité. Redémarrez le serveur ; vos amis n'ont rien à modifier.
+HostStrings.cs	log.hosts.ok	The hosts file is up to date.	Le fichier hosts est à jour.
+HostStrings.cs	log.clipboard	The line is on the clipboard.	La ligne a été copiée dans le presse-papiers.
+HostStrings.cs	log.nolan	No network card with a router was found. Connect this PC to your network and try again.	Aucune carte réseau reliée à un routeur n'a été trouvée. Connectez ce PC au réseau et réessayez.
+HostStrings.cs	log.badaddress	That is not an address or name.	Nom ou adresse invalide.
+HostStrings.cs	log.nolookup	Could not look up your internet address. Check the internet connection, or type an address.	Impossible de trouver votre adresse Internet. Vérifiez votre connexion ou saisissez une adresse.
+HostStrings.cs	log.fw.no	The Windows Firewall rule was not added. Allow TCP ports 1119, 8081 and 8085 in the firewall yourself, or friends cannot join.	La règle du pare-feu Windows n'a pas été ajoutée. Autorisez vous-même les ports TCP 1119, 8081 et 8085 dans le pare-feu, sinon vos amis ne pourront pas se connecter.
+HostStrings.cs	log.gencert	Generate the certificate first.	Générez d'abord le certificat.
+HostStrings.cs	kit.save	Save the friend kit	Enregistrer le kit pour amis
+HostStrings.cs	kit.zip	Zip file	Fichier ZIP
+HostStrings.cs	log.kit	Friend kit written to {0}. It holds the certificate of your CA, never its key. Send it only to people you trust.	Kit pour amis enregistré dans {0}. Il contient le certificat de votre autorité, jamais sa clé privée. Envoyez-le uniquement aux personnes de confiance.
+HostStrings.cs	ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet in your router when it allows that. Open them in your firewall too if you use one. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	Autoriser les amis à rejoindre ce serveur ?\n\nLes ports de connexion et du monde (TCP 1119, 8081, 8085) de ce PC sont ouverts sur Internet dans le routeur si celui-ci le permet. Ouvrez-les aussi dans votre pare-feu, le cas échéant. La base de données reste inaccessible.\n\nNe donnez le code qu'aux personnes de confiance. Vous pouvez désactiver cette option ici à tout moment.
+HostStrings.cs	ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened in your router when it allows that. Open them in your firewall too if you use one. A Cloudflare tunnel is opened too, as a backup. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	Autoriser les amis à rejoindre ce serveur ?\n\nLes ports de connexion et du monde (TCP 1119, 8081, 8085) de ce PC sont ouverts sur le routeur si celui-ci le permet. Ouvrez-les également dans votre pare-feu si nécessaire. Un tunnel Cloudflare est aussi ouvert en secours. La base de données reste inaccessible.\n\nNe partagez le code qu'avec des personnes de confiance. Vous pourrez désactiver cette option ici à tout moment.
+HostStrings.cs	vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) must be open in your firewall if you use one; the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	Autoriser les amis à rejoindre ce serveur via {0} ?\n\nIls accèdent à ce PC à l'adresse {1} dans {0}. Les ports de connexion et du monde (TCP 1119, 8081, 8085) doivent être ouverts dans votre pare-feu si vous en utilisez un ; la base de données reste inaccessible. Aucun réglage du routeur n'est modifié.\n\nVos amis doivent être connectés au même réseau {0}.
+HostStrings.cs	step.conf	Setting up the server for friends...	Configuration du serveur pour les amis...
+HostStrings.cs	nocode	No code could be made: the internet address or the certificate (ca.pem) is missing. Make the certificate under Settings first.	Impossible de créer un code : adresse Internet ou certificat (ca.pem) manquant. Créez le certificat dans Paramètres.
+HostStrings.cs	fw.hint	Open TCP 1119, 8081 and 8085 in your firewall if you use one.	Ouvrez les ports TCP 1119, 8081 et 8085 dans votre pare-feu si vous en utilisez un.
+HostStrings.cs	fw.hint.mac	If the macOS firewall asks whether bnetserver and worldserver may accept incoming connections, choose Allow (System Settings > Network > Firewall).	Si le pare-feu macOS demande d'autoriser les connexions entrantes pour bnetserver et worldserver, choisissez Autoriser (Réglages Système > Réseau > Coupe-feu).
+JoinStrings.cs	paste	Paste	Coller
+JoinStrings.cs	info.server	Server	Serveur
+JoinStrings.cs	info.address	Address	Adresse
+JoinStrings.cs	info.lan	Same network	Même réseau
+JoinStrings.cs	info.vpn	VPN	VPN
+JoinStrings.cs	info.tunnel	Tunnel	Tunnel
+JoinStrings.cs	info.group	Region group	Groupe de régions
+JoinStrings.cs	info.key	Public key	Clé publique
+JoinStrings.cs	info.ca	Certificate	Certificat
+JoinStrings.cs	info.unnamed	(unnamed)	(sans nom)
+JoinStrings.cs	info.viatunnel	through a Cloudflare tunnel	via un tunnel Cloudflare
+JoinStrings.cs	err.save	The server was found but the settings could not be saved: {0}	Le serveur a été trouvé, mais ses paramètres n'ont pas pu être enregistrés : {0}
+JoinStrings.cs	ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nThe system may ask for your password once.	Faire confiance au serveur « {0} » ?\n\nSon certificat correspond à celui du code fourni par votre ami (empreinte {1}). Il peut seulement authentifier les noms sous actual.battle.net, jamais d'autres sites.\n\nLe système peut demander votre mot de passe une fois.
+JoinStrings.cs	step.trust	Trusting your friend's certificate (the system may ask for permission)...	Approbation du certificat de votre ami (le système peut demander une autorisation)...
+JoinStrings.cs	err.trust	The certificate was not added (permission refused?). Press Join to try again.	Le certificat n'a pas été ajouté (autorisation refusée ?). Cliquez sur Rejoindre pour réessayer.
+MainStrings.cs	install.status	Not installed	Non installé
+MainStrings.cs	install.msg	This WoW Forever Bots folder is not installed yet. Press Install on the realm card.	Ce dossier WoW Forever Bots n'est pas encore installé. Cliquez sur Installer dans la carte du royaume.
+MainStrings.cs	install.playsub	INSTALL FIRST	INSTALLATION REQUISE
+MainStrings.cs	install.button	Install	Installer
+MainStrings.cs	friend.msg	Press PLAY to join a friend's server: paste the join code your friend sent you.	Appuyez sur JOUER pour rejoindre le serveur d'un ami : collez le code que votre ami vous a envoyé.
+MainStrings.cs	friend.playsub	JOIN A FRIEND	REJOINDRE UN AMI
+MainStrings.cs	friend.version	Friend download: for joining a friend's server	Version amis : pour rejoindre le serveur d'un ami
+MainStrings.cs	login.check.dns	The login server's name does not lead to this server ({0}).\n\nThe hosts file or a game accelerator / VPN changes where it goes. Turn the accelerator or VPN off, then press PLAY again (the launcher sets the hosts line itself).	Le nom du serveur de connexion ne pointe pas vers ce serveur ({0}).\n\nLe fichier hosts, un accélérateur de jeu ou un VPN modifie sa destination. Désactivez l'accélérateur ou le VPN, puis cliquez de nouveau sur JOUER (le lanceur configure lui-même la ligne hosts).
+MainStrings.cs	login.check.port	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, server\\logs\\Bnet.log says why.	La page de connexion du serveur ne répond pas ({0}).\n\nLe jeu resterait bloqué sur « Connexion » (ERROR_HTTP_FAILED). Un autre programme utilise peut-être ce port, le pare-feu le bloque ou le serveur de connexion n'a pas démarré.\n\nCliquez sur Réparer dans l'onglet Serveur. Si le problème persiste, server\\logs\\Bnet.log en indique la raison.
+MainStrings.cs	login.check.cert	Windows does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from Trusted Root. An antivirus (360, Huorong and others) often blocks adding it. Pause the antivirus, run Install.cmd again and answer Yes to the Windows permission question.	Windows ne fait pas confiance au certificat du serveur ({0}). Le jeu ne peut donc pas ouvrir sa page de connexion (ERROR_HTTP_FAILED).\n\nL'autorité de certification (« WoW Forever Local CA ») manque dans les Autorités de certification racines de confiance. Un antivirus (360, Huorong, etc.) empêche souvent son ajout. Mettez temporairement l'antivirus en pause, réexécutez Install.cmd et acceptez la demande d'autorisation Windows.
+MainStrings.cs	login.check.name	The server's certificate is for another name than {0}. Make the certificates again (Install.cmd) on the server PC.	Le certificat du serveur est établi pour un autre nom que {0}. Régénérez les certificats avec Install.cmd sur le PC serveur.
+MainStrings.cs	login.check.proxy	Windows sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip trinity.actual.battle.net and 127.0.0.1.	Windows fait passer les requêtes Web par un proxy ({0}). La page de connexion du jeu y passe aussi et échoue généralement (ERROR_HTTP_FAILED).\n\nDésactivez le VPN, le proxy ou l'accélérateur de jeu, ou configurez une exception pour trinity.actual.battle.net et 127.0.0.1.
+MainStrings.cs	login.check.ask	Start the game anyway?	Lancer le jeu quand même ?
+MainStrings.cs	hosts.missing	The login server could not start: this PC does not know the name {0} (server\\logs\\Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to the Windows hosts file, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	Le serveur de connexion n'a pas pu démarrer : ce PC ne connaît pas le nom {0} (server\\logs\\Bnet.log : « Could not resolve LoginREST.ExternalAddress »). Voilà pourquoi l'indicateur Connexion n'est pas vert et le jeu ne peut pas se connecter.\n\nSolution : ajoutez cette ligne au fichier hosts de Windows, puis cliquez sur Redémarrer dans le lanceur :\n\n127.0.0.1 {0}\n\nCliquez sur « Comment corriger » pour afficher les étapes (la ligne est déjà copiée).
+MainStrings.cs	hosts.missing.short	Login server stopped: add \"127.0.0.1 {0}\" to the hosts file, then Restart (Server tab).	Serveur de connexion arrêté : ajoutez « 127.0.0.1 {0} » au fichier hosts, puis redémarrez (onglet Serveur).
+MainStrings.cs	hosts.howto	How to fix	Comment corriger
+MainStrings.cs	hosts.play	Start the game anyway	Lancer le jeu quand même
+MainStrings.cs	hosts.close	Close	Fermer
+MainStrings.cs	hosts.cancel	Cancel	Annuler
+MainStrings.cs	hosts.steps	Add the server name to the Windows hosts file\r\n\r\n1. Open the Start menu, type Notepad, right-click Notepad and choose \"Run as administrator\".\r\n2. In Notepad: File > Open, go to C:\\Windows\\System32\\drivers\\etc, set the file type to \"All files\" and open \"hosts\".\r\n3. Go to the very end and add this line on its own line (it is already copied, just paste it):\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. File > Save. If Windows refuses to save, an antivirus protects the hosts file: in Windows Security open Protection history, find the HostsFileHijack entry, choose Actions > Allow on device, then save again. Other antivirus programs have a similar \"hosts protection\" setting.\r\n5. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	Ajouter le nom du serveur au fichier hosts de Windows\r\n\r\n1. Ouvrez Démarrer, saisissez Bloc-notes, faites un clic droit et choisissez « Exécuter en tant qu'administrateur ».\r\n2. Dans le Bloc-notes : Fichier > Ouvrir, allez dans C:\\Windows\\System32\\drivers\\etc, choisissez « Tous les fichiers » comme type, puis ouvrez « hosts ».\r\n3. Tout à la fin, ajoutez cette ligne seule (déjà copiée, il suffit de la coller) :\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. Fichier > Enregistrer. Si Windows refuse, un antivirus protège le fichier hosts : dans Sécurité Windows, ouvrez Historique de protection, trouvez HostsFileHijack, puis Actions > Autoriser sur l'appareil. Enregistrez de nouveau. Les autres antivirus disposent d'une protection équivalente.\r\n5. Dans le lanceur WoW Forever, cliquez sur Redémarrer (onglet Serveur). Lorsque Connexion devient vert, cliquez sur JOUER.\r\n\r\nLe lanceur ne modifie jamais le fichier hosts sans votre autorisation.\r\n
+MainStrings.cs	login.check.port.linux	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, Bnet.log in the server's logs folder says why.	La page de connexion du serveur ne répond pas ({0}).\n\nLe jeu resterait bloqué sur « Connexion » (ERROR_HTTP_FAILED). Un autre programme utilise peut-être ce port, le pare-feu le bloque ou le serveur de connexion n'a pas démarré.\n\nCliquez sur Réparer dans l'onglet Serveur. Si le problème persiste, Bnet.log dans le dossier logs du serveur en indique la raison.
+MainStrings.cs	login.check.cert.linux	This PC does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and allow the change when asked for your password.	Ce PC ne fait pas confiance au certificat du serveur ({0}). Le jeu ne peut donc pas ouvrir sa page de connexion (ERROR_HTTP_FAILED).\n\nL'autorité de certification (« WoW Forever Local CA ») manque dans le magasin lu par le jeu. Relancez la configuration (onglet Serveur) ou Héberger pour des amis et autorisez le changement lorsque votre mot de passe est demandé.
+MainStrings.cs	login.check.name.linux	The server's certificate is for another name than {0}. Make the certificates again (setup, Certificates step) on the server PC.	Le certificat du serveur est établi pour un autre nom que {0}. Régénérez les certificats (configuration, étape Certificats) sur le PC serveur.
+MainStrings.cs	login.check.proxy.linux	The system sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip the server's name and 127.0.0.1.	Le système fait passer les requêtes Web par un proxy ({0}). La page de connexion du jeu y passe aussi et échoue généralement (ERROR_HTTP_FAILED).\n\nDésactivez le VPN, le proxy ou l'accélérateur de jeu, ou configurez une exception pour le nom du serveur et 127.0.0.1.
+MainStrings.cs	hosts.missing.linux	The login server could not start: this PC does not know the name {0} (Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to /etc/hosts, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	Le serveur de connexion n'a pas pu démarrer : ce PC ne connaît pas le nom {0} (Bnet.log : « Could not resolve LoginREST.ExternalAddress »). Voilà pourquoi Connexion n'est pas vert et le jeu ne peut pas se connecter.\n\nSolution : ajoutez cette ligne à /etc/hosts, puis cliquez sur Redémarrer dans le lanceur :\n\n127.0.0.1 {0}\n\nCliquez sur « Comment corriger » pour afficher les étapes (la ligne est déjà copiée).
+MainStrings.cs	hosts.steps.linux	Add the server name to the hosts file\r\n\r\n1. Open a terminal.\r\n2. Run this command (it is already copied as a line for the file, add it with sudo):\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	Ajouter le nom du serveur au fichier hosts\r\n\r\n1. Ouvrez un terminal.\r\n2. Exécutez cette commande (la ligne du fichier est déjà copiée ; ajoutez-la avec sudo) :\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Dans le lanceur WoW Forever, cliquez sur Redémarrer (onglet Serveur). Lorsque Connexion devient vert, cliquez sur JOUER.\r\n\r\nLe lanceur ne modifie jamais le fichier hosts sans votre autorisation.\r\n
+MainStrings.cs	hosts.missing.short.linux	Login server stopped: add \"127.0.0.1 {0}\" to /etc/hosts, then Restart (Server tab).	Serveur de connexion arrêté : ajoutez « 127.0.0.1 {0} » à /etc/hosts, puis redémarrez (onglet Serveur).
+MainStrings.cs	login.check.cert.mac	This Mac does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and enter your Mac's administrator password when macOS asks for it.	Ce Mac ne fait pas confiance au certificat du serveur ({0}). Le jeu ne peut donc pas ouvrir sa page de connexion (ERROR_HTTP_FAILED).\n\nL'autorité de certification (« WoW Forever Local CA ») manque dans le magasin lu par le jeu. Relancez la configuration (onglet Serveur) ou Héberger pour des amis, puis entrez votre mot de passe administrateur lorsque macOS le demande.
+MainStrings.cs	hosts.steps.mac	Add the server name to the hosts file\r\n\r\n1. Open Terminal (press Cmd+Space, type Terminal, press Return).\r\n2. Run this command (it already holds the line for the file). macOS asks for your administrator password; nothing shows while you type it:\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Then run this, so macOS forgets the old answer:\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	Ajouter le nom du serveur au fichier hosts\r\n\r\n1. Ouvrez Terminal (Cmd+Espace, saisissez Terminal et appuyez sur Retour).\r\n2. Exécutez cette commande (elle contient déjà la ligne à ajouter). macOS demandera votre mot de passe administrateur ; rien ne s'affichera pendant sa saisie :\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Exécutez ensuite ces commandes pour vider le cache DNS de macOS :\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. Dans le lanceur WoW Forever, cliquez sur Redémarrer (onglet Serveur). Lorsque Connexion devient vert, cliquez sur JOUER.\r\n\r\nLe lanceur ne modifie jamais le fichier hosts sans votre autorisation.\r\n
+MainStrings.cs	hosts.noaddress	Could not find the address '{0}'. Check the spelling and your internet connection.	Impossible de trouver l'adresse « {0} ». Vérifiez l'orthographe et votre connexion Internet.
+MainStrings.cs	hosts.ask	To connect to '{0}', one line must be added to the Windows hosts file:\n\n{2} {1}\n\nIt tells the game where that server is. Windows asks for permission once. Continue?	Pour se connecter à « {0} », une ligne doit être ajoutée au fichier hosts de Windows :\n\n{2} {1}\n\nElle indique au jeu où se trouve ce serveur. Windows demandera une autorisation une fois. Continuer ?
+MainStrings.cs	hosts.ask.linux	To connect to '{0}' this PC must be told that {1} is {2} (a line in /etc/hosts). You will be asked for your password once. Continue?	Pour se connecter à « {0} », ce PC doit savoir que {1} correspond à {2} (ligne dans /etc/hosts). Votre mot de passe sera demandé une fois. Continuer ?
+MainStrings.cs	hosts.ask.mac	To connect to '{0}' this Mac must be told that {1} is {2} (a line in /etc/hosts). macOS will ask for your administrator password once. Continue?	Pour se connecter à « {0} », ce Mac doit savoir que {1} correspond à {2} (ligne dans /etc/hosts). macOS demandera votre mot de passe administrateur une fois. Continuer ?
+MainStrings.cs	hosts.failed	Could not update the hosts file: {0}	Impossible de modifier le fichier hosts : {0}
+MainStrings.cs	hosts.failed.help	Could not update the hosts file. {0}	Impossible de modifier le fichier hosts. {0}
+MainStrings.cs	play.nowowexe	No Wow.exe or WowB.exe in {0}	Aucun Wow.exe ou WowB.exe dans {0}
+MainStrings.cs	play.nowowexe.mac	No game program in {0}: neither World of Warcraft.app (the Mac client) nor Wow.exe or WowB.exe (the Windows client)	Aucun programme du jeu dans {0} : ni World of Warcraft.app (client Mac), ni Wow.exe ou WowB.exe (client Windows)
+MainStrings.cs	play.startfail	Could not start the game: {0}	Impossible de lancer le jeu : {0}
+MainStrings.cs	play.nowow	Wow.exe was not found in \"{0}\". Pick the game folder (the one named _forever_) in Settings.	Wow.exe est introuvable dans « {0} ». Choisissez le dossier du jeu (nommé _forever_) dans Paramètres.
+MainStrings.cs	play.starting	Starting the game...	Lancement du jeu...
+MainStrings.cs	play.memory	The game started, but the launcher cannot reach it, so the login will fail. Close the game and press PLAY again. If it happens again, check that your antivirus does not block the launcher. Details: {0}	Le jeu a démarré, mais le launcher ne peut pas y accéder : la connexion échouera. Fermez le jeu et cliquez de nouveau sur JOUER. Si cela se reproduit, vérifiez que votre antivirus ne bloque pas le launcher. Détail : {0}
+MainStrings.cs	play.ptrace	  (needs kernel.yama.ptrace_scope <= 1 and the game started by this launcher)	(nécessite kernel.yama.ptrace_scope <= 1 et un jeu démarré par ce lanceur)
+MainStrings.cs	play.taskport	  (the launcher could not take control of the game: it was started outside the launcher, or the workspace could not be prepared. Close the game and press PLAY in the launcher)	  (le launcher n'a pas pu prendre le contrôle du jeu : il a été lancé hors du launcher, ou l'espace de travail n'a pas pu être préparé. Fermez le jeu et cliquez sur JOUER dans le launcher)
+MainStrings.cs	play.taskport.wine	  (macOS must let the launcher control the Wine process: start the launcher with sudo, or sign it with tools/mac/sign-launcher.sh and run \"sudo DevToolsSecurity -enable\" once, then approve the \"Developer Tools Access\" prompt; the Wine build must not be hardened)	(macOS doit autoriser le lanceur à contrôler le processus Wine : démarrez le lanceur avec sudo ou signez-le avec tools/mac/sign-launcher.sh et exécutez une fois « sudo DevToolsSecurity -enable », puis acceptez la demande « Developer Tools Access » ; la version Wine ne doit pas être renforcée)
+MainStrings.cs	play.prepare	Preparing the game workspace (one time)...	Préparation de l'espace de travail du jeu (une seule fois)...
+MainStrings.cs	play.prepare.fail	The game workspace could not be prepared: {0}	L'espace de travail du jeu n'a pas pu être préparé : {0}
+MainStrings.cs	play.closed	The game was closed.	Le jeu a été fermé.
+MainStrings.cs	play.already	The game is already running.	Le jeu fonctionne déjà.
+MainStrings.cs	play.hostsfix	The hosts-fix steps were saved to {0}	Les étapes de correction du fichier hosts ont été enregistrées dans {0}
+MainStrings.cs	game.searching.ask	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder, usually C:\\Program Files (x86)\\World of Warcraft.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	Le lanceur recherche toujours votre jeu WoW Forever (une trentaine de secondes au maximum).\n\nVous savez où il se trouve ? Choisissez son dossier maintenant : « World of Warcraft », habituellement dans C:\\Program Files (x86)\\World of Warcraft.\n\nOui : choisir le dossier maintenant.   Non : poursuivre la recherche, puis cliquer de nouveau sur JOUER.
+MainStrings.cs	game.searching.ask.linux	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (inside your Wine prefix or Battle.net install), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	Le lanceur recherche toujours votre jeu WoW Forever (une trentaine de secondes au maximum).\n\nVous savez où il se trouve ? Choisissez son dossier : « World of Warcraft » (dans votre préfixe Wine ou installation Battle.net), ou _forever_.\n\nOui : choisir le dossier maintenant.   Non : poursuivre la recherche, puis cliquer de nouveau sur JOUER.
+MainStrings.cs	game.searching.ask.mac	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft; or inside your Wine prefix, CrossOver bottle or Whisky bottle for the Windows client), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	Le lanceur recherche toujours votre jeu WoW Forever (une trentaine de secondes au maximum).\n\nVous savez où il se trouve ? Choisissez son dossier : « World of Warcraft » (habituellement /Applications/World of Warcraft ; ou dans votre préfixe Wine, bouteille CrossOver ou Whisky pour le client Windows), ou _forever_.\n\nOui : choisir le dossier maintenant.   Non : poursuivre la recherche, puis cliquer de nouveau sur JOUER.
+MainStrings.cs	game.notfound	Your WoW Forever game was not found. Press PLAY to choose its folder (usually C:\\Program Files (x86)\\World of Warcraft), or Settings > Browse.	Votre jeu WoW Forever est introuvable. Cliquez sur JOUER pour choisir son dossier (habituellement C:\\Program Files (x86)\\World of Warcraft) ou sur Paramètres > Parcourir.
+MainStrings.cs	game.notfound.linux	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder), or Settings > Browse.	Votre jeu WoW Forever est introuvable. Cliquez sur JOUER pour choisir son dossier (« World of Warcraft ») ou sur Paramètres > Parcourir.
+MainStrings.cs	game.notfound.mac	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder, usually /Applications/World of Warcraft), or Settings > Browse.	Votre jeu WoW Forever est introuvable. Cliquez sur JOUER pour choisir son dossier (« World of Warcraft », habituellement /Applications/World of Warcraft) ou sur Paramètres > Parcourir.
+MainStrings.cs	game.pick	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually C:\\Program Files (x86)\\World of Warcraft), or the _forever_ folder inside it.	Choisissez le dossier de WoW Forever : « World of Warcraft » (habituellement C:\\Program Files (x86)\\World of Warcraft) ou le sous-dossier _forever_.
+MainStrings.cs	game.pick.linux	Choose your WoW Forever game folder: the \"World of Warcraft\" folder, or the _forever_ folder inside it.	Choisissez le dossier de WoW Forever : « World of Warcraft » ou son sous-dossier _forever_.
+MainStrings.cs	game.pick.mac	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft), or the _forever_ folder inside it.	Choisissez le dossier de WoW Forever : « World of Warcraft » (habituellement /Applications/World of Warcraft) ou son sous-dossier _forever_.
+MainStrings.cs	dpi.short	{0} is running: close it, then press PLAY again (it breaks the login to another PC).	{0} est en cours d'exécution : fermez-le, puis cliquez de nouveau sur JOUER (il perturbe la connexion vers un autre PC).
+MainStrings.cs	import.legacy	Your settings moved over from the earlier launcher.	Vos paramètres ont été récupérés depuis l'ancien lanceur.
+MainStrings.cs	import.legacy.servers	Your settings and {0} server(s) moved over from the earlier launcher.	Vos paramètres et {0} serveur(s) ont été récupérés depuis l'ancien lanceur.
+MainStrings.cs	pkg.temp.linux	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive. Extract the whole WoW-Forever-Bots-<version>-linux-x64.zip into a folder of your own (for example ~/WoWForeverBots) and open the launcher from there.	Le lanceur s'exécute depuis un dossier temporaire :\n{0}\n\nCela arrive lorsqu'il est ouvert directement depuis l'archive. Extrayez l'intégralité de WoW-Forever-Bots-<version>-linux-x64.zip dans votre propre dossier (par exemple ~/WoWForeverBots), puis ouvrez le lanceur depuis cet emplacement.
+MainStrings.cs	pkg.spaces.linux	MySQL cannot use this folder because its path has letters other than English ones:\n{0}\n\nMove the whole folder to a simple path such as ~/WoWForeverBots and open the launcher again.	MySQL ne peut pas utiliser ce dossier, car son chemin contient des caractères non anglais :\n{0}\n\nDéplacez l'intégralité du dossier vers un chemin simple, comme ~/WoWForeverBots, puis relancez le programme.
+MainStrings.cs	pkg.missing.linux	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-linux-x64.zip again into a new, empty folder (unzip it, or use Extract in your file manager), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	Il manque {0} fichier(s) du paquet ou leur extraction est incomplète, par exemple :\n{1}\n\nL'archive n'a pas été entièrement extraite. Extrayez de nouveau WoW-Forever-Bots-<version>-linux-x64.zip dans un dossier vide (avec unzip ou la fonction Extraire de votre gestionnaire de fichiers), puis ouvrez le lanceur depuis ce dossier.\n\nIl faut télécharger le paquet complet, pas la petite archive de mise à jour.
+MainStrings.cs	pkg.temp.mac	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive, or when macOS runs a downloaded app from a protected temporary copy (App Translocation). Extract the whole WoW-Forever-Bots-<version>-osx-arm64.zip into a folder of your own (for example ~/WoWForeverBots), run xattr -dr com.apple.quarantine on that folder in Terminal and open the launcher from there.	Le lanceur s'exécute depuis un dossier temporaire :\n{0}\n\nCela arrive lorsqu'il est ouvert directement depuis l'archive ou lorsque macOS lance une copie temporaire protégée d'une application téléchargée (App Translocation). Extrayez l'archive WoW-Forever-Bots-<version>-osx-arm64.zip dans votre propre dossier (par exemple ~/WoWForeverBots), exécutez xattr -dr com.apple.quarantine sur ce dossier dans Terminal, puis ouvrez le lanceur depuis ce dossier.
+MainStrings.cs	pkg.missing.mac	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-osx-arm64.zip again into a new, empty folder (unzip it in Terminal, or double-click it in Finder), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	Il manque {0} fichier(s) du paquet ou leur extraction est incomplète, par exemple :\n{1}\n\nL'archive n'a pas été entièrement extraite. Extrayez de nouveau WoW-Forever-Bots-<version>-osx-arm64.zip dans un dossier vide (avec unzip dans Terminal ou un double-clic dans Finder), puis ouvrez le lanceur depuis cet emplacement.\n\nIl faut télécharger le paquet complet, pas la petite archive de mise à jour.
+MainStrings.cs	pkg.translocated	The launcher is running from a protected temporary copy that macOS makes of a downloaded app (App Translocation):\n{0}\n\nMove WoW Forever Launcher.app into your Applications folder (drag it there in Finder), then open it again from there.	Le lanceur s'exécute depuis une copie temporaire protégée créée par macOS pour les applications téléchargées (App Translocation) :\n{0}\n\nDéplacez WoW Forever Launcher.app dans votre dossier Applications (glissez-le dans Finder), puis relancez-le depuis ce dossier.
+MainStrings.cs	pkg.diskimage	The launcher is running from a disk image, which is read-only:\n{0}\n\nCopy the whole content into a folder of your own (for example ~/WoWForeverBots), eject the disk image and open the launcher from there.	Le lanceur s'exécute depuis une image disque en lecture seule :\n{0}\n\nCopiez tout son contenu dans un dossier personnel (par exemple ~/WoWForeverBots), éjectez l'image disque et relancez le programme depuis ce dossier.
+MainStrings.cs	pkg.quarantined	macOS marked this package as downloaded from the internet and would block its programs:\n{0}\n\nIn Terminal run:\n\nxattr -dr com.apple.quarantine \"{0}\"\n\nthen open the launcher again.	macOS a identifié ce paquet comme téléchargé depuis Internet et pourrait bloquer ses programmes :\n{0}\n\nDans Terminal, exécutez :\n\nxattr -dr com.apple.quarantine "{0}"\n\npuis relancez le programme.
+MainStrings.cs	update.none	You already have the newest version ({0}). Nothing to update.	Vous disposez déjà de la dernière version ({0}). Aucune mise à jour nécessaire.
+MainStrings.cs	update	Update...	Mettre à jour...
+MainStrings.cs	yes	Yes	Oui
+MainStrings.cs	no	No	Non
+MainStrings.cs	ok	OK	OK
+MainStrings.cs	tray.show	Show	Afficher
+MainStrings.cs	tray.quit	Quit	Quitter
+MainStrings.cs	tray.playing	The game is running.	Le jeu est en cours.
+ServerStrings.cs	yes	Yes	Oui
+ServerStrings.cs	mysql.title	MySQL database	Base de données MySQL
+ServerStrings.cs	mysql.what	The MySQL that came with this repack. The game servers keep their accounts and characters in it, so it has to run while they do. Stopping it under running servers makes them fail.	Le serveur MySQL fourni avec ce repack. Les serveurs de jeu y enregistrent les comptes et personnages ; il doit donc fonctionner en même temps qu'eux. L'arrêter pendant leur exécution provoque leur défaillance.
+ServerStrings.cs	mysql.btn.running	MySQL: running (port {0})	MySQL : en cours (port {0})
+ServerStrings.cs	mysql.btn.stopped	MySQL: stopped	MySQL : arrêté
+ServerStrings.cs	mysql.btn.starting	MySQL: starting...	MySQL : démarrage...
+ServerStrings.cs	mysql.btn.stopping	MySQL: stopping...	MySQL : arrêt...
+ServerStrings.cs	mysql.btn.taken	MySQL: port {0} used by another program	MySQL : port {0} utilisé par un autre programme
+ServerStrings.cs	mysql.info.running	pid {0}   port {1}	PID {0}   port {1}
+ServerStrings.cs	mysql.info.stopped	port {0}	port {0}
+ServerStrings.cs	mysql.info.taken	port {0} is held by another program (usually another MySQL on this PC)	le port {0} est occupé par un autre programme (généralement un autre MySQL sur ce PC)
+ServerStrings.cs	mysql.ask.start	MySQL is not running. The game servers keep their accounts and characters in it and stop at once without it (port {0}).\n\nStart MySQL too?	MySQL n'est pas démarré. Les serveurs de jeu y enregistrent leurs comptes et personnages et s'arrêtent immédiatement sans lui (port {0}).\n\nDémarrer aussi MySQL ?
+ServerStrings.cs	mysql.ask.stop	The game servers are running and need MySQL. Stop MySQL anyway?	Les serveurs de jeu fonctionnent et ont besoin de MySQL. Arrêter MySQL quand même ?
+ServerStrings.cs	mysql.ask.restart	The game servers are running and need MySQL. Restart MySQL anyway? They lose the database for a moment and may have to be restarted too.	Les serveurs de jeu fonctionnent et ont besoin de MySQL. Redémarrer MySQL quand même ? Ils perdront momentanément la connexion à la base de données et pourraient devoir être redémarrés eux aussi.
+ServerStrings.cs	mysql.withserver	Stop MySQL too when I stop the server	Arrêter aussi MySQL quand j'arrête le serveur
+ServerStrings.cs	mysql.keep.servers	MySQL keeps running: a game server is still using it.	MySQL reste en marche : un serveur de jeu l'utilise encore.
+ServerStrings.cs	mysql.keep.backup	MySQL keeps running: a backup or restore is still using it.	MySQL reste en marche : une sauvegarde ou une restauration l'utilise encore.
+ServerStrings.cs	no	No	Non
+ServerStrings.cs	tab.nonative	This server was not installed from a Bots repack, so the launcher cannot update it.\n\nDownload the newer server build from the project's releases page and replace the server files; characters and accounts stay in the database.\n\nOpen the releases page now?	Ce serveur n'a pas été installé depuis un repack Bots ; le lanceur ne peut donc pas le mettre à jour.\n\nTéléchargez la version plus récente du serveur depuis la page des versions du projet et remplacez les fichiers du serveur ; personnages et comptes restent dans la base de données.\n\nOuvrir la page des versions maintenant ?
+ServerStrings.cs	tab.noserver	No server folder is set yet. The server window asks for it.	Aucun dossier de serveur défini. La fenêtre Serveur vous demandera de le choisir.
+ServerStrings.cs	tab.hostneeds	Host for friends needs this PC's own server: set its folder in the Console menu first.	L'hébergement pour des amis nécessite un serveur personnel sur ce PC : définissez son dossier dans le menu Console.
+ServerStrings.cs	tab.notlocal	The selected server is not on this PC. Pick \"This PC (own server)\" on the right to control a server here.	Le serveur sélectionné n'est pas sur ce PC. Choisissez « Ce PC (serveur personnel) » à droite pour contrôler le serveur local.
+ServerStrings.cs	tab.stopped	Stopped.	Arrêté.
+ServerStrings.cs	tab.failed.cancel	Cancelled.	Annulé.
+ServerStrings.cs	acct.title	Create account	Créer un compte
+ServerStrings.cs	acct.head	A login for the game on your server	Identifiants de connexion à votre serveur de jeu
+ServerStrings.cs	acct.what	The account is made through your running server with its own console command. The server must be online. In the game you log in with the name and the password you choose here.	Le compte est créé par votre serveur en cours d'exécution, à l'aide de sa commande de console. Le serveur doit être en ligne. Dans le jeu, connectez-vous avec le nom et le mot de passe choisis ici.
+ServerStrings.cs	acct.gmbox	Game Master: this account gets the GM commands (.gm on, .tele and more)	Maître du jeu : ce compte reçoit les commandes MJ (.gm on, .tele et autres)
+ServerStrings.cs	acct.name	Account name	Nom du compte
+ServerStrings.cs	acct.pass	Password (6 to 16 characters)	Mot de passe (6 à 16 caractères)
+ServerStrings.cs	acct.pass2	Password again	Confirmer le mot de passe
+ServerStrings.cs	acct.create	Create	Créer
+ServerStrings.cs	acct.differ	The two passwords differ.	Les deux mots de passe ne correspondent pas.
+ServerStrings.cs	acct.working	Creating the account. This waits for the server to finish starting...	Création du compte. En attente de la fin du démarrage du serveur...
+ServerStrings.cs	acct.failed	The account was not created	Le compte n'a pas été créé
+ServerStrings.cs	gm.open	GM rights...	Droits MJ...
+ServerStrings.cs	gm.title	GM rights	Droits MJ
+ServerStrings.cs	gm.head	Give or take GM rights	Donner ou retirer les droits MJ
+ServerStrings.cs	gm.what	Pick an account or type its name. The list needs the database running, Grant and Remove need the server online. The change counts from the next login.	Choisissez un compte ou saisissez son nom. La liste nécessite la base de données démarrée, Donner et Retirer nécessitent le serveur en ligne. Le changement s'applique à la prochaine connexion.
+ServerStrings.cs	gm.pick	Account	Compte
+ServerStrings.cs	gm.name	Or type its name	Ou saisissez son nom
+ServerStrings.cs	gm.grant	Grant GM	Donner MJ
+ServerStrings.cs	gm.remove	Remove GM	Retirer MJ
+ServerStrings.cs	gm.refresh	Update list	Actualiser la liste
+ServerStrings.cs	gm.is	(GM)	(MJ)
+ServerStrings.cs	gm.none	There is no account yet. Create one first.	Aucun compte pour l'instant. Créez-en un d'abord.
+ServerStrings.cs	gm.noname	Pick an account or type its name.	Choisissez un compte ou saisissez son nom.
+ServerStrings.cs	gm.working	Changing the GM rights...	Modification des droits MJ...
+ServerStrings.cs	pw.open	Password...	Mot de passe...
+ServerStrings.cs	pw.title	Change password	Changer le mot de passe
+ServerStrings.cs	pw.head	Give an account a new password	Donner un nouveau mot de passe à un compte
+ServerStrings.cs	pw.what	For any account of your server: pick it or type its name, then the new password twice. The old password is not needed. The server must be online.	Pour n'importe quel compte de votre serveur : choisissez-le ou saisissez son nom, puis deux fois le nouveau mot de passe. L'ancien n'est pas nécessaire. Le serveur doit être en ligne.
+ServerStrings.cs	pw.old	Old password	Ancien mot de passe
+ServerStrings.cs	pw.new	New password (6 to 16 characters)	Nouveau mot de passe (6 à 16 caractères)
+ServerStrings.cs	pw.set	Set password	Définir
+ServerStrings.cs	pw.working	Changing the password...	Changement du mot de passe...
+ServerStrings.cs	pw.my.open	My account	Mon compte
+ServerStrings.cs	pw.my.title	My account	Mon compte
+ServerStrings.cs	pw.my.head	Your account on {0}	Votre compte sur {0}
+ServerStrings.cs	pw.my.what	Accounts on a friend's server are made by its host: ask them for one. To change your password, fill this in and press Copy, then paste the line into the game's chat.	Les comptes sur le serveur d'un ami sont créés par son hôte : demandez-lui. Pour changer votre mot de passe, remplissez ceci, appuyez sur Copier, puis collez la ligne dans le chat du jeu.
+ServerStrings.cs	pw.copy	Copy	Copier
+ServerStrings.cs	pw.my.noold	Type your old password.	Saisissez votre ancien mot de passe.
+ServerStrings.cs	pw.my.oldbad	The old password has a space in it, so it cannot go on a chat line. Ask the host to set a new one.	L'ancien mot de passe contient un espace, il ne peut pas passer par le chat. Demandez à l'hôte d'en définir un nouveau.
+ServerStrings.cs	pw.my.copied	Copied. In the game press Enter, paste (Ctrl+V) and press Enter. The server answers \"The password was changed\". The clipboard is emptied in {0} minutes.\nForgot the old one? The host can set a new password for you.	Copié. Dans le jeu, appuyez sur Entrée, collez (Ctrl+V) et appuyez sur Entrée. Le serveur répond que le mot de passe a été changé. Le presse-papiers est vidé dans {0} minutes.\nAncien mot de passe oublié ? L'hôte peut vous en définir un nouveau.
+ServerStrings.cs	pw.my.nocopy	Could not copy. Type in the game's chat:  .bnetaccount password OLD NEW NEW	Copie impossible. Tapez dans le chat du jeu :  .bnetaccount password ANCIEN NOUVEAU NOUVEAU
+ServerStrings.cs	console.title	Console menu	Console
+ServerStrings.cs	console.folder	Server folder (the one with bnetserver and worldserver)	Dossier du serveur (celui contenant bnetserver et worldserver)
+ServerStrings.cs	console.browse	Browse...	Parcourir...
+ServerStrings.cs	console.log	Log	Journal
+ServerStrings.cs	console.world.conf	worldserver.conf	worldserver.conf
+ServerStrings.cs	console.login.conf	bnetserver.conf	bnetserver.conf
+ServerStrings.cs	console.send	Send	Envoyer
+ServerStrings.cs	console.command	Command for the world server's console	Commande pour la console du serveur de jeu
+ServerStrings.cs	console.found	Server files found.	Fichiers du serveur trouvés.
+ServerStrings.cs	console.remote	The server selected in the launcher is \"{0}\" ({1}). This window only manages the server running on this PC.	Le serveur sélectionné dans le lanceur est « {0} » ({1}). Cette fenêtre ne gère que le serveur exécuté sur ce PC.
+ServerStrings.cs	console.nosave	Could not save the server settings: {0}	Impossible d'enregistrer les paramètres du serveur : {0}
+ServerStrings.cs	console.lamp.rest	REST	REST
+ServerStrings.cs	console.lamp.db	Database	Base de données
+ServerStrings.cs	console.external	 (external)	(externe)
+ServerStrings.cs	console.inuse	in use by another program	utilisé par un autre programme
+ServerStrings.cs	console.backup	Backup now	Sauvegarder maintenant
+ServerStrings.cs	console.backup.done	Backup made: backups\\{0}	Sauvegarde créée : backups\\{0}
+ServerStrings.cs	console.restore	Restore...	Restaurer...
+ServerStrings.cs	console.restore.none	No backups yet. Use \"Backup now\" first (updates also make one).	Aucune sauvegarde. Utilisez d'abord « Sauvegarder maintenant » (les mises à jour en créent aussi une).
+ServerStrings.cs	console.restore.ask	Restore the backup {0}?\n\nThe server is stopped, and your current accounts, characters and bots are replaced by the ones in the backup. Anything played since then is lost.	Restaurer la sauvegarde {0} ?\n\nLe serveur sera arrêté et vos comptes, personnages et bots actuels seront remplacés par ceux de la sauvegarde. Toute progression effectuée depuis sera perdue.
+ServerStrings.cs	console.restore.running	Restoring {0}...	Restauration de {0}...
+ServerStrings.cs	console.restore.done	Restored {0}. Start the server to play.	Sauvegarde {0} restaurée. Démarrez le serveur pour jouer.
+ServerStrings.cs	console.script.failed	{0} did not finish (exit code {1}). The last lines in the log box say why. Fix that, then run it again.	{0} ne s'est pas terminé correctement (code de sortie {1}). Les dernières lignes du journal expliquent pourquoi. Corrigez le problème, puis relancez l'opération.
+ServerStrings.cs	console.sent	Sent: {0}	Envoyé : {0}
+ServerStrings.cs	console.logs.world	Server.log (world)	Server.log (monde)
+ServerStrings.cs	console.logs.login	Bnet.log (login)	Bnet.log (connexion)
+ServerStrings.cs	console.logs.worldout	worldserver console output	Sortie de la console worldserver
+ServerStrings.cs	console.logs.loginout	bnetserver console output	Sortie de la console bnetserver
+ServerStrings.cs	add.title	Add a server	Ajouter un serveur
+ServerStrings.cs	add.name	Name	Nom
+ServerStrings.cs	add.name.hint	e.g. a friend's server	par exemple le serveur d'un ami
+ServerStrings.cs	add.address	Address	Adresse
+ServerStrings.cs	add.address.hint	IP address or host name	Adresse IP ou nom d'hôte
+ServerStrings.cs	add.portal	Portal name	Nom du portail
+ServerStrings.cs	add.portal.hint	ends in .actual.battle.net	se termine par .actual.battle.net
+ServerStrings.cs	add.key	Public key	Clé publique
+ServerStrings.cs	add.key.hint	64 hex characters	64 caractères hexadécimaux
+ServerStrings.cs	add.group	Region group	Groupe de régions
+ServerStrings.cs	add.group.hint	2-12, not 9	de 2 à 12, sauf 9
+ServerStrings.cs	add.link	How to join a friend (certificate, address)	Comment rejoindre un ami (certificat, adresse)
+ServerStrings.cs	add.ok	Add server	Ajouter le serveur
+ServerStrings.cs	add.cancel	Cancel	Annuler
+ServerStrings.cs	add.err.name	Give the server a name.	Donnez un nom au serveur.
+ServerStrings.cs	add.err.dup	A server with that name already exists.	Un serveur portant ce nom existe déjà.
+ServerStrings.cs	add.err.address	Enter the IP address or host name of the server.	Saisissez l'adresse IP ou le nom d'hôte du serveur.
+ServerStrings.cs	add.err.portal	The portal name must end in .actual.battle.net.	Le nom du portail doit se terminer par .actual.battle.net.
+ServerStrings.cs	add.err.key	The public key must be 64 hex characters.	La clé publique doit contenir 64 caractères hexadécimaux.
+ServerStrings.cs	add.err.group	The region group must be 2-12 (not 9).	Le groupe de régions doit être compris entre 2 et 12 (sauf 9).
+DayNightStrings.cs	btn.daycycle	Day and night...	Jour et nuit...
+DayNightStrings.cs	day.title	Day and night speed (experimental)	Vitesse du cycle jour/nuit
+DayNightStrings.cs	day.what	Experimental: this speeds up the realm's in-game clock, but the sky in the game may not follow it (the clock runs fast while it does not get lighter or darker). 1x (normal) is the default, as on live. Events, resets and respawns keep the real clock.	Vitesse à laquelle le ciel passe du jour à la nuit sur votre royaume. Tous les joueurs voient le même ciel. Seul le ciel change : événements, réinitialisations et réapparitions suivent l'heure réelle.
+DayNightStrings.cs	day.x1	1x (normal)	×1 (normal)
+DayNightStrings.cs	day.x2	2x	×2
+DayNightStrings.cs	day.x3	3x	×3
+DayNightStrings.cs	day.x5	5x	×5
+DayNightStrings.cs	day.x10	10x	×10
+DayNightStrings.cs	day.now	Now: {0}. One day takes {1} hours.	Actuellement : {0}. Une journée dure {1} heures.
+DayNightStrings.cs	day.own	Now: your own speed = {0}. Choosing one above replaces it.	Actuellement : votre vitesse personnalisée = {0}. Un choix ci-dessus la remplacera.
+DayNightStrings.cs	day.later	But {0} sets the speed too and wins: take that line out of it.	Mais {0} définit aussi la vitesse et prévaut : supprimez cette ligne de ce fichier.
+DayNightStrings.cs	day.time	In the game you can also type .time day, .time night or .time auto for your own character.	Dans le jeu, vous pouvez également saisir .time day, .time night ou .time auto pour votre personnage.
+DayNightStrings.cs	day.saved	Saved: {0}.	Enregistré : {0}.
+DayNightStrings.cs	day.restart	A running server restarts when you close this window, so the new speed takes effect.	Le serveur redémarrera à la fermeture de cette fenêtre pour appliquer la nouvelle vitesse.
+MainStrings.cs	play.norunner	{0} is a Windows program and needs Proton or Wine here, and none was found. Install one (Steam Deck: GE-Proton with ProtonUp-Qt), pick it in Settings > Configure launch method, then press PLAY again.	{0} est un programme Windows et a besoin ici de Proton ou de Wine, mais aucun n'a été trouvé. Installez-en un (Steam Deck : GE-Proton avec ProtonUp-Qt), choisissez-le dans Paramètres > Configurer le lancement, puis appuyez de nouveau sur JOUER.
+MainStrings.cs	play.runnerchosen	No game start command was set: using {0} (change it in Settings > Configure launch method).	Aucune commande de lancement du jeu n'était définie : {0} est utilisé (à changer dans Paramètres > Configurer le lancement).
+LocalizationTable.cs	bots.living	Living world	Monde vivant
+LocalizationTable.cs	bots.livingsub	{0} awake\nwhole continent\n16 GB or more	{0} actifs\ntout le continent\n16 Go ou plus
+LocalizationTable.cs	bots.livingsmall	whole continent\nneeds 16 GB\nthis PC: {0} GB	tout le continent\n16 Go requis\nce PC : {0} Go
+LocalizationTable.cs	bots.livingwhat	Living world: about 600 bots stay awake across the whole continent you are on, levelling and travelling even far from you. The server then uses about 6 to 7 GB of memory.	Monde vivant : environ 600 bots restent actifs sur tout le continent où vous êtes, ils montent de niveau et voyagent même loin de vous. Le serveur utilise alors environ 6 à 7 Go de mémoire.
+LocalizationTable.cs	bots.livingsaved	Bots now fill the whole continent you are on, not only the area around you.	Les bots remplissent maintenant tout le continent où vous êtes, pas seulement les environs.
+LocalizationTable.cs	bots.livingalso	The Living world file ({0}) is there too, so the bots fill the whole continent.	Le fichier Monde vivant ({0}) est aussi présent : les bots remplissent donc tout le continent.
+LocalizationTable.cs	bots.livingtight	This PC has {0} GB of memory. Living world keeps about 600 bots awake across the whole continent: the server alone uses about 6 to 7 GB, and the game 3 to 5 GB more. It works with {0} GB, but close other big programs (browsers, other games) while you play.\n\nYes: use Living world.\nNo: keep the bots as they are.	Ce PC dispose de {0} Go de mémoire. Monde vivant garde environ 600 bots actifs sur tout le continent : le serveur seul utilise environ 6 à 7 Go, et le jeu 3 à 5 Go de plus. Cela fonctionne avec {0} Go, mais fermez les autres gros programmes (navigateurs, autres jeux) pendant que vous jouez.\n\nOui : utiliser Monde vivant.\nNon : garder les bots tels quels.
+LocalizationTable.cs	bots.livingunknown	The launcher could not read how much memory this PC has. Living world keeps about 600 bots awake across the whole continent and needs 16 GB of memory or more (24 GB to be comfortable): the server alone uses about 6 to 7 GB.\n\nYes: use Living world.\nNo: keep the bots as they are.	Le launcher n'a pas pu lire la quantité de mémoire de ce PC. Monde vivant garde environ 600 bots actifs sur tout le continent et demande 16 Go de mémoire ou plus (24 Go pour être à l'aise) : le serveur seul utilise environ 6 à 7 Go.\n\nOui : utiliser Monde vivant.\nNon : garder les bots tels quels.
+MainStrings.cs	update.download	Download	Télécharger
+MainStrings.cs	update.fromzip	From a zip...	Depuis un zip...
+MainStrings.cs	update.zip.pick	Choose the Bots repack zip	Choisissez le zip du repack Bots
+MainStrings.cs	update.zip.type	Bots repack	Repack Bots
+MainStrings.cs	update.zip.ask	Do you want to install an update package (zip) you already have instead? The server is stopped and restarted, characters are kept and a backup is made first.	Voulez-vous plutôt installer un paquet de mise à jour (zip) que vous avez déjà ? Le serveur est arrêté puis redémarré, les personnages sont conservés et une sauvegarde est créée au préalable.
+MainStrings.cs	update.copy	This launcher is an old copy: {0}, from {1}. Updates replace the launcher's own file, never a renamed or copied one.\n\nClose this window and start {2} instead (a shortcut may still point to the copy).	Ce launcher est une ancienne copie : {0}, du {1}. Les mises à jour remplacent le fichier d'origine du launcher, jamais une copie renommée ou déplacée.\n\nFermez cette fenêtre et lancez plutôt {2} (un raccourci pointe peut-être encore vers la copie).
+SetupText.cs	btn.back	Back	Retour
+SetupText.cs	btn.next	Next	Suivant
+SetupText.cs	btn.finish	Finish	Terminer
+SetupText.cs	btn.cancel	Cancel	Annuler
+LocalizationTable.cs	build.olderplays	Your game is build {0}; this release is made for build {1}. Older builds still work, but if the login fails (a certificate error, for example), update the game with Battle.net (WoW Forever) first.	Votre jeu est en build {0} ; cette version est faite pour le build {1}. Les builds plus anciens fonctionnent encore, mais si la connexion échoue (une erreur de certificat, par exemple), mettez d'abord le jeu à jour avec Battle.net (WoW Forever).
+LocalizationTable.cs	relay.second	Playing \"{0}\" while your own server runs. If the game is cut off when it joins the realm, {0}'s realm hands out 127.0.0.1 as its address: set its realm address to that PC's network address.	Vous jouez sur « {0} » pendant que votre propre serveur tourne. Si le jeu est coupé en entrant sur le royaume, le royaume de {0} donne 127.0.0.1 comme adresse : réglez l'adresse de son royaume sur l'adresse réseau de ce PC-là.
+SetupText.cs	welcome.setup	Set up my server	Configurer mon serveur
+SetupText.cs	welcome.setup.what	Your own server with bots on this PC. A guided setup: game folder, start command, server folder, certificate, hosts line and your first account.	Votre propre serveur avec des bots sur ce PC. Une configuration guidée : dossier du jeu, commande de lancement, dossier du serveur, certificat, ligne hosts et votre premier compte.
+SetupText.cs	welcome.own.what	Nothing is made for you. For a server you built and run yourself on this PC: the setup asks for its folder and connects your game to it.	Rien n'est créé pour vous. Pour un serveur que vous avez compilé et que vous gérez vous-même sur ce PC : la configuration demande son dossier et y connecte votre jeu.
+SetupText.cs	welcome.install	Install my server	Installer mon serveur
+SetupText.cs	welcome.install.what	Your own server with bots on this PC, in one click: the database, your game's map data, the certificate, the add-on and the shortcuts. About 20 to 40 minutes the first time.	Votre propre serveur avec des bots sur ce PC, en un clic : la base de données, les cartes de votre jeu, le certificat, l'add-on et les raccourcis. Environ 20 à 40 minutes la première fois.
+SetupText.cs	install.title	Install	Installation
+SetupText.cs	install.ready.head	Install WoW Forever Bots on this PC	Installer WoW Forever Bots sur ce PC
+SetupText.cs	install.ready.what	This folder is not installed yet. The install sets up the database, the certificate and the ForeverBots add-on, builds the map data from your own game, and starts the server.	Ce dossier n'est pas encore installé. L'installation prépare la base de données, le certificat et l'add-on ForeverBots, crée les cartes à partir de votre propre jeu, puis démarre le serveur.
+SetupText.cs	install.folder	Package folder	Dossier du paquet
+SetupText.cs	install.game	Game folder	Dossier du jeu
+SetupText.cs	install.space	Free space	Espace libre
+SetupText.cs	install.browse	Browse...	Parcourir...
+SetupText.cs	install.game.looking	Looking for your game folder...	Recherche du dossier du jeu...
+SetupText.cs	install.game.ok	✓ Build {0}: the server accepts this client	✓ Build {0} : le serveur accepte ce client
+SetupText.cs	install.game.none	No game folder found. Press Browse and choose the folder of your WoW Forever game.	Jeu introuvable. Cliquez sur Parcourir et choisissez le dossier de WoW Forever.
+SetupText.cs	install.game.untested	! Build {0} is newer than this package was tested with. Install asks whether to play it anyway, at your own risk.	! Build {0} : plus récent que ceux testés. L'installation demandera s'il faut continuer.
+SetupText.cs	install.game.bad	✗ Build {0}: this server does not accept it. Choose another game folder.	✗ Build {0} : ce serveur ne l'accepte pas. Choisissez un autre dossier de jeu.
+SetupText.cs	install.space.ok	{0} free. About 50 GB are needed while the game data is built; 3 GB stay.	{0} libres. L'installation demande environ 50 Go ; ensuite 3 Go suffisent.
+SetupText.cs	install.space.low	Only {0} free, about 50 GB are needed. Free some space before you install.	Seulement {0} libres, il en faut environ 50 Go. Libérez de l'espace avant d'installer.
+SetupText.cs	install.space.unknown	About 50 GB are needed while the game data is built; 3 GB stay.	Il faut environ 50 Go pendant la création des données du jeu ; 3 Go restent occupés.
+SetupText.cs	install.note.win	About 20 to 40 minutes the first time. Windows asks for permission when a step needs it: the certificate and the hosts line, and the add-on if the game folder is protected.	Environ 20 à 40 minutes la première fois. Windows demande une autorisation quand une étape en a besoin : le certificat et la ligne hosts, et l'add-on si le dossier du jeu est protégé.
+SetupText.cs	install.note.linux	About 20 to 40 minutes the first time. Your system asks for your password when a step needs it (certificate and hosts entry).	Environ 20 à 40 minutes la première fois. Votre système demande votre mot de passe quand une étape en a besoin (certificat et ligne hosts).
+SetupText.cs	install.note.mac	About 20 to 40 minutes the first time. Your Mac asks for your password when a step needs it (certificate and hosts entry).	Environ 20 à 40 minutes la première fois. Votre Mac demande votre mot de passe quand une étape en a besoin (certificat et ligne hosts).
+SetupText.cs	install.btn.install	Install	Installer
+SetupText.cs	install.btn.retry	Try again	Réessayer
+SetupText.cs	install.btn.log	Open log	Ouvrir le journal
+SetupText.cs	install.btn.account	Create account	Créer un compte
+SetupText.cs	install.cancelled	The install was stopped. The steps that are done are kept.	L'installation a été arrêtée. Les étapes terminées sont conservées.
+SetupText.cs	install.run.head	Installing... step {0} of {1}	Installation... étape {0} sur {1}
+SetupText.cs	install.run.starting	Starting the install...	Démarrage de l'installation...
+SetupText.cs	install.run.slow	The slow part: 10 to 20 minutes. You can minimise this window; the install keeps running.	L'étape la plus longue : 10 à 20 minutes. Vous pouvez réduire cette fenêtre, l'installation continue.
+SetupText.cs	install.run.perm	A permission window may be waiting for you (certificate and hosts entry). Answer it so the install can go on.	Une fenêtre d'autorisation vous attend peut-être (certificat et ligne hosts). Répondez-y pour que l'installation continue.
+SetupText.cs	install.done.head	The install is finished	L'installation est terminée
+SetupText.cs	install.done.next	Next: create your account, then press PLAY.	Ensuite : créez votre compte, puis cliquez sur JOUER.
+SetupText.cs	install.fail.head	The install stopped at step {0} of {1}	L'installation s'est arrêtée à l'étape {0} sur {1}
+SetupText.cs	install.fail.nostart	The install did not start	L'installation n'a pas démarré
+SetupText.cs	install.fail.fix	Fix that, then press Try again: the steps already done are kept.	Corrigez cela, puis cliquez sur Réessayer : les étapes déjà terminées sont conservées.
+SetupText.cs	install.cancel.ask	Stop the install?\n\nThe steps that are done are kept. Press Install again to go on from there.	Arrêter l'installation ?\n\nLes étapes terminées sont conservées. Cliquez de nouveau sur Installer pour reprendre à partir de là.
+SetupText.cs	install.cancel.yes	Stop the install	Arrêter l'installation
+SetupText.cs	install.cancel.no	Keep installing	Continuer l'installation
+SetupText.cs	install.step.1	Checking the folder	Vérification du dossier
+SetupText.cs	install.step.2	Finding your WoW Forever game folder	Recherche du dossier de WoW Forever
+SetupText.cs	install.step.3	Setting up the database	Préparation de la base de données
+SetupText.cs	install.step.4	Game data (maps) from your own client	Données du jeu (cartes) à partir de votre client
+SetupText.cs	install.step.5	Certificate and hosts entry	Certificat et ligne hosts
+SetupText.cs	install.step.6	Installing the ForeverBots add-on	Installation de l'add-on ForeverBots
+SetupText.cs	install.step.7	Application menu and desktop shortcuts	Raccourcis (menu et bureau)
+SetupText.cs	install.step.7.win	Start Menu and Desktop shortcuts	Raccourcis (menu Démarrer et Bureau)
+SetupText.cs	install.step.7.mac	Applications and Desktop shortcuts	Raccourcis dans Applications et sur le Bureau
+SetupText.cs	install.step.8	Starting the server	Démarrage du serveur
+SetupText.cs	install.data	Game data	Données du jeu
+SetupText.cs	install.data.browse	Folder with game data (an install folder or its server/data)	Dossier contenant des données du jeu (un dossier d'installation ou son server/data)
+SetupText.cs	install.data.looking	Looking for game data of an earlier install...	Recherche des données du jeu d'une installation précédente...
+SetupText.cs	install.data.extract	Extract from my game (10 to 20 minutes)	Extraire de mon jeu (10 à 20 minutes)
+SetupText.cs	install.data.none	No game data of an earlier install was found next to this folder. Browse to pick one.	Aucune donnée d'une ancienne installation trouvée. Parcourir : en choisir une.
+SetupText.cs	install.data.none.picked	No game data in that folder.	Aucune donnée du jeu dans ce dossier.
+SetupText.cs	install.data.counts	{0} map files, {1} pathfinding maps	{0} fichiers de cartes, {1} cartes de déplacement
+SetupText.cs	install.data.unfinished	 (not finished)	 (incomplètes)
+SetupText.cs	install.data.copy	Copy the complete data of {0} (skips the extraction)	Copier les données complètes de {0} (évite l'extraction)
+SetupText.cs	install.data.finish	Copy the unfinished data of {0}, build what is missing	Copier les données incomplètes de {0} et créer ce qui manque
+SetupText.cs	install.data.fresh	Do not copy: extract everything from my game	Ne pas copier : tout extraire de mon jeu
+SetupText.cs	install.data.fresh.info	Takes 10 to 20 minutes and about 45 GB of free space while it runs.	Prend 10 à 20 minutes et environ 45 Go d'espace libre pendant l'opération.
+SetupText.cs	install.data.keep	Keep the game data of this folder (skips the extraction)	Garder les données du jeu de ce dossier (évite l'extraction)
+SetupText.cs	install.data.continue	Continue where the extraction stopped	Reprendre l'extraction là où elle s'est arrêtée
+SetupText.cs	install.data.again	Delete it and extract the game data again	Les supprimer et extraire de nouveau les données du jeu
+SetupText.cs	install.data.again.info	The data in this folder is deleted first. Takes 10 to 20 minutes.	Les données de ce dossier sont d'abord supprimées. Prend 10 à 20 minutes.
+SetupText.cs	install.data.own	Already in this folder: {0}.	Déjà dans ce dossier : {0}.
+SetupText.cs	install.data.own.partial	Not finished in this folder: {0}. Only what is missing is built.	Incomplet dans ce dossier : {0}. Seul ce qui manque est créé.
+SetupText.cs	install.data.stale	Not used: {0} ({1}).	Non utilisé : {0} ({1}).
+SetupText.cs	install.data.stale.own	This folder's data was {0}. It is kept; extract again if the server does not start.	État des données de ce dossier : {0}. Elles sont conservées ; refaites l'extraction si le serveur ne démarre pas.
+StartHelpStrings.cs	help.runtime.old	This PC has an old Microsoft Visual C++ runtime (version {0}). The server and the map tools can crash with it.\n\nInstall the current one from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	Ce PC a une ancienne version de Microsoft Visual C++ ({0}). Le serveur et les outils de cartes peuvent planter avec elle.\n\nInstaller maintenant la version actuelle de Microsoft ? Environ 25 Mo ; Windows demande l'autorisation une fois. Vos personnages ne sont pas modifiés.
+StartHelpStrings.cs	help.runtime.missing	A part of the Microsoft Visual C++ runtime is missing on this PC ({0}). The database and the server cannot start without it.\n\nInstall it from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	Il manque une partie de Microsoft Visual C++ sur ce PC ({0}). La base de données et le serveur ne peuvent pas démarrer sans elle.\n\nL'installer maintenant depuis Microsoft ? Environ 25 Mo ; Windows demande l'autorisation une fois. Vos personnages ne sont pas modifiés.
+StartHelpStrings.cs	help.runtime.work	Installing the Microsoft Visual C++ runtime. Press Yes when Windows asks...	Installation de Microsoft Visual C++. Cliquez sur Oui quand Windows le demande...
+StartHelpStrings.cs	help.runtime.failed	The Microsoft Visual C++ runtime could not be installed, or Windows still uses the old files.\n\nRestart the PC and open the launcher again. If the question comes back, download the installer from Microsoft, run it and choose Install or Repair.	Microsoft Visual C++ n'a pas pu être installé, ou Windows utilise encore les anciens fichiers.\n\nRedémarrez le PC et rouvrez le lanceur. Si la question revient, téléchargez le programme d'installation de Microsoft, lancez-le et choisissez Installer ou Réparer.
+StartHelpStrings.cs	help.btn.install	Install	Installer
+StartHelpStrings.cs	help.btn.download	Download	Télécharger
+StartHelpStrings.cs	help.btn.later	Later	Plus tard

@@ -1,0 +1,38 @@
+NOTICE AND CREDITS
+
+This package is distributed under the GNU General Public License version 2 (the same terms as TrinityCore).
+
+- TrinityCore (https://github.com/TrinityCore/TrinityCore), GPL-2.0.
+- advocaite's 'forever' fork of TrinityCore for the WoW Classic / Forever client (https://github.com/advocaite/TrinityCore), GPL-2.0.
+- PlayerbotV2 by agatho (https://github.com/agatho/TrinityCore, branch playerbot-v2), GPL-2.0. Core API, module layout and
+  most of the bot brain, travel and fleet code.
+- Classic (1.12) adaptation, raid, battleground, world-population and auction house bot work added for WoW Forever by
+  Karrz (Karrz1).
+- ike3 / cMaNGOS playerbots (Ike's mangosbot), VMaNGOS and cMaNGOS (all GPL-2.0): several behaviours and the vanilla
+  encounter data follow these projects.
+- SimulationCraft (GPL-3.0 data used as reference for rotations and talent loadouts).
+- Questie / QuestieDB (https://github.com/Questie/QuestieDB, GPL-3.0): quest givers, drops, reputation rewards and the
+  Russian names of newer NPCs come from its Forever player trace data (never its Wowhead-derived files).
+- Wowhead (https://www.wowhead.com, Forever pages): Russian names of newer NPCs and a few English names that were
+  placeholders, fetched slowly by our own tool.
+- server\TactKeys.txt is a copy of the public key list of wowdev/TACTKeys (https://github.com/wowdev/TACTKeys, WoW.txt). The
+  extractors read it when they cannot download that list themselves.
+- Host for friends can download Cloudflare's cloudflared (https://github.com/cloudflare/cloudflared, Apache-2.0) unchanged
+  from its GitHub release when a host turns the tunnel on; it is not part of this package.
+- The Forever Combat Nameplates add-on (addons\ForeverCombatNameplates) and its realm side are part of this project's own code,
+  GPL-2.0-or-later (COPYING in the add-on folder).
+- The ForeverBots add-on from 1.0 ("Remastered", addons\ForeverBots and addons\ForeverBotsLang): new look, themes and 11 languages by
+  Oxide (Tempritscher) on Karrz's ForeverBots, GPL-2.0.
+- ForeverBots Panel (addons\ForeverBotsPanel) and ForeverGM Panel (addons\ForeverGMPanel) by Oxide (Tempritscher), shipped with his
+  permission. The parts of ForeverBots Panel taken from ForeverBots stay GPL-2.0.
+- TortoiseBotsForeverManager (addons\TortoiseBotsForeverManager) v1.2.0 by Sagiroth and the TortoiseBots team, MIT licence (its
+  LICENSE and NOTICE are in its folder): https://gitlab.com/tortoisebots/TortoiseBotsForeverManager. It is the panel for the
+  TortoiseBots bots (the TortoiseBots beta); with our own bots it stays idle.
+- The launcher (WoWForeverLauncher) and the scripts in repack\: GPL-2.0-or-later, source and full credits at
+  https://github.com/Karrz1/ForeverCore-Launcher. The login key search has parts from ForeverLauncher (MIT, copyright (c) 2026 defexnicolas).
+- Third-party binaries in the package (MySQL, OpenSSL, Boost, zlib and others) keep their own licences; their licence
+  files are in the folders they came from. The Linux and macOS packages also bundle PowerShell 7 (MIT, tools/pwsh) and an unmodified
+  MySQL Community Server (GPL v2, mysql/LICENSE) in place of the Windows MySQL and OpenSSL binaries.
+
+World of Warcraft is a trademark of Blizzard Entertainment. This is an unofficial fan project. No game client files are
+included; you must supply your own client, build 70707.

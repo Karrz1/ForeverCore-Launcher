@@ -1,0 +1,33 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- Global styles of the original's look; the colours and control themes live in ThemeResources.axaml. -->
+  <Style Selector="Window">
+    <Setter Property="Background" Value="{StaticResource FlWindowBrush}" />
+    <Setter Property="Foreground" Value="{StaticResource FlTextBrush}" />
+  </Style>
+  <Style Selector="ScrollViewer">
+    <Setter Property="AllowAutoHide" Value="False" />
+  </Style>
+  <Style Selector="TextBox">
+    <Setter Property="ScrollViewer.AllowAutoHide" Value="False" />
+    <Setter Property="CaretBrush" Value="{StaticResource FlTextBrush}" />
+    <Setter Property="SelectionForegroundBrush" Value="White" />
+  </Style>
+  <Style Selector="ComboBox">
+    <Setter Property="MinHeight" Value="24" />
+    <Setter Property="CornerRadius" Value="0" />
+  </Style>
+  <Style Selector="TextBlock.hint">
+    <Setter Property="Foreground" Value="{StaticResource FlText2Brush}" />
+  </Style>
+  <Style Selector="TextBlock.head">
+    <Setter Property="Foreground" Value="{StaticResource FlGoldBrush}" />
+    <Setter Property="FontWeight" Value="Bold" />
+  </Style>
+  <Style Selector="ListBox">
+    <Setter Property="CornerRadius" Value="0" />
+  </Style>
+  <Style Selector="ProgressBar">
+    <Setter Property="CornerRadius" Value="0" />
+  </Style>
+</Styles>

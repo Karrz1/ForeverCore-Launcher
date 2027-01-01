@@ -1,0 +1,947 @@
+# Korean launcher texts by ionball (GitHub issue #19 on Karrz1/Karrz-playerbots-wow-forever), 21 Nov 2026. Columns: file, key, English, Korean.
+LocalizationTable.cs	app	WoW Forever Bots	WoW Forever Bots
+LocalizationTable.cs	tab.news	News	소식
+LocalizationTable.cs	tab.notes	Patch Notes	패치 노트
+LocalizationTable.cs	tab.server	Server	서버
+LocalizationTable.cs	tab.settings	Settings	설정
+LocalizationTable.cs	tab.ai	Bots	봇
+LocalizationTable.cs	news.empty	No news yet. News and patch notes are read from the release page on GitHub when the launcher can reach it.	아직 새 소식이 없습니다. 런처가 GitHub에 연결되면 릴리스 페이지에서 소식과 패치 노트를 불러옵니다.
+LocalizationTable.cs	btn.start	Start server	서버 시작
+LocalizationTable.cs	btn.stop	Stop server	서버 중지
+LocalizationTable.cs	btn.restart	Restart	다시 시작
+LocalizationTable.cs	btn.autorestart	Auto-restart	자동 재시작
+LocalizationTable.cs	btn.update	Update	업데이트
+LocalizationTable.cs	btn.account	Create account	계정 만들기
+LocalizationTable.cs	btn.settingsfile	Bots / settings	봇 / 설정
+LocalizationTable.cs	btn.backup	Backup now	지금 백업
+LocalizationTable.cs	btn.console	Console menu	콘솔 메뉴
+LocalizationTable.cs	btn.add	Add...	추가...
+LocalizationTable.cs	btn.remove	Remove	제거
+LocalizationTable.cs	btn.join	Join a friend	친구 서버에 참가
+LocalizationTable.cs	btn.browse	Browse...	찾아보기...
+LocalizationTable.cs	btn.close	Close	닫기
+LocalizationTable.cs	btn.play	PLAY NOW	지금 플레이
+LocalizationTable.cs	btn.ingame	IN GAME	플레이 중
+LocalizationTable.cs	play.sub	FOREVER BOTS	FOREVER BOTS
+LocalizationTable.cs	play.sub.running	GAME RUNNING	게임 실행 중
+LocalizationTable.cs	play.sub.offline	SERVER OFFLINE	서버 오프라인
+LocalizationTable.cs	server.hint	Auto-restart: {0}   (the server is started again by itself if it crashes)	자동 재시작: {0}   (서버가 비정상 종료되면 자동으로 다시 시작합니다)
+LocalizationTable.cs	server.on	on	켜짐
+LocalizationTable.cs	server.off	off	꺼짐
+LocalizationTable.cs	status.title	Realm status	서버 상태
+LocalizationTable.cs	status.online	Online	온라인
+LocalizationTable.cs	status.starting	Starting	시작 중
+LocalizationTable.cs	status.offline	Offline	오프라인
+LocalizationTable.cs	status.checking	Checking...	확인 중...
+LocalizationTable.cs	status.login	Login	로그인
+LocalizationTable.cs	status.world	World	월드
+LocalizationTable.cs	status.noanswer	no answer	응답 없음
+LocalizationTable.cs	status.ms	{0} ms	{0} ms
+LocalizationTable.cs	status.server	SERVER	서버
+LocalizationTable.cs	status.autorestart	Auto-restart	자동 재시작
+LocalizationTable.cs	msg.keepopen	Keep this window open while you play.	플레이하는 동안 이 창을 열어 두세요.
+LocalizationTable.cs	msg.ready	READY. If your first attempt to enter failed, enter again without closing the game.	준비됐습니다. 처음 접속에 실패하면 게임을 닫지 말고 다시 접속하세요.
+LocalizationTable.cs	msg.starting	The server is starting.	서버를 시작하고 있습니다.
+LocalizationTable.cs	msg.startingfirst	The server is starting. The first start after an update takes a few minutes.	서버를 시작하고 있습니다. 업데이트 후 처음 시작할 때는 몇 분 정도 걸립니다.
+LocalizationTable.cs	msg.offline.local	The server is offline. Press Start server in the Server tab.	서버가 오프라인입니다. 서버 탭에서 ‘서버 시작’을 누르세요.
+LocalizationTable.cs	msg.offline.remote	This server does not answer. Check the address in the Server tab.	서버가 응답하지 않습니다. 서버 탭에서 주소를 확인하세요.
+LocalizationTable.cs	msg.gamestarting	Starting the game...	게임을 시작하는 중...
+LocalizationTable.cs	version.known	Bots repack {0}	봇 리팩 {0}
+LocalizationTable.cs	version.ownbuild	Server: own build	서버: 직접 빌드
+LocalizationTable.cs	version.none	No server package installed yet	설치된 서버 패키지가 없습니다.
+LocalizationTable.cs	version.unknown	Not an installed repack (version unknown)	설치된 리팩이 아닙니다 (버전 알 수 없음).
+LocalizationTable.cs	version.new	Bots repack {0} is out	봇 리팩 {0} 버전이 나왔습니다.
+LocalizationTable.cs	set.folder	Game folder (_forever_ or _classic_beta_)	게임 폴더 (_forever_ 또는 _classic_beta_)
+LocalizationTable.cs	set.folder.none	(not set, press Browse...)	(미설정, ‘찾아보기...’를 누르세요)
+LocalizationTable.cs	set.tray	Hide to the tray while the game runs	게임이 실행되는 동안 시스템 트레이로 숨기기
+LocalizationTable.cs	set.update	Read news and check for a new repack on start	런처 시작 시 소식과 새 리팩 확인
+LocalizationTable.cs	set.autostart	Start the server when the launcher opens	런처를 열 때 서버 시작
+LocalizationTable.cs	set.look	Look	테마
+LocalizationTable.cs	set.language	Language	언어
+LocalizationTable.cs	look.ember	Horde	호드
+LocalizationTable.cs	look.slate	Alliance	얼라이언스
+LocalizationTable.cs	look.nightelf	Night Elf	나이트 엘프
+LocalizationTable.cs	nav.home	Home	홈
+LocalizationTable.cs	nav.multi	Multiplayer	멀티플레이
+LocalizationTable.cs	news.read	Read news	소식 보기
+LocalizationTable.cs	multi.join	Play on a friend's server: paste the join code your friend sent you.	친구 서버에서 플레이하려면 친구에게 받은 참가 코드를 붙여넣으세요.
+LocalizationTable.cs	multi.host	Let friends play on this PC's server: turn it on and send them the join code.	친구가 이 PC의 서버에서 플레이할 수 있도록 호스팅을 켜고 참가 코드를 보내세요.
+LocalizationTable.cs	play.build	Build: {0}	빌드: {0}
+LocalizationTable.cs	play.check	Check for updates	업데이트 확인
+LocalizationTable.cs	play.checking	Checking for updates...	업데이트 확인 중...
+LocalizationTable.cs	play.files	Game files	게임 파일
+LocalizationTable.cs	play.builds	Supported client builds	지원하는 클라이언트 빌드
+LocalizationTable.cs	play.uptodate	Your build is up to date.	최신 빌드를 사용하고 있습니다.
+LocalizationTable.cs	play.checkfail	Could not refresh release information.	릴리스 정보를 새로 불러오지 못했습니다.
+LocalizationTable.cs	discord.title	Join our Discord	Discord 참여하기
+LocalizationTable.cs	discord.sub	Help, News & Bug Reports	도움말, 소식 및 버그 제보
+LocalizationTable.cs	task.start	Starting the server. The first start after an install or update can take several minutes...	서버를 시작하는 중입니다. 설치 또는 업데이트 후 처음 시작할 때는 몇 분 걸릴 수 있습니다...
+LocalizationTable.cs	task.stop	Saving characters and stopping the server (up to a minute)...	캐릭터를 저장하고 서버를 중지하는 중입니다. 최대 1분 정도 걸립니다...
+LocalizationTable.cs	task.restart	Restarting the server...	서버를 다시 시작하는 중...
+LocalizationTable.cs	task.update	Updating. Please do not close this window...	업데이트 중입니다. 이 창을 닫지 마세요...
+LocalizationTable.cs	task.backup	Making a backup of accounts, characters and bots...	계정, 캐릭터, 봇을 백업하는 중...
+LocalizationTable.cs	task.done	Done.	완료했습니다.
+LocalizationTable.cs	update.cmd	The update could not be started from the launcher. Close the launcher and double-click Update-WoWForever.cmd in the main folder: it does the same update.	런처에서 업데이트를 시작하지 못했습니다. 런처를 닫고 기본 폴더의 Update-WoWForever.cmd를 더블 클릭하세요. 같은 업데이트가 실행됩니다.
+LocalizationTable.cs	update.relaunch	The launcher was updated too. It now closes and opens again.	런처도 업데이트되었습니다. 런처를 닫았다가 자동으로 다시 엽니다.
+LocalizationTable.cs	task.failed	That did not finish. The lines above say why. If they don't help, run Bug-Report in the main folder and post the zip in #bug-report on our Discord.	작업을 완료하지 못했습니다. 위의 내용에서 원인을 확인하세요. 해결되지 않으면 기본 폴더의 Bug-Report를 실행하고 만들어진 zip을 Discord의 #bug-report에 올려 주세요.
+LocalizationTable.cs	task.busy	Something is already running. Wait until it is finished.	이미 다른 작업이 진행 중입니다. 작업이 끝날 때까지 기다려 주세요.
+LocalizationTable.cs	task.running	Working...	작업 중...
+LocalizationTable.cs	task.autoreston	Auto-restart is ON: the server is started again by itself if it crashes.	자동 재시작이 켜졌습니다. 서버가 비정상 종료되면 자동으로 다시 시작합니다.
+LocalizationTable.cs	task.autorestoff	Auto-restart is off. The server keeps running; if it crashes it stays down until you start it.	자동 재시작이 꺼졌습니다. 현재 서버는 계속 실행되지만 비정상 종료되면 직접 시작해야 합니다.
+LocalizationTable.cs	task.alreadyup	The server is already running.	서버가 이미 실행 중입니다.
+LocalizationTable.cs	task.alreadydown	The server is not running.	서버가 실행 중이 아닙니다.
+LocalizationTable.cs	ask.update	A new version is out. Install it now?\n\nThe server stops, a backup is made, the new files go in and the server starts again. Your characters, accounts and your own settings stay.\n\nThe first start can take several minutes. Don't close the launcher while it works.	새 버전이 나왔습니다. 지금 설치할까요?\n\n서버를 중지하고 백업을 만든 뒤 새 파일을 설치하고 서버를 다시 시작합니다. 캐릭터, 계정, 직접 바꾼 설정은 그대로 유지됩니다.\n\n첫 시작에는 몇 분이 걸릴 수 있습니다. 작업 중에는 런처를 닫지 마세요.
+LocalizationTable.cs	ask.update.game	The game is running. Close it first, then update.	게임이 실행 중입니다. 게임을 먼저 닫고 업데이트하세요.
+LocalizationTable.cs	ask.stop	Stop the server now? Anyone playing on it is disconnected.	지금 서버를 중지할까요? 플레이 중인 모든 사용자의 연결이 끊깁니다.
+LocalizationTable.cs	ask.remove	Remove '{0}' from the list?	목록에서 ‘{0}’ 항목을 제거할까요?
+LocalizationTable.cs	remove.untrust.failed	This PC still trusts the certificate of '{0}': {1}\n\nRemove the server from the list anyway? Its certificate then stays trusted.	이 PC가 아직 '{0}'의 인증서를 신뢰합니다: {1}\n\n그래도 목록에서 서버를 제거할까요? 그러면 인증서는 계속 신뢰됩니다.
+LocalizationTable.cs	ask.closegame	The game is still running. If you close this window the login key is no longer re-applied when you log out and in again. Close anyway?	게임이 아직 실행 중입니다. 이 창을 닫으면 로그아웃한 뒤 다시 로그인할 때 로그인 키가 재적용되지 않습니다. 그래도 닫을까요?
+LocalizationTable.cs	ask.closeserver	The server is still running. It keeps running after this window is closed. Close the launcher?	서버가 아직 실행 중입니다. 이 창을 닫아도 서버는 계속 실행됩니다. 런처를 닫을까요?
+LocalizationTable.cs	ask.serveroffline	The server does not seem to be online. Start the game anyway?	서버가 오프라인인 것 같습니다. 그래도 게임을 시작할까요?
+LocalizationTable.cs	ask.untrustedhost	This PC does not trust this server's certificate yet, so the game will say \"disconnected\" (BLZ51901016) at login.\n\nOn the server PC open Host for friends and copy the join code. Here press Join a friend, paste the code and press Join. That sets this server up here.\n\nStart the game anyway?	이 PC가 아직 이 서버의 인증서를 신뢰하지 않아 로그인할 때 \"연결이 끊겼습니다\"(BLZ51901016)가 표시됩니다.\n\n서버 PC에서 ‘친구 서버 호스팅’을 열고 참가 코드를 복사하세요. 이 PC에서 ‘친구 서버에 참가’를 눌러 코드를 붙여넣고 ‘참가’를 누르면 서버가 설정됩니다.\n\n그래도 게임을 시작할까요?
+LocalizationTable.cs	err.searching	Still looking for your WoW Forever game (at most half a minute). Press PLAY again in a moment.	아직 WoW Forever 게임을 찾는 중입니다. 최대 30초 정도 걸립니다. 잠시 후 ‘지금 플레이’를 다시 누르세요.
+LocalizationTable.cs	err.nofolder	Choose your game folder (_forever_ with Wow.exe, or _classic_beta_ with WowB.exe) to play.	플레이하려면 게임 폴더를 선택하세요. Wow.exe가 있는 _forever_ 또는 WowB.exe가 있는 _classic_beta_ 폴더입니다.
+LocalizationTable.cs	err.gamerunning	The game is already running. Close it first.	게임이 이미 실행 중입니다. 먼저 게임을 닫으세요.
+LocalizationTable.cs	err.wrongflavor	This game folder would load the data of another WoW installed in the same place ({1}), not WoW Forever, and stop with an error:\n{0}\n\nChoose the _forever_ folder of the WoW Forever game Battle.net installed, not a copy of it.	이 게임 폴더에서는 WoW Forever가 아닌, 같은 위치에 설치된 다른 WoW({1})의 데이터를 불러와 아래 오류와 함께 실행이 중단됩니다.\n{0}\n\n복사본이 아니라 Battle.net에서 설치한 WoW Forever의 _forever_ 폴더를 선택하세요.
+LocalizationTable.cs	pkg.temp	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the zip. Right-click the zip, choose Extract All, and open WoWForeverLauncher.exe in the unpacked folder.	런처가 임시 폴더에서 실행 중입니다.\n{0}\n\nZIP 파일 안에서 바로 열면 이 문제가 발생합니다. ZIP 파일을 마우스 오른쪽 버튼으로 클릭해 ‘모두 압축 풀기’를 선택한 뒤, 압축을 푼 폴더에서 WoWForeverLauncher.exe를 여세요.
+LocalizationTable.cs	pkg.missing	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe zip was not fully unpacked. Unpack the whole zip again into a new, empty folder without spaces, such as C:\\WoWForever (right-click the zip, Extract All), and open the launcher from there.\n\nThe full download is WoW-Forever-Bots-<version>.zip, not the small update zip.	패키지 파일 {0}개가 없거나 불완전합니다. 예:\n{1}\n\nZIP 압축이 완전히 풀리지 않았습니다. ZIP 파일을 마우스 오른쪽 버튼으로 클릭해 ‘모두 압축 풀기’를 선택한 다음, C:\\WoWForever처럼 경로에 공백이 없는 새 빈 폴더에 전체 압축을 풀고 그곳에서 런처를 여세요.\n\n작은 업데이트용 ZIP이 아니라 전체 패키지인 WoW-Forever-Bots-<version>.zip이 필요합니다.
+LocalizationTable.cs	pkg.spaces	This folder has a space in its path:\n{0}\n\nThe server can't run from there. Move the whole folder to a path without spaces, such as C:\\WoWForever, and open the launcher again.	이 폴더 경로에 공백이 있습니다.\n{0}\n\n이 경로에서는 서버를 실행할 수 없습니다. 전체 폴더를 C:\\WoWForever처럼 공백이 없는 경로로 옮긴 다음 런처를 다시 여세요.
+LocalizationTable.cs	pkg.cloud	This folder is inside OneDrive:\n{0}\n\nOneDrive copies the database to the internet while the server writes it, which can break it and lose characters. Move the whole folder out of OneDrive (Windows often keeps the Desktop and Documents in it), to a path such as C:\\WoWForever, and open the launcher again.	이 폴더는 OneDrive 안에 있습니다.\n{0}\n\n서버가 데이터베이스에 쓰는 동안 OneDrive가 이를 인터넷으로 복사하므로 데이터베이스가 손상되고 캐릭터를 잃을 수 있습니다. 전체 폴더를 OneDrive 밖(예: C:\\WoWForever)으로 옮긴 다음 런처를 다시 여세요. Windows는 바탕 화면과 문서 폴더를 OneDrive에 두는 경우가 많습니다.
+LocalizationTable.cs	port.busy	Port {0} is already in use by another program.	포트 {0}은(는) 이미 다른 프로그램이 사용 중입니다.
+LocalizationTable.cs	port.busy.by	Port {0} is already in use by {1}.	포트 {0}은(는) 이미 {1}이(가) 사용 중입니다.
+LocalizationTable.cs	port.reserved	Port {0} is reserved by Windows (Hyper-V/WSL). Restart the PC, or in an admin terminal run: net stop winnat, then net start winnat.	포트 {0}은(는) Windows(Hyper-V/WSL)가 예약했습니다. PC를 다시 시작하거나 관리자 터미널에서 net stop winnat, 이어서 net start winnat을 실행하세요.
+LocalizationTable.cs	port.forwarded	Port {0} is taken by a port forwarding rule in Windows ({1}), not by a program, so the server cannot use it. If you do not need the rule, right-click Start, open Terminal (Admin) and run:\n{2}\nThen start the server again.	포트 {0}은(는) 프로그램이 아니라 Windows의 포트 전달 규칙({1})이 차지하고 있어 서버가 사용할 수 없습니다. 이 규칙이 필요 없다면 시작 버튼을 마우스 오른쪽 버튼으로 클릭하고 터미널(관리자)을 열어 다음을 실행하세요.\n{2}\n그런 다음 서버를 다시 시작하세요.
+LocalizationTable.cs	patch.applied	Server key applied.	서버 키를 적용했습니다.
+LocalizationTable.cs	patch.again	Server key applied again.	서버 키를 다시 적용했습니다.
+LocalizationTable.cs	patch.waiting	Log in now: the server key is applied when you press Log in.	이제 로그인하세요. ‘로그인’을 누르면 서버 키가 적용됩니다.
+LocalizationTable.cs	patch.retry	Could not write the key; trying again.	키를 쓰지 못했습니다. 다시 시도 중입니다.
+LocalizationTable.cs	patch.several	The game holds more than one set of login keys; waiting until one is left. If the login fails, close the game and press PLAY again.	게임에서 로그인 키가 여러 벌 발견되어 하나만 남을 때까지 기다리는 중입니다. 로그인에 실패하면 게임을 닫고 지금 플레이를 다시 누르세요.
+LocalizationTable.cs	patch.late	Press Log in in the game; the server key is applied then. If the login fails, log in again.	게임에서 ‘로그인’을 누르면 서버 키가 적용됩니다. 로그인에 실패하면 다시 로그인하세요.
+LocalizationTable.cs	patch.open	Could not open the game process. Start the launcher as the same Windows user as the game.	게임 프로세스를 열 수 없습니다. 게임을 실행한 것과 같은 Windows 사용자 계정으로 런처를 실행하세요.
+LocalizationTable.cs	info.name	Name	이름
+LocalizationTable.cs	info.address	Address	주소
+LocalizationTable.cs	info.portal	Portal name	포털 이름
+LocalizationTable.cs	info.group	Region group	지역 그룹
+LocalizationTable.cs	info.ports	Login port {0}, world port {1}	로그인 포트 {0}, 월드 포트 {1}
+LocalizationTable.cs	bots.title	Bots	봇
+LocalizationTable.cs	bots.what	Wandering bots: how many bots live in the world around you. More bots need more memory.	배회 봇은 월드를 돌아다니는 봇입니다. 수가 많을수록 메모리를 더 사용합니다.
+LocalizationTable.cs	bots.master	Bots on (untick: no bots of any kind, as if the server had none)	봇 사용 (체크를 해제하면 모든 봇이 꺼집니다)
+LocalizationTable.cs	bots.nowmasteroff	Now: bots are off, a plain server. No bots of any kind: none in the world, no bots you call yourself, no dungeon finder or battleground bots, no auction house bot.	현재: 봇을 사용하지 않는 일반 서버입니다. 월드 봇, 직접 부르는 봇, 던전 찾기 및 전장 봇, 경매장 봇이 모두 꺼져 있습니다.
+LocalizationTable.cs	bots.savedmasteroff	Saved: bots off. The server starts with no bots at all, the auction house bot included.	저장됨: 봇 사용 안 함. 서버를 시작하면 경매장 봇을 포함한 모든 봇이 꺼집니다.
+LocalizationTable.cs	bots.savedmasteron	Saved: bots on. The wandering bots below are as you set them.	저장됨: 봇 사용. 배회 봇에는 아래에서 선택한 설정이 적용됩니다.
+LocalizationTable.cs	bots.masterlater	But {0} sets Playerbot.Enable too and wins: take that line out of it.	{0} 파일에도 Playerbot.Enable이 설정되어 있어 그 값이 우선합니다. 해당 파일에서 그 줄을 삭제하세요.
+LocalizationTable.cs	bots.ram	This PC has {0} GB: {1} fits it best.	이 PC의 메모리는 {0}GB입니다. ‘{1}’ 설정을 권장합니다.
+LocalizationTable.cs	bots.low	Low	낮음
+LocalizationTable.cs	bots.default	Normal (the server's default)	보통 (서버 기본값)
+LocalizationTable.cs	bots.ownsize	your own numbers (up to {0} awake)	사용자 지정 (최대 {0}개 활성)
+LocalizationTable.cs	bots.toomany	This PC has {0} GB of memory. Bots are set to {1}, which is made for 16 GB or more: the server, its bots and the game together can fill the memory and make the whole PC freeze.\n\nYes: switch to Low (best for this PC) and start.\nNo: keep it and start.\n\nThis question comes once for this setting; the Bots / settings button changes it any time.	이 PC의 메모리는 {0}GB입니다. 현재 선택한 ‘{1}’ 설정은 메모리가 16GB 이상인 PC용입니다. 서버, 봇, 게임을 동시에 실행하면 메모리가 부족해 PC 전체가 멈출 수 있습니다.\n\n예: 이 PC에 권장되는 ‘낮음’으로 바꿔 시작합니다.\n아니요: 현재 설정으로 시작합니다.\n\n이 설정에 대해서는 한 번만 묻습니다. ‘봇 / 설정’에서 언제든 바꿀 수 있습니다.
+LocalizationTable.cs	bots.normal	Normal	보통
+LocalizationTable.cs	bots.high	High	높음
+LocalizationTable.cs	bots.off	Off	꺼짐
+LocalizationTable.cs	bots.offsub	no wandering bots\nyour bots still come	배회 봇 없음\n직접 부르는 봇은 사용 가능
+LocalizationTable.cs	bots.nowoff	Now: Off: no wandering bots. Your own bots, dungeon finder and battleground bots still come.	현재: 배회 봇 꺼짐. 직접 부르는 봇과 던전 찾기 및 전장 봇은 계속 사용할 수 있습니다.
+LocalizationTable.cs	bots.savedoff	Saved: Off. A World bots pick made in game (ForeverBots panel) wins over this until Use config file is pressed there.	저장됨: 배회 봇 꺼짐. 게임의 ForeverBots 패널에서 선택한 ‘월드 봇’ 설정이 우선합니다. 이 설정을 적용하려면 게임에서 ‘설정 파일 사용’을 누르세요.
+LocalizationTable.cs	bots.sub	{0} awake\n{1} per zone	활성 {0}개\n지역당 {1}개
+LocalizationTable.cs	bots.ram0	under 16 GB	16GB 미만
+LocalizationTable.cs	bots.ram1	16 GB or more	16GB 이상
+LocalizationTable.cs	bots.ram2	32 GB or more	32GB 이상
+LocalizationTable.cs	bots.numbers	up to {0} awake, {1} per zone, {2} in a city	활성 최대 {0}개, 지역당 {1}개, 도시 내 {2}개
+LocalizationTable.cs	bots.best	best for this PC	이 PC에 권장
+LocalizationTable.cs	bots.now	Now: {0}: {1}.	현재: {0} — {1}.
+LocalizationTable.cs	bots.own	Now: your own numbers: {0}. Choosing one above replaces them.	현재: 사용자 지정 — {0}. 위 옵션 중 하나를 선택하면 현재 값을 덮어씁니다.
+LocalizationTable.cs	bots.none	Now: no Bots lines yet, so the server uses its older bot numbers. Choosing one above sets them.	현재: 봇 설정 항목이 없어 서버가 이전 설정값을 사용합니다. 위 옵션 중 하나를 선택하면 새 값이 설정됩니다.
+LocalizationTable.cs	bots.later	But {0} sets bot numbers too and wins: take those lines out of it.	{0} 파일에도 봇 수가 설정되어 있어 그 값이 우선합니다. 해당 파일에서 관련 줄을 삭제하세요.
+LocalizationTable.cs	bots.adopted	{0} set bot numbers too and won over {1}. Its numbers are now in {1} and its lines are turned off (the old file is kept as .bak). The server uses the same numbers as before.	{0} 파일의 봇 수 설정이 {1} 파일보다 우선했습니다. 해당 값을 {1} 파일로 옮기고 기존 줄은 비활성화했습니다. 원래 파일은 .bak으로 보관했으며 서버가 쓰는 값은 그대로입니다.
+LocalizationTable.cs	bots.lateroff	The same lines in {0} were turned off, so this choice is the one the server uses.	{0} 파일의 중복 설정을 비활성화했으므로 서버가 이제 여기서 선택한 값을 사용합니다.
+LocalizationTable.cs	realm.adopted	{0} set GameType too and won over {1}. Its value is now in {1} and its line is turned off (the old file is kept as .bak). The realm type stays the same.	{0} 파일의 GameType 설정이 {1} 파일보다 우선했습니다. 해당 값을 {1} 파일로 옮기고 기존 줄은 비활성화했습니다. 원래 파일은 .bak으로 보관했으며 서버 유형은 그대로입니다.
+LocalizationTable.cs	bots.where	(These lines are in {0}.)	(해당 설정은 {0} 파일에 있습니다.)
+LocalizationTable.cs	bots.saved	Saved: {0}: {1}.	저장됨: {0} — {1}.
+LocalizationTable.cs	bots.tidied	{0} line(s) in your settings file would have stopped the server and were turned off (the old file is {1}.bak).	설정 파일에서 서버 시작을 막을 수 있는 줄 {0}개를 비활성화했습니다. 원래 파일은 {1}.bak으로 보관했습니다.
+LocalizationTable.cs	bots.failed	Could not save: {0}	저장하지 못했습니다: {0}
+LocalizationTable.cs	bots.restart	A running server restarts when you close this window, so the bots change.	이 창을 닫으면 실행 중인 서버가 다시 시작되고 봇 설정이 적용됩니다.
+LocalizationTable.cs	bots.file	Edit the settings file	설정 파일 편집
+LocalizationTable.cs	btn.realmtype	Realm type...	서버 유형...
+LocalizationTable.cs	realm.title	Realm type	서버 유형
+LocalizationTable.cs	realm.what	The rules for fighting other players on your realm. The game's realm list shows the type after the server restarts.	이 서버에서 다른 플레이어와 전투하는 규칙입니다. 서버를 다시 시작하면 게임 내 서버 목록에 유형이 표시됩니다.
+LocalizationTable.cs	realm.normal	Normal	일반
+LocalizationTable.cs	realm.pvp	PvP	PvP
+LocalizationTable.cs	realm.rp	RP	RP
+LocalizationTable.cs	realm.rppvp	RP-PvP	RP-PvP
+LocalizationTable.cs	realm.ffa	FFA PvP	자유 전투 PvP
+LocalizationTable.cs	realm.d0	Players of the other faction can attack you only when you turn PvP on yourself.	PvP를 직접 켰을 때만 상대 진영 플레이어가 공격할 수 있습니다.
+LocalizationTable.cs	realm.d1	In contested zones and enemy lands players of the other faction can attack you at any time.	분쟁 지역과 적 진영 지역에서는 상대 진영 플레이어가 언제든 공격할 수 있습니다.
+LocalizationTable.cs	realm.d6	Role-play realm; fighting players works as on Normal.	역할극 서버입니다. 플레이어 간 전투 규칙은 일반 서버와 같습니다.
+LocalizationTable.cs	realm.d8	Role-play realm; fighting players works as on PvP.	역할극 서버입니다. 플레이어 간 전투 규칙은 PvP 서버와 같습니다.
+LocalizationTable.cs	realm.d16	Everyone can attack everyone outside cities and inns, your own faction too. The realm list shows it as PvP.	도시와 여관 밖에서는 같은 진영을 포함해 누구든 공격할 수 있습니다. 서버 목록에는 PvP로 표시됩니다.
+LocalizationTable.cs	realm.onefaction	A new character must be of the same faction as the account's other characters here; characters you already have stay.	새 캐릭터는 이 서버에 있는 같은 계정의 다른 캐릭터와 진영이 같아야 합니다. 기존 캐릭터는 그대로 유지됩니다.
+LocalizationTable.cs	realm.now	Now: {0}.	현재: {0}.
+LocalizationTable.cs	realm.own	Now: your own GameType = {0}. Choosing one above replaces it.	현재: 사용자 지정 GameType = {0}. 위 옵션 중 하나를 선택하면 현재 값을 덮어씁니다.
+LocalizationTable.cs	realm.later	But {0} sets GameType too and wins: take that line out of it.	{0} 파일에도 GameType이 설정되어 있어 그 값이 우선합니다. 해당 파일에서 그 줄을 삭제하세요.
+LocalizationTable.cs	realm.saved	Saved: {0}.	저장됨: {0}.
+LocalizationTable.cs	realm.restart	A running server restarts when you close this window, so the new type takes effect.	이 창을 닫으면 실행 중인 서버가 다시 시작되고 새 유형이 적용됩니다.
+LocalizationTable.cs	chat.close	Close	닫기
+LocalizationTable.cs	ru.nopack	Battle.net has not downloaded Russian for this game yet, so it starts in English this time. In Battle.net: WoW Forever, the gear next to Play, Game Settings, Game Languages: Text Language Russian (and Spoken Language if you like). Let it download, then press PLAY here again.	Battle.net에서 아직 이 게임의 러시아어 팩을 받지 않아 이번에는 영어로 실행합니다. Battle.net의 WoW Forever에서 ‘플레이’ 옆 톱니바퀴를 누르고 ‘게임 설정 > 게임 언어’로 이동해 텍스트 언어를 러시아어로 설정하세요. 음성 언어는 원하는 경우에만 바꾸면 됩니다. 다운로드가 끝나면 여기서 ‘지금 플레이’를 다시 누르세요.
+LocalizationTable.cs	build.hint	Update the game with Battle.net (WoW Forever), then choose its folder: the one with _forever_ (Wow.exe) or _classic_beta_ (WowB.exe).	Battle.net에서 WoW Forever를 업데이트한 뒤 게임 폴더를 선택하세요. Wow.exe가 있는 _forever_ 또는 WowB.exe가 있는 _classic_beta_ 폴더입니다.
+LocalizationTable.cs	build.newer.update	The newest Bots repack ({0}) works with build {1}: press Update on the Server tab to get it.	최신 봇 리팩({0})은 빌드 {1}에서 작동합니다. 서버 탭의 ‘업데이트’를 눌러 받으세요.
+LocalizationTable.cs	build.newer.wait	Battle.net has updated the game to build {0}, newer than this repack knows. A repack update for it usually follows soon (see our Discord).	Battle.net에서 게임을 이 리팩이 아직 지원하지 않는 빌드 {0}(으)로 업데이트했습니다. 보통 이 빌드용 리팩 업데이트가 곧 나옵니다. Discord에서 소식을 확인하세요.
+LocalizationTable.cs	build.older	Update the game with Battle.net (WoW Forever) to build {0}.	Battle.net에서 WoW Forever를 빌드 {0}(으)로 업데이트하세요.
+LocalizationTable.cs	build.ask	The game in {0} is build {1}. This server is set up for {2}.\n\n{3}\n\nWith another build you can log in, but the realm list may stay empty. {4}	{0}에 있는 게임의 빌드는 {1}입니다. 이 서버는 빌드 {2}에 맞춰 설정되어 있습니다.\n\n{3}\n\n다른 빌드로도 로그인할 수는 있지만 서버 목록이 비어 있을 수 있습니다. {4}
+LocalizationTable.cs	build.ask.play	Start the game anyway?	그래도 게임을 시작할까요?
+LocalizationTable.cs	build.ask.folder	Use this folder anyway?	그래도 이 폴더를 사용할까요?
+LocalizationTable.cs	build.untested.title	Untested game build	테스트하지 않은 게임 빌드
+LocalizationTable.cs	build.untested	The game ({0}) is build {1}. Battle.net has updated it to a build this repack has not been tested with yet (it knows {2}).\n\nYou can play it anyway, AT YOUR OWN RISK:\n- the game can crash or disconnect,\n- some things can look or work wrong (visual bugs, missing or odd game data),\n- it is not supported: please report what you see in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nThis PC's server will let build {1} in from now on (it restarts if it is running). You are asked only once for this build; Settings, Untested builds takes it back.\n\nPlay build {1} anyway?	게임({0})의 빌드는 {1}입니다. Battle.net이 이 리팩에서 아직 테스트하지 않은 빌드로 게임을 업데이트했습니다. 이 리팩이 지원하는 빌드는 {2}입니다.\n\n아래 위험을 감수하고 플레이할 수 있습니다.\n- 게임이 비정상 종료되거나 연결이 끊길 수 있습니다.\n- 화면이 잘못 표시되거나 게임 데이터가 누락되는 등 일부 기능이 제대로 작동하지 않을 수 있습니다.\n- 공식 지원 대상이 아닙니다. 문제가 보이면 Discord의 #bug-report 채널에 알려 주세요.\n\n보통 이 빌드용 리팩 업데이트가 곧 나오며, 업데이트가 이 임시 설정을 대체합니다.\n\n이제 이 PC의 서버에서 빌드 {1}의 접속을 허용합니다. 서버가 실행 중이면 다시 시작합니다. 이 빌드에 대해서는 한 번만 묻고, ‘설정 > 테스트하지 않은 빌드’에서 허용을 취소할 수 있습니다.\n\n그래도 빌드 {1}로 플레이할까요?
+LocalizationTable.cs	untested.restarting	Restarting the server so it lets in build {0}; the game starts by itself when it is up.	빌드 {0}의 접속을 허용하도록 서버를 다시 시작하고 있습니다. 서버가 올라오면 게임이 자동으로 시작됩니다.
+LocalizationTable.cs	untested.playing	Untested build {0}, at your own risk: report problems in #bug-report.	테스트하지 않은 빌드 {0}을 사용 중입니다. 문제가 있으면 #bug-report 채널에 제보해 주세요.
+LocalizationTable.cs	btn.untested	Untested builds	테스트하지 않은 빌드
+LocalizationTable.cs	btn.repair	Repair	복구
+LocalizationTable.cs	repair.tip	Server does not start right, or no realm in the game? Stops it cleanly, puts its settings right and starts it again. Characters, accounts and your own settings are kept.	서버가 제대로 시작되지 않거나 게임에 서버가 표시되지 않나요? 서버를 안전하게 중지하고 설정을 바로잡은 다음 다시 시작합니다. 캐릭터, 계정, 사용자 설정은 그대로 유지됩니다.
+LocalizationTable.cs	repair.ask	Repair the server now? It is stopped (characters are saved), its settings are put right and it starts again. Anyone playing on it is disconnected.	지금 서버를 복구할까요? 캐릭터를 저장하고 서버를 중지한 뒤, 설정을 바로잡아 다시 시작합니다. 플레이 중인 모든 사용자의 연결이 끊깁니다.
+LocalizationTable.cs	repair.game	Close the game first, then press Repair.	게임을 먼저 닫은 뒤 ‘복구’를 누르세요.
+LocalizationTable.cs	task.repair	Repairing the server: stop, check the settings, start. This can take several minutes...	서버를 복구하는 중입니다. 서버 중지, 설정 점검, 재시작에 몇 분 정도 걸릴 수 있습니다...
+LocalizationTable.cs	btn.respawn.on	Fast respawns: on	빠른 재생성: 켜짐
+LocalizationTable.cs	btn.respawn.off	Fast respawns: off	빠른 재생성: 꺼짐
+LocalizationTable.cs	respawn.tip	On: mobs come back sooner in low-level zones, and quest mobs, herbs, ore and open-world mobs also sooner the more players are in the zone. Off (the default): everything respawns at its normal time. Click to switch.	켜짐: 저레벨 지역의 몬스터가 더 빨리 재생성됩니다. 또한 지역에 플레이어가 많을수록 퀘스트 몬스터, 약초, 광맥, 필드 몬스터가 더 빨리 재생성됩니다. 꺼짐(기본값): 모두 평소 속도로 재생성됩니다. 클릭하면 전환됩니다.
+LocalizationTable.cs	respawn.saved	Fast respawns are now {0}. This takes effect the next time the server starts, or right away if you type .reload config in the server window.	빠른 재생성: {0}. 다음 서버 시작 시 적용됩니다. 서버 창에 .reload config를 입력하면 즉시 적용할 수 있습니다.
+LocalizationTable.cs	respawn.word.on	on	켜짐
+LocalizationTable.cs	respawn.word.off	off	꺼짐
+LocalizationTable.cs	respawn.later	{0} also sets Respawn.DynamicMode and wins: take that line out of it.	{0} 파일에도 Respawn.DynamicMode가 설정되어 있어 그 값이 우선합니다. 해당 파일에서 그 줄을 삭제하세요.
+LocalizationTable.cs	host.builds	New game build	새 게임 빌드
+LocalizationTable.cs	untested.title	Untested game builds	테스트하지 않은 게임 빌드
+LocalizationTable.cs	untested.what	Builds newer than this repack knows ({1}) that this PC's server lets in anyway, at the players' own risk (crashes, disconnects, visual bugs). Only newer {0} builds can be added. A repack update that knows a build removes it here.	이 리팩이 지원하는 빌드({1})보다 새롭지만 이 PC의 서버에서 접속을 허용한 빌드입니다. 비정상 종료, 연결 끊김, 화면 오류가 발생할 수 있습니다. {0} 계열의 더 최신 빌드만 추가할 수 있습니다. 리팩 업데이트에서 해당 빌드를 지원하면 이 목록에서 자동으로 제거됩니다.
+LocalizationTable.cs	untested.list	Let in now:	현재 접속이 허용된 빌드:
+LocalizationTable.cs	untested.none	None: only the builds this repack knows are let in.	없음: 이 리팩에서 지원하는 빌드만 접속할 수 있습니다.
+LocalizationTable.cs	untested.build	Build number (for example 70700):	빌드 번호 (예: 70700):
+LocalizationTable.cs	untested.add	Allow	허용
+LocalizationTable.cs	untested.remove	Stop letting in the selected build	선택한 빌드의 접속 차단
+LocalizationTable.cs	build.untested.host	Let players on build {0} into this PC's server? This repack has not been tested with that build yet (it knows {1}).\n\nThey play AT THEIR OWN RISK: the game can crash or disconnect, and some things can look or work wrong (visual bugs, missing or odd game data). Tell them to report problems in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nLet build {0} in?	이 PC의 서버에 빌드 {0}을 사용하는 플레이어의 접속을 허용할까요? 이 리팩은 해당 빌드를 아직 테스트하지 않았습니다. 현재 지원하는 빌드는 {1}입니다.\n\n플레이어는 비정상 종료, 연결 끊김, 화면 오류, 게임 데이터 누락 등의 문제를 겪을 수 있습니다. 문제가 있으면 Discord의 #bug-report 채널에 제보하도록 안내하세요.\n\n보통 이 빌드용 리팩 업데이트가 곧 나오며, 업데이트가 이 임시 설정을 대체합니다.\n\n빌드 {0}의 접속을 허용할까요?
+LocalizationTable.cs	untested.bad	\"{0}\" is not a build number. Type only the last number of the game version, for example 70700.	\"{0}\"은(는) 빌드 번호가 아닙니다. 게임 버전의 마지막 숫자만 입력하세요. 예: 70700.
+LocalizationTable.cs	untested.have	Build {0} is already let in.	빌드 {0}의 접속은 이미 허용되어 있습니다.
+LocalizationTable.cs	untested.notnewer	Build {0} can't be added: only {1} builds newer than {2} can be played untested. Older builds: update the game with Battle.net.	빌드 {0}을 추가할 수 없습니다. 테스트하지 않은 빌드는 {2}보다 새로운 {1} 계열만 사용할 수 있습니다. 더 오래된 빌드라면 Battle.net에서 게임을 업데이트하세요.
+LocalizationTable.cs	untested.added	Build {0} is let in after the server restarts.	서버를 다시 시작하면 빌드 {0}의 접속이 허용됩니다.
+LocalizationTable.cs	untested.removed	Build {0} is no longer let in after the server restarts.	서버를 다시 시작하면 빌드 {0}은 더 이상 접속할 수 없습니다.
+LocalizationTable.cs	untested.restart	Changes take effect when the server restarts (the launcher restarts a running server when you close this window).	변경 사항은 서버를 다시 시작하면 적용됩니다. 이 창을 닫으면 런처가 실행 중인 서버를 다시 시작합니다.
+LocalizationTable.cs	ai.tier.cpu	No graphics card	그래픽 카드 없음
+LocalizationTable.cs	ai.tier.low	Low	낮음
+LocalizationTable.cs	ai.tier.med	Medium	중간
+LocalizationTable.cs	ai.tier.high	High	높음
+LocalizationTable.cs	ai.need.cpu	any PC	모든 PC
+LocalizationTable.cs	ai.need.card	card {0} GB+	그래픽 메모리 {0}GB 이상
+LocalizationTable.cs	ai.box	Bots	봇
+LocalizationTable.cs	ai.box.on	On: {0}	켜짐: {0}
+LocalizationTable.cs	ai.box.off	Off (click to set up)	꺼짐 (클릭하여 설정)
+LocalizationTable.cs	ai.box.other	On (from another folder)	켜짐 (다른 폴더에서 실행 중)
+LocalizationTable.cs	ai.suggested	suggested	권장
+LocalizationTable.cs	ai.pc.card	This PC: graphics card {0} GB, memory {1} GB. Suggested: {2}.	이 PC: 그래픽 메모리 {0}GB, 시스템 메모리 {1}GB. 권장: {2}.
+LocalizationTable.cs	ai.pc.nocard	This PC: graphics card not found, memory {0} GB. Suggested: {1}.	이 PC: 그래픽 카드 감지 안 됨, 시스템 메모리 {0}GB. 권장: {1}.
+LocalizationTable.cs	ai.what	Bots talk like players: they answer whispers and party chat, remember you, like or dislike you, and do what you ask when they want to (fight, cast spells, follow, sit, dance...). Pick what this PC can run.	봇이 플레이어처럼 대화합니다. 귓속말과 파티 채팅에 답하고, 여러분을 기억하며, 좋아하거나 싫어하기도 합니다. 마음이 내키면 전투, 주문 시전, 따라가기, 앉기, 춤추기 같은 요청도 들어줍니다. 이 PC에서 실행할 수 있는 옵션을 고르세요.
+LocalizationTable.cs	ai.swear	Bots may swear (rude words only, never slurs)	봇의 욕설 허용 (일반 욕설만 허용하며 혐오 표현은 제외)
+LocalizationTable.cs	ai.on.download	Download and turn on	다운로드하고 켜기
+LocalizationTable.cs	ai.on	Turn on	켜기
+LocalizationTable.cs	ai.on.change	Apply the change	변경 사항 적용
+LocalizationTable.cs	ai.on.again	Check and turn on	확인 후 켜기
+LocalizationTable.cs	ai.off	Turn off	끄기
+LocalizationTable.cs	ai.remove	Remove models	모델 제거
+LocalizationTable.cs	ai.state.on	Bot chat is on: {0} ({1})	봇 채팅 켜짐: {0} ({1})
+LocalizationTable.cs	ai.state.off	Bot chat is off	봇 채팅 꺼짐
+LocalizationTable.cs	ai.state.oldchat	The old bot chat is on ({0}): turn on bot chat to replace it	기존 봇 채팅이 켜져 있습니다({0}). 봇 채팅을 켜면 기존 채팅을 대체합니다.
+LocalizationTable.cs	ai.run.on	Running now.	현재 실행 중입니다.
+LocalizationTable.cs	ai.state.other	Bot chat is running from another folder	다른 폴더에서 봇 채팅이 실행 중입니다.
+LocalizationTable.cs	ai.run.other	A chat program from another folder answers for the bots: {0}, {1} at a time. Turn off stops it.	다른 폴더의 채팅 프로그램이 봇 대신 답하고 있습니다. 모델: {0}, 동시 처리: {1}개. ‘끄기’를 누르면 프로그램이 중지됩니다.
+LocalizationTable.cs	ai.run.other.realmoff	A chat program from another folder is running, but this server has bot chat off, so bots don't use it. Turn off stops it.	다른 폴더에서 채팅 프로그램이 실행 중이지만 이 서버에서는 봇 채팅이 꺼져 있어 봇이 사용하지 않습니다. ‘끄기’를 누르면 프로그램이 중지됩니다.
+LocalizationTable.cs	ai.other.note	To set bot chat up here instead, press Turn off first: it stops the other chat program.	이 폴더에서 봇 채팅을 설정하려면 먼저 ‘끄기’를 눌러 다른 채팅 프로그램을 중지하세요.
+LocalizationTable.cs	ai.other.ask	A chat program from another folder already answers for the bots. Press Turn off first (it stops that program), then press this button again.	다른 폴더의 채팅 프로그램이 이미 봇 대신 답하고 있습니다. 먼저 ‘끄기’를 눌러 해당 프로그램을 중지한 뒤 이 버튼을 다시 누르세요.
+LocalizationTable.cs	ai.run.starting	Starting with the server...	서버와 함께 시작하는 중...
+LocalizationTable.cs	ai.run.withserver	They start with the server.	서버와 함께 시작됩니다.
+LocalizationTable.cs	ai.run.nopython	The server runs, but the chat program is missing: press Check and turn on.	서버는 실행 중이지만 채팅 프로그램을 찾을 수 없습니다. ‘확인 후 켜기’를 누르세요.
+LocalizationTable.cs	ai.run.realmoff	The server setting is off: press Check and turn on.	서버에서 이 설정이 꺼져 있습니다. ‘확인 후 켜기’를 누르세요.
+LocalizationTable.cs	ai.download	Turning it on downloads what is missing: Ollama (about 1 GB, ollama.com), the model ({0} GB) and a small Python (about 11 MB, python.org). All free.	기능을 켜면 설치되지 않은 항목만 다운로드합니다. Ollama(약 1GB, ollama.com), 모델({0}GB), 경량 Python(약 11MB, python.org)은 모두 무료입니다.
+LocalizationTable.cs	ai.kept	The setting is kept: bot chat starts with the server until you turn it off.	설정은 저장됩니다. 기능을 끄기 전까지 봇 채팅은 서버와 함께 시작됩니다.
+LocalizationTable.cs	ai.local	Everything runs on this PC: nothing you say to bots is sent anywhere. Ollama runs only while the server runs.	모든 작업은 이 PC에서 실행됩니다. 봇에게 보낸 메시지는 외부로 전송되지 않습니다. Ollama는 서버가 실행되는 동안에만 실행됩니다.
+LocalizationTable.cs	ai.later	Note: {0} set these lines too and was read later; its lines are turned off now, a copy is kept as .bak.	참고: {0} 파일에도 같은 설정이 있었고 나중에 읽혔습니다. 해당 줄을 비활성화했으며 원래 파일은 .bak으로 보관했습니다.
+LocalizationTable.cs	ai.guide	Guide: what to ask bots, licences, by hand	가이드: 봇에게 할 수 있는 요청, 라이선스, 수동 설정
+LocalizationTable.cs	ai.step.check	Looking for Ollama...	Ollama를 찾는 중...
+LocalizationTable.cs	ai.step.download	Downloading Ollama...	Ollama를 다운로드하는 중...
+LocalizationTable.cs	ai.step.install	Installing Ollama (a minute or two)...	Ollama를 설치하는 중입니다. 1~2분 정도 걸립니다...
+LocalizationTable.cs	ai.step.starting	Starting Ollama...	Ollama를 시작하는 중...
+LocalizationTable.cs	ai.step.model	Downloading the model {0}...	{0} 모델을 다운로드하는 중...
+LocalizationTable.cs	ai.step.python	Downloading Python for the chat program...	채팅 프로그램에 필요한 Python을 다운로드하는 중...
+LocalizationTable.cs	ai.step.verify	Checking the download...	다운로드한 파일을 확인하는 중...
+LocalizationTable.cs	ai.step.saving	Saving the server setting...	서버 설정을 저장하는 중...
+LocalizationTable.cs	ai.step.remove	Removing {0}...	{0} 제거 중...
+LocalizationTable.cs	ai.mb	{0} of {1} MB	{0} / {1}MB
+LocalizationTable.cs	ai.retry	Download stopped ({3}): trying again ({0} of {1}) in {2} s...	다운로드가 중단되었습니다({3}). {2}초 후 다시 시도 중({0}/{1})...
+LocalizationTable.cs	ai.short	the connection closed at {0} of {1} MB	{1}MB 중 {0}MB를 받은 시점에 연결이 끊겼습니다.
+LocalizationTable.cs	ai.err.signed	The downloaded Ollama installer is not signed by Ollama ({0}), so it was not run and was deleted. Press the button again, or install Ollama yourself from ollama.com.	다운로드한 설치 파일에 Ollama의 서명이 없어({0}) 실행하지 않고 삭제했습니다. 버튼을 다시 누르거나 ollama.com에서 직접 Ollama를 설치하세요.
+LocalizationTable.cs	ai.err.unsigned	no valid signature	유효한 서명 없음
+LocalizationTable.cs	ai.needrepack	This launcher is not in the WoW Forever folder, so it has no server here to set up. Open WoWForeverLauncher.exe in the main WoW Forever folder (the one with the repack folder) to turn bot chat on.	런처가 WoW Forever 폴더에 있지 않아 이곳에서 설정할 서버를 찾을 수 없습니다. 봇 채팅을 켜려면 repack 폴더가 들어 있는 WoW Forever 기본 폴더에서 WoWForeverLauncher.exe를 여세요.
+LocalizationTable.cs	ai.done.on	Bot chat is on: {0} ({1}).	봇 채팅을 켰습니다: {0} ({1}).
+LocalizationTable.cs	ai.done.off	Bot chat is off.	봇 채팅을 껐습니다.
+LocalizationTable.cs	ai.done.removed	Bot chat is off and the models are removed. Ollama itself stays installed (Windows Settings, Apps removes it).	봇 채팅을 끄고 모델을 제거했습니다. Ollama는 그대로 설치되어 있으며 Windows의 ‘설정 > 앱’에서 제거할 수 있습니다.
+LocalizationTable.cs	ai.done.next	It takes effect when the server starts.	서버를 시작하면 적용됩니다.
+LocalizationTable.cs	ai.done.next.restart	It takes effect when the server restarts.	서버를 다시 시작하면 적용됩니다.
+LocalizationTable.cs	ai.ask.restart	The server is running. Restart it now so the bots use this? Players in the game are disconnected for about a minute.	서버가 실행 중입니다. 봇에 변경 사항을 적용하도록 지금 다시 시작할까요? 플레이 중인 사용자의 연결이 약 1분간 끊깁니다.
+LocalizationTable.cs	ai.ask.remove	Turn bot chat off and remove the downloaded models and Python to free disk space?	디스크 공간을 확보하기 위해 봇 채팅을 끄고 다운로드한 모델과 Python을 제거할까요?
+LocalizationTable.cs	ai.ask.cancel	A bot chat download is running. Stop it and close? What is downloaded so far is kept.	봇 채팅에 필요한 파일을 다운로드 중입니다. 중지하고 닫을까요? 지금까지 받은 파일은 유지됩니다.
+LocalizationTable.cs	ai.cancelled	Stopped. Press the button again to continue; finished downloads are kept.	중지했습니다. 계속하려면 버튼을 다시 누르세요. 다운로드가 끝난 파일은 유지됩니다.
+LocalizationTable.cs	ai.err.noserve	Ollama is installed but does not answer. Start Ollama from the Start menu and try again.	Ollama가 설치되어 있지만 응답하지 않습니다. 시작 메뉴에서 Ollama를 실행한 뒤 다시 시도하세요.
+LocalizationTable.cs	ai.err.install	Ollama's installer did not finish (code {0}). You can install it from ollama.com yourself, then press the button again.	Ollama 설치가 완료되지 않았습니다(코드 {0}). ollama.com에서 직접 설치한 다음 버튼을 다시 누르세요.
+LocalizationTable.cs	chat.err.pull	The model download failed: {0}	모델 다운로드에 실패했습니다: {0}
+LocalizationTable.cs	chat.retry	The connection broke off ({0}). Trying again in {1} s (try {2} of {3})...	연결이 끊겼습니다({0}). {1}초 후 다시 시도합니다({2}/{3})...
+LocalizationTable.cs	chat.err.download	Ollama could not be downloaded: {0} Press the button again later; it carries on where it stopped.	Ollama를 다운로드하지 못했습니다: {0} 나중에 버튼을 다시 누르면 중단된 지점부터 이어서 받습니다.
+LocalizationTable.cs	chat.err.short	the download stopped at {0} of {1} MB.	{1}MB 중 {0}MB를 받은 시점에 다운로드가 중단됐습니다.
+LocalizationTable.cs	chat.ask.remove	Remove the downloaded llama3.2 models to free disk space? Bot chat is switched off too.	디스크 공간을 확보하기 위해 다운로드한 llama3.2 모델을 제거할까요? 봇 채팅도 함께 꺼집니다.
+LocalizationTable.cs	chat.ask.cancel	Stop now? What is downloaded so far is kept.	지금 중지할까요? 지금까지 받은 파일은 유지됩니다.
+LocalizationTable.cs	ai.err.pull	The model {0} could not be downloaded: {1}. A newer Ollama may be needed (ollama.com).	{0} 모델을 다운로드하지 못했습니다: {1}. 더 최신 버전의 Ollama가 필요할 수 있습니다(ollama.com).
+LocalizationTable.cs	ai.err.python	Python could not be set up ({0}). Check the internet connection and press the button again.	Python을 설정하지 못했습니다({0}). 인터넷 연결을 확인하고 버튼을 다시 누르세요.
+LocalizationTable.cs	btn.host	Host for friends	친구 서버 호스팅
+LocalizationTable.cs	btn.hostset	Host for friends...	친구 서버 호스팅...
+LocalizationTable.cs	set.host.on	On: friends can join \"{0}\"	켜짐: 친구가 \"{0}\" 서버에 참가할 수 있습니다.
+LocalizationTable.cs	host.start	Start the server on the Server tab: friends can join while it runs.	서버 탭에서 서버를 시작하세요. 서버가 실행되는 동안 친구들이 참가할 수 있습니다.
+LocalizationTable.cs	set.host.off	Off: only this PC plays here	꺼짐: 이 PC에서만 플레이할 수 있습니다.
+LocalizationTable.cs	set.host.needinstall	Finish the install (Install.cmd) to host	호스팅하려면 설치를 마치세요(Install.cmd).
+LocalizationTable.cs	host.needinstall	Host for friends needs this PC's own server, and its install has not finished. Run Install.cmd in the main folder and let it finish; then Host for friends works here.	친구 서버 호스팅에는 이 PC의 서버가 필요하지만 아직 설치가 끝나지 않았습니다. 기본 폴더에서 Install.cmd를 실행해 설치를 마치면 호스팅할 수 있습니다.
+LocalizationTable.cs	host.needfiles	Host for friends needs the repack's files next to the launcher (repack\\HostForOthers.ps1 is missing). Open WoWForeverLauncher.exe from the main repack folder, or unpack the whole zip again.	친구 서버 호스팅에 필요한 리팩 파일이 런처 옆에 없습니다(repack\\HostForOthers.ps1 누락). 리팩의 기본 폴더에서 WoWForeverLauncher.exe를 열거나 ZIP 전체의 압축을 다시 푸세요.
+LocalizationTable.cs	info.code	Friends can join: Host for friends shows the code	친구가 참가할 수 있습니다. 참가 코드는 ‘친구 서버 호스팅’에서 확인하세요.
+LocalizationTable.cs	host.title	Host for friends (beta)	친구 서버 호스팅 (베타)
+LocalizationTable.cs	host.state.off	Only this PC can play on your server	이 PC에서만 서버에 접속해 플레이할 수 있습니다.
+LocalizationTable.cs	host.state.on	Friends can join \"{0}\"	친구가 \"{0}\" 서버에 참가할 수 있습니다.
+LocalizationTable.cs	host.name	My server name (your friends see it in their launcher)	내 서버 이름 (친구의 런처에 표시됩니다)
+LocalizationTable.cs	host.name.note	Change it any time; the code changes with it.	언제든 바꿀 수 있으며, 이름을 바꾸면 코드도 바뀝니다.
+LocalizationTable.cs	host.what	Turn this on and your launcher makes a join code. Send the code to a friend: they paste it into Join a friend in their launcher and are on your server, no files or settings to swap. Off puts everything back.	호스팅을 켜면 런처가 참가 코드를 만듭니다. 친구에게 코드를 보내세요. 친구는 자신의 런처에서 ‘친구 서버에 참가’에 코드를 붙여넣기만 하면 됩니다. 파일을 주고받거나 설정을 바꿀 필요가 없습니다. 끄면 이전 상태로 돌아갑니다.
+LocalizationTable.cs	host.code	Join code: send it to your friends (Discord, a message)	참가 코드: Discord나 메시지로 친구에게 보내세요.
+LocalizationTable.cs	host.copy	Copy	복사
+LocalizationTable.cs	host.copied	The code is copied. Paste it into a message to your friend.	코드를 복사했습니다. 친구에게 보낼 메시지에 붙여넣으세요.
+LocalizationTable.cs	host.where	Internet address {0}, home network {1}	인터넷 주소 {0}, 홈 네트워크 {1}
+LocalizationTable.cs	host.on	Turn on	켜기
+LocalizationTable.cs	host.off	Turn off	끄기
+LocalizationTable.cs	host.safety	Friends get only the game ports of this PC (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. The code holds your internet address: give it only to people you trust.	친구는 이 PC의 게임 포트(1119, 8081, 8085)에만 접속할 수 있습니다. 데이터베이스는 외부에 공개되지 않고 인증서의 개인 키도 이 PC에만 보관됩니다. 참가 코드에는 인터넷 주소가 들어 있으니 믿을 수 있는 사람에게만 보내세요.
+LocalizationTable.cs	host.accounts	Each friend needs an account on your server: Server tab, Create account. Give the code only to people you trust.	친구마다 이 서버의 계정이 필요합니다. 서버 탭의 ‘계정 만들기’에서 만들어 주세요. 코드는 믿을 수 있는 사람에게만 보내세요.
+LocalizationTable.cs	host.ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet: in Windows Firewall, and in your router when it allows that. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	친구가 이 서버에 참가하도록 허용할까요?\n\nWindows 방화벽에서 이 PC의 로그인 및 월드 포트(TCP 1119, 8081, 8085)를 인터넷에 열고, 공유기가 허용하면 공유기에서도 포트를 엽니다. 데이터베이스는 외부에 공개하지 않습니다. Windows에서 한 번 권한을 요청합니다.\n\n코드는 믿을 수 있는 사람에게만 보내세요. 호스팅은 여기서 언제든 끌 수 있습니다.
+LocalizationTable.cs	host.step.script	Setting up the server for friends (Windows asks for permission)...	친구가 접속할 수 있도록 서버를 설정하는 중입니다. Windows에서 권한을 요청합니다...
+LocalizationTable.cs	host.step.router	Asking your router to open the ports...	공유기에 포트 개방을 요청하는 중...
+LocalizationTable.cs	host.step.address	Checking your internet address...	인터넷 주소를 확인하는 중...
+LocalizationTable.cs	host.done.on	Done: send the code to your friends	설정이 끝났습니다. 참가 코드를 친구에게 보내세요.
+LocalizationTable.cs	host.done.off	Done: only this PC can play on the server again. The ports are closed again.	호스팅을 껐습니다. 이제 이 PC에서만 플레이할 수 있으며, 열었던 포트는 다시 닫혔습니다.
+LocalizationTable.cs	host.failed	That did not work	설정하지 못했습니다.
+LocalizationTable.cs	host.err.script	The setup stopped: {0}	설정이 중단되었습니다: {0}
+LocalizationTable.cs	host.err.nocode	No code could be made: the internet address or certs\\ca.pem is missing.	인터넷 주소 또는 certs\\ca.pem 파일이 없어 코드를 만들지 못했습니다.
+LocalizationTable.cs	host.router.ok	Your router opened the ports by itself. Friends on the internet and in your home network can join.	공유기에서 포트가 자동으로 열렸습니다. 친구는 인터넷이나 홈 네트워크에서 참가할 수 있습니다.
+LocalizationTable.cs	host.router.manual	Your router did not open the ports by itself. Friends in your home network can join now; for friends on the internet forward TCP 1119, 8081 and 8085 to {0} in your router (Port forwarding / Virtual server).	공유기에서 포트가 자동으로 열리지 않았습니다. 같은 홈 네트워크에 있는 친구는 지금 참가할 수 있습니다. 인터넷으로 참가하려면 공유기의 ‘포트 포워딩’ 또는 ‘가상 서버’에서 TCP 1119, 8081, 8085를 {0}(으)로 전달하도록 설정하세요.
+LocalizationTable.cs	host.cgnat	Your internet provider shares one internet address between many homes (CGNAT), so friends on the internet cannot reach this PC. Friends in your home network can join. For others: Turn off, Turn on again and pick Radmin VPN / ZeroTier.	인터넷 제공업체가 여러 가정에 하나의 인터넷 주소를 공유하는 방식(CGNAT)을 사용해 인터넷에서 이 PC에 직접 접속할 수 없습니다. 같은 홈 네트워크에 있는 친구는 참가할 수 있습니다. 그 외 친구와 플레이하려면 호스팅을 껐다가 다시 켜면서 Radmin VPN / ZeroTier를 선택하세요.
+LocalizationTable.cs	host.newaddress	Your internet address changed since last time, so the code changed too. Send your friends the new one.	지난번 이후 인터넷 주소가 바뀌어 참가 코드도 달라졌습니다. 친구에게 새 코드를 보내세요.
+LocalizationTable.cs	host.restart	The server restarts when you close this window, so it uses the new settings.	이 창을 닫으면 서버가 다시 시작되고 새 설정이 적용됩니다.
+LocalizationTable.cs	host.ask.way	How do you want friends to reach your server?\n\nYes: Cloudflare tunnel (recommended). Nothing to set up in your router; a new code each time you turn it on.\n\nNo: port forwarding. Your router has to forward TCP 1119, 8081 and 8085 to this PC.\n\nCancel: do nothing.	친구가 어떤 방식으로 서버에 접속하도록 할까요?\n\n예: Cloudflare 터널(권장). 공유기를 설정할 필요가 없으며, 켤 때마다 새 코드가 만들어집니다.\n\n아니요: 포트 포워딩. 공유기에서 TCP 1119, 8081, 8085를 이 PC로 전달하도록 설정해야 합니다.\n\n취소: 아무것도 변경하지 않습니다.
+LocalizationTable.cs	host.ask.way.tunnelonly	Friends will reach your server through a Cloudflare tunnel (nothing to set up in your router; a new code each time you turn it on).\n\nPress OK to continue.	친구는 Cloudflare 터널로 서버에 접속합니다. 공유기를 설정할 필요가 없으며, 켤 때마다 새 코드가 만들어집니다.\n\n계속하려면 ‘확인’을 누르세요.
+LocalizationTable.cs	host.what.all	Turn this on and your launcher makes one join code for every way in: your home network, Radmin VPN / ZeroTier when it is on, your internet address (the router ports) and a Cloudflare tunnel as a backup. Your friend pastes the code into Join a friend; their launcher uses the first way that gets through.	호스팅을 켜면 런처가 모든 접속 방법을 담은 참가 코드 하나를 만듭니다. 홈 네트워크, 연결된 Radmin VPN / ZeroTier, 인터넷 주소(공유기 포트), 예비 Cloudflare 터널이 포함됩니다. 친구가 ‘친구 서버에 참가’에 코드를 붙여넣으면 런처가 가장 먼저 연결되는 방법을 사용합니다.
+LocalizationTable.cs	host.ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened: in Windows Firewall, and in your router when it allows that. A Cloudflare tunnel is opened too, as a backup. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	친구가 이 서버에 참가하도록 허용할까요?\n\nWindows 방화벽에서 이 PC의 로그인 및 월드 포트(TCP 1119, 8081, 8085)를 열고, 공유기가 허용하면 공유기에서도 포트를 엽니다. 예비 연결로 Cloudflare 터널도 엽니다. 데이터베이스는 외부에 공개하지 않습니다. Windows에서 한 번 권한을 요청합니다.\n\n코드는 믿을 수 있는 사람에게만 보내세요. 호스팅은 여기서 언제든 끌 수 있습니다.
+LocalizationTable.cs	host.all.router.ok	Router: ports opened.	공유기: 포트가 열렸습니다.
+LocalizationTable.cs	host.all.router.manual	Router: ports not opened by itself (forward TCP 1119, 8081, 8085 to {0} for the direct way).	공유기: 포트가 자동으로 열리지 않았습니다. 직접 연결하려면 TCP 1119, 8081, 8085를 {0}(으)로 전달하세요.
+LocalizationTable.cs	host.all.cgnat	Your provider shares one internet address (CGNAT): no direct way from the internet.	인터넷 제공업체가 주소를 공유합니다(CGNAT). 인터넷에서 직접 접속할 수 없습니다.
+LocalizationTable.cs	host.all.vpn	{0}: on, friends in your network get in through it.	{0}: 켜짐. 같은 네트워크의 친구가 이 방식으로 참가할 수 있습니다.
+LocalizationTable.cs	host.all.novpn	Friends in Russia who cannot get in: both install Radmin VPN, join one network, then Turn off and on here.	러시아에 있는 친구가 참가하지 못한다면 두 사람 모두 Radmin VPN을 설치하고 같은 네트워크에 접속한 뒤, 여기서 호스팅을 껐다가 다시 켜세요.
+LocalizationTable.cs	host.all.tunnel.no	Cloudflare backup: off ({0}).	예비 Cloudflare 연결: 꺼짐 ({0}).
+LocalizationTable.cs	host.all.blocked	cannot be reached from here	이 네트워크에서 접속할 수 없음
+LocalizationTable.cs	host.where.cf	Cloudflare backup	예비 Cloudflare 연결
+LocalizationTable.cs	join.err.allways	No way to {0} got through: {1}\n\nIf you are in Russia (or behind a strict network): you and your friend both install Radmin VPN (free, radmin-vpn.com) and join the same network. Your friend turns hosting off and on and sends you the new code.	어떤 방법으로도 {0}에 연결할 수 없습니다: {1}\n\n러시아에 있거나 접속이 제한된 네트워크를 사용한다면 두 사람 모두 Radmin VPN(무료, radmin-vpn.com)을 설치하고 같은 네트워크에 접속하세요. 서버를 호스팅하는 친구가 호스팅을 껐다가 다시 켠 후 새 코드를 보내면 됩니다.
+LocalizationTable.cs	host.vpn.none	No Radmin VPN, ZeroTier, Tailscale or Hamachi network is on on this PC.\n\nInstall Radmin VPN (free, radmin-vpn.com), create a network, give your friends its name and password, and wait until it says you are connected. Then press Turn on again.	이 PC가 Radmin VPN, ZeroTier, Tailscale 또는 Hamachi 네트워크에 연결되어 있지 않습니다.\n\nRadmin VPN(무료, radmin-vpn.com)을 설치해 네트워크를 만들고, 이름과 비밀번호를 친구에게 알려 주세요. 연결됐다는 표시가 나오면 ‘켜기’를 다시 누르세요.
+LocalizationTable.cs	host.vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) are allowed in Windows Firewall (Windows asks for permission once); the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	친구가 {0}을 통해 이 서버에 참가하도록 허용할까요?\n\n친구는 {0} 네트워크의 {1} 주소로 이 PC에 접속합니다. Windows 방화벽에서 로그인 및 월드 포트(TCP 1119, 8081, 8085)를 허용합니다. Windows에서 한 번 권한을 요청하며, 데이터베이스와 공유기 설정은 그대로 유지됩니다.\n\n친구도 같은 {0} 네트워크에 접속해야 합니다.
+LocalizationTable.cs	host.vpn.ok	Friends in your {0} network can join now with the code.	같은 {0} 네트워크의 친구가 이제 코드로 참가할 수 있습니다.
+LocalizationTable.cs	host.where.vpn	Shared network address {0}, home network {1}	공유 네트워크 주소 {0}, 홈 네트워크 {1}
+LocalizationTable.cs	host.what.vpn	Turn this on and your launcher makes a join code with this PC's Radmin VPN / ZeroTier address. Friends in the same network paste it into Join a friend and are on your server. No router setup and no Cloudflare.	호스팅을 켜면 런처가 이 PC의 Radmin VPN / ZeroTier 주소가 담긴 참가 코드를 만듭니다. 같은 네트워크에 있는 친구가 ‘친구 서버에 참가’에 코드를 붙여넣으면 접속할 수 있습니다. 공유기 설정이나 Cloudflare가 필요하지 않습니다.
+LocalizationTable.cs	host.safety.vpn	Only people in your Radmin VPN / ZeroTier network can reach the game ports (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. Give the code only to people you trust.	같은 Radmin VPN / ZeroTier 네트워크의 사용자만 게임 포트(1119, 8081, 8085)에 접속할 수 있습니다. 데이터베이스는 외부에 공개되지 않고 인증서의 개인 키도 이 PC에만 보관됩니다. 코드는 믿을 수 있는 사람에게만 보내세요.
+LocalizationTable.cs	host.mode.direct	Port forwarding	포트 포워딩
+LocalizationTable.cs	host.mode.note	Port forwarding: for a router that forwards TCP 1119, 8081 and 8085 to this PC. Press it again for the tunnel (no router setup).	포트 포워딩: TCP 1119, 8081, 8085를 이 PC로 전달하는 공유기에 사용합니다. 다시 누르면 공유기 설정이 필요 없는 터널 방식으로 전환합니다.
+LocalizationTable.cs	tunnel.what	Turn this on and your launcher opens a tunnel through Cloudflare and makes a join code. Send the code to a friend: they paste it into Join a friend and are on your server. Nothing to set up in your router.	호스팅을 켜면 런처가 Cloudflare 터널을 열고 참가 코드를 만듭니다. 친구에게 코드를 보내세요. 친구는 ‘친구 서버에 참가’에 코드를 붙여넣으면 접속할 수 있습니다. 공유기를 설정할 필요는 없습니다.
+LocalizationTable.cs	tunnel.safety	The tunnel goes out from this PC to Cloudflare, so no port is opened in your router or firewall and your home address is not in the code. Friends reach only the game ports; the database stays closed.	터널은 이 PC에서 Cloudflare로 연결되므로 공유기나 방화벽에 포트를 열지 않으며, 참가 코드에 집의 인터넷 주소가 들어가지 않습니다. 친구는 게임 포트에만 접속할 수 있고 데이터베이스에는 접속할 수 없습니다.
+LocalizationTable.cs	tunnel.ask.on	Let friends join this server?\n\nYour launcher starts Cloudflare's free tunnel program (cloudflared, downloaded once, about 55 MB). It connects out to Cloudflare, so your router and firewall stay closed. It runs only while hosting is on.\n\nThe code changes each time you turn this on. Only give it to people you trust.	친구가 이 서버에 참가하도록 허용할까요?\n\n런처가 Cloudflare의 무료 터널 프로그램인 cloudflared를 실행합니다. 약 55MB를 한 번만 다운로드합니다. 프로그램이 Cloudflare로 연결하므로 공유기와 방화벽의 포트를 열 필요가 없습니다. 호스팅이 켜져 있을 때만 실행됩니다.\n\n호스팅을 켤 때마다 코드가 바뀝니다. 믿을 수 있는 사람에게만 보내세요.
+LocalizationTable.cs	tunnel.step.download	Downloading the tunnel program (once, about 55 MB): {0}%	터널 프로그램 다운로드 중 (약 55MB, 최초 1회): {0}%
+LocalizationTable.cs	tunnel.step.open	Opening the tunnel...	터널을 여는 중...
+LocalizationTable.cs	tunnel.step.close	Closing the tunnel...	터널을 닫는 중...
+LocalizationTable.cs	tunnel.ok	The tunnel is open. Friends anywhere can join while this PC and the server run.	터널이 열렸습니다. 이 PC와 서버가 실행되는 동안 친구는 어디서든 참가할 수 있습니다.
+LocalizationTable.cs	tunnel.done.off	Done: the tunnel is closed and only this PC can play on the server again.	터널을 닫았습니다. 이제 이 PC에서만 서버에 접속할 수 있습니다.
+LocalizationTable.cs	tunnel.where	Through Cloudflare: {0} (your home address stays hidden)	Cloudflare 경유: {0} (집의 인터넷 주소는 공개되지 않음)
+LocalizationTable.cs	tunnel.newcode	The tunnel had to reconnect and got a new name, so the code changed. Send your friends the new one.	터널을 다시 연결하면서 이름이 바뀌어 참가 코드도 달라졌습니다. 친구에게 새 코드를 보내세요.
+LocalizationTable.cs	tunnel.err.ended	The tunnel closed by itself. Press Turn on to open a new one.	터널이 예기치 않게 닫혔습니다. ‘켜기’를 눌러 새 터널을 여세요.
+LocalizationTable.cs	tunnel.err.download	The tunnel program could not be downloaded ({0}). Check your internet connection and try again.	터널 프로그램을 다운로드하지 못했습니다({0}). 인터넷 연결을 확인한 뒤 다시 시도하세요.
+LocalizationTable.cs	tunnel.err.gaveup	Cloudflare did not keep the tunnel open after several tries. Try again later, or use Port forwarding.	여러 번 시도했지만 Cloudflare 터널 연결을 유지하지 못했습니다. 나중에 다시 시도하거나 포트 포워딩을 사용하세요.
+LocalizationTable.cs	tunnel.step.check	Checking that Cloudflare can be reached...	Cloudflare에 연결할 수 있는지 확인하는 중...
+LocalizationTable.cs	tunnel.err.blocked	Cloudflare tunnels cannot be reached from your network (it may be blocked where you are). Pick Shared VPN (Radmin VPN / ZeroTier) or Port forwarding under Connection instead.	현재 네트워크에서 Cloudflare 터널에 접속할 수 없습니다. 지역에 따라 차단되어 있을 수 있습니다. ‘연결 방식’에서 ‘공유 VPN(Radmin VPN / ZeroTier)’ 또는 ‘포트 포워딩’을 선택하세요.
+LocalizationTable.cs	tunnel.err.noname	Cloudflare gave no tunnel name within a minute. Check your internet connection and try again.	1분 안에 Cloudflare에서 터널 이름을 받지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도하세요.
+LocalizationTable.cs	host.pick.title	Connection: how friends reach your server	연결 방식: 친구가 서버에 접속하는 방법
+LocalizationTable.cs	host.pick.auto	Automatic	자동
+LocalizationTable.cs	host.pick.tunnel	Cloudflare tunnel	Cloudflare 터널
+LocalizationTable.cs	host.pick.direct	Port forwarding	포트 포워딩
+LocalizationTable.cs	host.pick.vpn	Shared VPN	공유 VPN
+LocalizationTable.cs	host.pick.auto.note	Every way at once in one code: home network, your internet address (the router opens the ports by itself when it can), Radmin VPN / ZeroTier when it is on, and a Cloudflare tunnel. Your friend's launcher uses the first one that gets through.	하나의 코드에 모든 연결 방법을 담습니다. 홈 네트워크, 인터넷 주소(가능하면 공유기가 자동으로 포트를 엽니다), 연결된 Radmin VPN / ZeroTier, Cloudflare 터널을 사용합니다. 친구의 런처는 가장 먼저 연결되는 방법을 선택합니다.
+LocalizationTable.cs	host.pick.noserver	Automatic, Port forwarding and Shared VPN need this PC's server folder (the one with bnetserver.conf): set it under Settings... > Folders. The Cloudflare tunnel works without it.	‘자동’, ‘포트 포워딩’, ‘공유 VPN’을 사용하려면 이 PC의 서버 폴더(bnetserver.conf가 들어 있는 폴더)가 필요합니다. ‘설정... > 폴더’에서 지정하세요. Cloudflare 터널은 서버 폴더를 지정하지 않아도 사용할 수 있습니다.
+LocalizationTable.cs	host.pick.tunnel.note	Nothing to set up: no router, no firewall rule. Cloudflare gives a new address each time you turn it on. Needs Cloudflare's port 7844 open on your network; slow or blocked in some countries.	공유기나 방화벽을 따로 설정할 필요가 없습니다. 켤 때마다 Cloudflare가 새 주소를 발급합니다. 네트워크에서 Cloudflare의 7844 포트에 연결할 수 있어야 하며, 일부 국가에서는 느리거나 차단될 수 있습니다.
+LocalizationTable.cs	host.pick.direct.note	Friends connect straight to your internet address. The router opens TCP 1119, 8081 and 8085 by itself (UPnP) or you forward them to this PC. Fastest; needs a real internet address (no CGNAT).	친구가 인터넷 주소로 직접 접속합니다. 공유기가 UPnP로 TCP 1119, 8081, 8085 포트를 자동으로 열거나, 사용자가 이 포트들을 이 PC로 전달하도록 설정해야 합니다. 가장 빠른 방식이며 CGNAT를 사용하지 않는 공인 IP 주소가 필요합니다.
+LocalizationTable.cs	host.pick.vpn.note	You and your friends join the same network in Radmin VPN, ZeroTier, Tailscale or Hamachi first. No router, no Cloudflare: works where Cloudflare is blocked.	두 사람 모두 Radmin VPN, ZeroTier, Tailscale 또는 Hamachi에서 같은 네트워크에 먼저 접속하세요. 공유기 설정이나 Cloudflare가 필요 없으며, Cloudflare가 차단된 환경에서도 작동합니다.
+LocalizationTable.cs	host.all.edge	Cloudflare's tunnel port 7844 is blocked on this network	이 네트워크에서 Cloudflare 터널 포트 7844가 차단되어 있습니다.
+LocalizationTable.cs	tunnel.err.edge	This network blocks Cloudflare's tunnel port 7844 (a firewall, antivirus, VPN or your provider), so the tunnel cannot open. Pick Port forwarding or Shared VPN under Connection, or allow cloudflared through the firewall.	방화벽, 백신, VPN 또는 인터넷 제공업체가 이 네트워크에서 Cloudflare 터널 포트 7844를 차단해 터널을 열 수 없습니다. ‘연결 방식’에서 ‘포트 포워딩’이나 ‘공유 VPN’을 선택하거나, 방화벽에서 cloudflared를 허용하세요.
+LocalizationTable.cs	tunnel.wait.name	Opening the tunnel: asking Cloudflare for an address ({0} s)...	터널 여는 중: Cloudflare에 주소 요청 중 ({0}초)...
+LocalizationTable.cs	tunnel.wait.edge	Opening the tunnel: address received, connecting to Cloudflare ({0} s)...	터널 여는 중: 주소를 받아 Cloudflare에 연결하는 중 ({0}초)...
+LocalizationTable.cs	tunnel.wait.http2	Opening the tunnel: trying again over TCP ({0} s)...	터널 여는 중: TCP로 다시 시도 중 ({0}초)...
+LocalizationTable.cs	tunnel.err.why	The tunnel did not open: {0} (details: {1}). Pick another way under Connection, or try again.	터널을 열지 못했습니다: {0} (세부 정보: {1}). ‘연결 방식’에서 다른 방법을 선택하거나 다시 시도하세요.
+LocalizationTable.cs	tunnel.err.port	Port {0} on this PC is already in use, so your friend's server cannot be reached through it. Close the program that uses it.	이 PC의 포트 {0}이(가) 이미 사용 중이어서 해당 포트로 친구의 서버에 연결할 수 없습니다. 이 포트를 사용하는 프로그램을 닫으세요.
+LocalizationTable.cs	tunnel.err.portby	Port {0} on this PC is already used by {1}, so your friend's server cannot be reached through it. Close {1} (or stop it in Task Manager, Details tab) and press Play again.	{1} 프로그램이 이 PC의 포트 {0}을 사용하고 있어 해당 포트로 친구의 서버에 연결할 수 없습니다. {1} 프로그램을 닫거나 작업 관리자의 ‘세부 정보’ 탭에서 종료한 뒤 ‘지금 플레이’를 다시 누르세요.
+LocalizationTable.cs	tunnel.err.portreserved	Windows keeps port {0} for itself right now (Hyper-V, WSL or Docker reserve ports, and that can change after a restart or a Windows update), so no program can use it. Fix: right-click Start, open Terminal (Admin) and run these two lines: net stop winnat   then   net start winnat. Then press Play again.	Windows가 현재 포트 {0}을 예약하고 있어 다른 프로그램이 사용할 수 없습니다. Hyper-V, WSL 또는 Docker에서 포트를 예약할 수 있으며, 재시작 또는 Windows 업데이트 후 예약 상태가 달라질 수 있습니다. 해결하려면 시작 버튼을 마우스 오른쪽 버튼으로 클릭해 ‘터미널(관리자)’을 열고 net stop winnat, net start winnat 순으로 실행한 뒤 ‘지금 플레이’를 다시 누르세요.
+LocalizationTable.cs	tunnel.err.noanswer	{0}'s tunnel does not answer. Is hosting still on? The code changes each time your friend turns hosting on: ask for the current one.	{0} 서버의 터널이 응답하지 않습니다. 호스팅이 아직 켜져 있나요? 친구가 호스팅을 켤 때마다 코드가 바뀌니 최신 코드를 요청하세요.
+LocalizationTable.cs	tunnel.err.serveroff	{0}'s tunnel is open but their server is not running. Ask them to start it.	{0} 서버의 터널은 열려 있지만 서버가 실행 중이 아닙니다. 친구에게 서버를 시작해 달라고 하세요.
+LocalizationTable.cs	tunnel.err.ports	{0}'s server runs only in part: port {1} does not answer yet. Wait a minute and press Join again.	{0} 서버의 일부만 작동합니다. 포트 {1}이(가) 아직 응답하지 않습니다. 1분 정도 기다린 후 ‘참가’를 다시 누르세요.
+LocalizationTable.cs	tunnel.ask.stopown	Your own server uses the same game ports as the way to \"{0}\". Stop your own server and play on \"{0}\"?	내 서버가 \"{0}\"에 연결하는 데 필요한 게임 포트를 사용 중입니다. 내 서버를 중지하고 \"{0}\" 서버에서 플레이할까요?
+LocalizationTable.cs	start.title	Welcome	환영합니다
+LocalizationTable.cs	start.head	How do you want to play?	어떤 방식으로 플레이할까요?
+LocalizationTable.cs	start.install	Install the repack	리팩 설치
+LocalizationTable.cs	start.install.what	Your own server with bots on this PC. Sets up the server and reads the maps from your WoW Forever client (20 to 40 minutes, Windows asks for permission once).	이 PC에 봇이 있는 내 서버를 설치합니다. 서버를 설정하고 WoW Forever 클라이언트에서 지도 데이터를 읽어옵니다. 20~40분이 걸리며 Windows에서 한 번 권한을 요청합니다.
+LocalizationTable.cs	start.install.download	Your own server with bots on this PC. This download is the launcher only: the button opens the download page of the full repack.	이 PC에 봇이 있는 내 서버를 설치할 수 있습니다. 현재 받은 파일은 런처 전용입니다. 버튼을 누르면 전체 리팩 다운로드 페이지를 엽니다.
+LocalizationTable.cs	start.join	Join a friend's server	친구 서버에 참가
+LocalizationTable.cs	start.join.what	Nothing is installed. Paste the join code your friend sent you and play on their server.	설치할 필요가 없습니다. 친구에게 받은 참가 코드를 붙여넣고 친구 서버에서 플레이하세요.
+LocalizationTable.cs	start.own	Use my own server	직접 구축한 서버 사용
+LocalizationTable.cs	start.own.what	Nothing is installed. For a server you built and run yourself, on this PC or another one: the launcher only connects your game to it.	설치할 필요가 없습니다. 이 PC나 다른 PC에서 직접 구축하고 실행하는 서버에 게임을 연결하는 용도입니다.
+LocalizationTable.cs	start.own.next	\"This PC (own server)\" is picked for a server on this PC. For a server on another PC press Add... on the Server tab.\n\nThe game checks your server's certificate: trust your server's ca.pem once on this PC (repack\\JOIN-A-FRIEND.md in the source, step 1). Start your server yourself, then press PLAY NOW.	이 PC에서 실행하는 서버는 \"이 PC(내 서버)\"로 선택되어 있습니다. 다른 PC의 서버를 쓰려면 서버 탭에서 ‘추가...’를 누르세요.\n\n게임이 서버 인증서를 확인하므로 이 PC에 서버의 ca.pem을 신뢰 인증서로 한 번 등록해야 합니다. 소스의 repack\\JOIN-A-FRIEND.md 1단계를 참고하세요. 서버를 직접 시작한 다음 ‘지금 플레이’를 누르세요.
+LocalizationTable.cs	start.own.start	This launcher connects to a server you run yourself, so it does not start one. Start your worldserver and bnetserver, then press PLAY NOW.	런처는 직접 관리하는 서버에 게임을 연결하기만 하며 서버를 시작하지는 않습니다. worldserver와 bnetserver를 직접 시작한 다음 ‘지금 플레이’를 누르세요.
+LocalizationTable.cs	start.join.start	This launcher only joins friends' servers, so there is no server here to start.	이 런처는 친구 서버에 접속하는 용도로 설정되어 있어 여기서 시작할 서버가 없습니다.
+LocalizationTable.cs	start.getrepack	For your own server with bots, download the full repack. Open its download page now?	봇이 있는 내 서버를 사용하려면 전체 리팩이 필요합니다. 지금 다운로드 페이지를 열까요?
+LocalizationTable.cs	start.askinstall	Install the repack now? It sets up your own server with bots on this PC (20 to 40 minutes, Windows asks for permission once).	지금 리팩을 설치할까요? 이 PC에 봇이 있는 내 서버를 설정합니다. 20~40분이 걸리며 Windows에서 한 번 권한을 요청합니다.
+LocalizationTable.cs	moved.status	This folder was moved (it was installed in {0}). Please run Install.cmd once.	폴더 위치가 바뀌었습니다(설치 위치: {0}). Install.cmd를 한 번 실행하세요.
+LocalizationTable.cs	moved.ask	This folder was moved. It was installed in {0} and is now in {1}.\n\nPlease run Install.cmd once in this folder. It keeps your characters and bots, and puts the new place into the server settings, the shortcuts and the certificate the game checks. Until then the server does not start.\n\nRun it now? (Windows asks for permission once.)	폴더 위치가 바뀌었습니다. 설치 위치는 {0}이었고, 현재 위치는 {1}입니다.\n\n이 폴더에서 Install.cmd를 한 번 실행하세요. 캐릭터와 봇은 유지되며 서버 설정, 바로 가기, 게임이 확인하는 인증서에 새 위치가 반영됩니다. 이 작업을 마치기 전에는 서버를 시작할 수 없습니다.\n\n지금 실행할까요? Windows에서 한 번 권한을 요청합니다.
+LocalizationTable.cs	join.title	Join a friend	친구 서버에 참가
+LocalizationTable.cs	join.head	Paste your friend's join code	친구에게 받은 참가 코드를 붙여넣으세요
+LocalizationTable.cs	join.what	Your friend's launcher shows the code under Settings, Host for friends. It finds their server and sets up everything here.	친구의 런처에서 ‘설정 > 친구 서버 호스팅’에 들어가면 코드를 확인할 수 있습니다. 코드를 입력하면 런처가 친구 서버를 찾고 이 PC에 필요한 설정을 완료합니다.
+LocalizationTable.cs	join.go	Join	참가
+LocalizationTable.cs	join.play	Done	완료
+LocalizationTable.cs	join.manual	Type the details by hand...	접속 정보 직접 입력...
+LocalizationTable.cs	join.safety	Your friend's server certificate is checked against the code and trusted only for names under actual.battle.net, so it cannot vouch for any other website. Removing the server later removes the certificate too.	친구 서버의 인증서가 참가 코드와 일치하는지 확인합니다. actual.battle.net 하위 이름에 대해서만 신뢰하므로 다른 웹사이트를 인증할 수 없습니다. 나중에 서버를 제거하면 인증서도 함께 제거됩니다.
+LocalizationTable.cs	join.nogame	Your WoW Forever game was not found on this PC. Close this window, open Settings and press Browse... to choose the game folder (the one with _forever_ in it), then press PLAY NOW. Log in with the account your friend made for you.	이 PC에서 WoW Forever를 찾지 못했습니다. 이 창을 닫고 설정에서 ‘찾아보기...’를 눌러 _forever_ 폴더가 들어 있는 게임 폴더를 선택한 뒤 ‘지금 플레이’를 누르세요. 친구가 만들어 준 계정으로 로그인하면 됩니다.
+LocalizationTable.cs	join.account	Log in with the account your friend made for you on their server. Press PLAY NOW with the server picked on the right.	친구가 해당 서버에 만들어 준 계정으로 로그인하세요. 오른쪽에서 서버를 선택한 상태로 ‘지금 플레이’를 누르면 됩니다.
+LocalizationTable.cs	join.step.find	Looking for {0}...	{0} 검색 중...
+LocalizationTable.cs	join.step.ports	Checking the game ports...	게임 포트 확인 중...
+LocalizationTable.cs	join.step.trust	Trusting your friend's certificate (Windows asks for permission)...	친구 서버 인증서를 신뢰 목록에 추가하는 중입니다. Windows에서 권한을 요청합니다...
+LocalizationTable.cs	join.done	\"{0}\" is added and picked	\"{0}\" 서버를 추가하고 선택했습니다.
+LocalizationTable.cs	join.failed	Could not join	참가하지 못했습니다.
+LocalizationTable.cs	join.err.code	That is not a join code. It starts with WFB- and comes from your friend's launcher (Settings, Host for friends).	참가 코드가 아닙니다. 친구의 런처에서 ‘설정 > 친구 서버 호스팅’에 표시되는 WFB-로 시작하는 코드를 사용하세요.
+LocalizationTable.cs	join.err.address	That looks like an address, not a join code. Use Type the details by hand for an address.	참가 코드가 아니라 주소로 보입니다. 주소를 사용하려면 ‘접속 정보 직접 입력’을 선택하세요.
+LocalizationTable.cs	join.err.noanswer	{0} does not answer at {1}. Is their server running and hosting turned on? If they are not in your home network, their router must forward TCP 1119, 8081 and 8085 to their PC.	{0} 서버가 {1}에서 응답하지 않습니다. 친구가 서버를 실행하고 호스팅을 켰는지 확인하세요. 같은 홈 네트워크에 있지 않다면 친구의 공유기가 TCP 1119, 8081, 8085를 친구의 PC로 전달해야 합니다.
+LocalizationTable.cs	join.err.ports	The login answers but port {0} does not: your friend's firewall or router lets only part of the game in.	로그인 포트는 응답하지만 포트 {0}은(는) 응답하지 않습니다. 친구의 방화벽이나 공유기에서 일부 게임 포트만 허용하고 있습니다.
+LocalizationTable.cs	join.err.cert	Your friend's server certificate was not accepted: {0}	친구 서버의 인증서를 수락하지 않았습니다: {0}
+LocalizationTable.cs	join.err.nochain	the server sent no certificate authority	서버가 인증 기관 인증서를 보내지 않았습니다.
+LocalizationTable.cs	join.err.otherca	it is not the one in the code (an old code, or another server at that address)	코드에 들어 있는 인증서와 다릅니다. 코드가 오래됐거나 해당 주소에 다른 서버가 있습니다.
+LocalizationTable.cs	join.err.badcert	it could not be read	인증서를 읽을 수 없습니다.
+LocalizationTable.cs	join.err.notca	it is not a certificate authority	인증 기관 인증서가 아닙니다.
+LocalizationTable.cs	join.err.unlimited	it is not limited to actual.battle.net, so it is never trusted	인증 범위가 actual.battle.net으로 제한되지 않아 신뢰하지 않습니다.
+LocalizationTable.cs	join.err.notsigned	the server certificate is not signed by it	이 인증 기관이 서버 인증서에 서명하지 않았습니다.
+LocalizationTable.cs	join.err.leafname	the server's name is not under actual.battle.net	서버 이름이 actual.battle.net 하위에 있지 않습니다.
+LocalizationTable.cs	join.err.declined	The certificate was not trusted, so the game could not log in. Press Join to ask again.	인증서를 신뢰하지 않아 게임에 로그인할 수 없습니다. ‘참가’를 눌러 다시 시도하세요.
+LocalizationTable.cs	join.err.trust	Windows did not add the certificate (permission refused?). Press Join to try again.	Windows가 인증서를 추가하지 못했습니다. 권한이 거부되었을 수 있습니다. ‘참가’를 눌러 다시 시도하세요.
+LocalizationTable.cs	join.ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nWindows asks for permission once.	\"{0}\" 서버를 신뢰할까요?\n\n서버 인증서와 친구가 준 코드의 인증서가 일치합니다(지문: {1}). 이 인증서는 actual.battle.net 하위 이름에 대해서만 인증할 수 있으며, 다른 웹사이트는 인증할 수 없습니다.\n\nWindows에서 한 번 권한을 요청합니다.
+LocalizationTable.cs	add.ca.ask	Trust the certificate of \"{0}\" on this PC?\n\nThe game checks the server's certificate and drops the connection when this PC does not trust it. This one came from the server's login port (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nSay yes only for a server you know (your own on another PC, or a friend's). Windows asks for permission once.	이 PC에서 \"{0}\" 서버의 인증서를 신뢰할까요?\n\n게임은 서버 인증서를 확인하며, 이 PC가 인증서를 신뢰하지 않으면 연결을 끊습니다. 이 인증서는 서버의 로그인 포트에서 받았습니다(지문: {1}). actual.battle.net 하위 이름에 대해서만 인증할 수 있으며, 다른 웹사이트는 인증할 수 없습니다.\n\n다른 PC의 내 서버나 친구 서버처럼 아는 서버인 경우에만 ‘예’를 선택하세요. Windows에서 한 번 권한을 요청합니다.
+LocalizationTable.cs	add.ca.noanswer	The server was added, but its certificate could not be read: {0} port {1} did not answer ({2}).\n\nThe game checks that certificate. On the server PC, Host for friends must be on (or Host-For-Others.cmd run) so other PCs can reach it. Then remove this entry and add it again, or trust the server's certs\\ca.pem on this PC by hand. Easiest: ask your friend for a join code and use Join a friend.	서버를 추가했지만 인증서를 읽지 못했습니다. {0}의 포트 {1}이(가) 응답하지 않았습니다({2}).\n\n게임은 이 인증서를 확인합니다. 다른 PC가 접속할 수 있도록 서버 PC에서 ‘친구 서버 호스팅’을 켜거나 Host-For-Others.cmd를 실행하세요. 그다음 이 항목을 지웠다가 다시 추가하거나, 이 PC에서 서버의 certs\\ca.pem을 직접 신뢰 목록에 추가하세요. 가장 쉬운 방법은 친구에게 참가 코드를 받아 ‘친구 서버에 참가’를 이용하는 것입니다.
+LocalizationTable.cs	add.ca.bad	The server was added, but its certificate is not one the launcher trusts for you: {1}\n\nIf \"{0}\" is your own server, trust its certs\\ca.pem on this PC by hand.	서버를 추가했지만 런처가 이 인증서를 자동으로 신뢰할 수 없습니다: {1}\n\n\"{0}\"이(가) 내 서버라면 이 PC에서 서버의 certs\\ca.pem을 직접 신뢰 목록에 추가하세요.
+LocalizationTable.cs	add.ca.portal	The server's certificate is for {0}, but the portal name you entered is {1}: the game will refuse it. Remove this entry and add it again with {0}.	서버 인증서에 지정된 이름은 {0}이지만 입력한 포털 이름은 {1}입니다. 게임에서 인증서를 거부합니다. 이 항목을 제거한 뒤 포털 이름을 {0}(으)로 입력해 다시 추가하세요.
+LocalizationTable.cs	add.ca.trustfail	Windows did not add the certificate (permission refused?). Remove this entry and add it again to retry.	Windows가 인증서를 추가하지 못했습니다. 권한이 거부되었을 수 있습니다. 이 항목을 제거하고 다시 추가해 보세요.
+LocalizationTable.cs	btn.gamesettings	Game settings...	게임 설정...
+LocalizationTable.cs	game.title	Game settings	게임 설정
+LocalizationTable.cs	game.what	1 = normal, 2 = double, 0.5 = half. Saved in your own settings file, which updates never change.	1 = 기본값, 2 = 두 배, 0.5 = 절반. 개인 설정 파일에 저장되며 업데이트해도 바뀌지 않습니다.
+LocalizationTable.cs	game.xp	Experience	경험치
+LocalizationTable.cs	game.drops	Item drop chance	아이템 드롭 확률
+LocalizationTable.cs	game.gold	Gold from mobs	몬스터가 떨어뜨리는 골드
+LocalizationTable.cs	game.rep	Reputation	평판
+LocalizationTable.cs	game.honor	Honor	명예 점수
+LocalizationTable.cs	game.discovery	Recipe discovery chance	제작법 발견 확률
+LocalizationTable.cs	game.skill	Skill-ups	숙련도 상승
+LocalizationTable.cs	game.skill.normal	Normal	보통
+LocalizationTable.cs	game.skill.easy	Easy	쉬움
+LocalizationTable.cs	game.skill.veryeasy	Very easy	매우 쉬움
+LocalizationTable.cs	game.skill.own	Own ({0})	사용자 지정 ({0})
+LocalizationTable.cs	game.mining	Times a mining vein can be mined	광맥 하나당 채광 가능 횟수
+LocalizationTable.cs	game.deposit	Auction deposit (0 = free)	경매 보증금 (0 = 무료)
+LocalizationTable.cs	game.cut	Auction house cut (0 = none)	경매장 수수료 (0 = 없음)
+LocalizationTable.cs	game.auctiontime	Auction length	경매 등록 시간
+LocalizationTable.cs	game.mail	Mail with items or gold arrives at once	아이템이나 골드가 든 우편 즉시 도착
+LocalizationTable.cs	game.mixed	(mixed)	(혼합)
+LocalizationTable.cs	game.save	Save	저장
+LocalizationTable.cs	game.standard	Standard values	기본값
+LocalizationTable.cs	game.standard.note	Standard values filled in. Press Save to keep them.	기본값을 입력했습니다. 적용하려면 ‘저장’을 누르세요.
+LocalizationTable.cs	game.bad	{0}: type a number from {1} to {2}.	{0}: {1}~{2} 사이의 숫자를 입력하세요.
+LocalizationTable.cs	game.nothing	Nothing changed.	변경된 내용이 없습니다.
+LocalizationTable.cs	game.saved	Saved in {0}. A running server restarts when you close the Bots window.	{0}에 저장했습니다. 봇 창을 닫으면 실행 중인 서버를 다시 시작합니다.
+LocalizationTable.cs	game.restart	A change takes effect when the server restarts (done for you when you close the Bots window).	변경 사항은 서버를 다시 시작하면 적용됩니다. 봇 창을 닫으면 자동으로 다시 시작합니다.
+LocalizationTable.cs	update.failed	The launcher could not update itself: {0}	런처를 업데이트하지 못했습니다: {0}
+LocalizationTable.cs	update.ask.self	Update the launcher to version {0} now? It downloads the new program, checks its signature, replaces itself and opens again.	런처를 지금 {0} 버전으로 업데이트할까요? 새 프로그램을 다운로드하고 서명을 확인한 뒤 런처를 교체하고 다시 엽니다.
+BotStrings.cs	ai.log	Log	로그
+BotStrings.cs	ai.logback	Back	뒤로
+BotStrings.cs	ai.stop	Stop	중지
+BotStrings.cs	ai.nolog	(nothing in the log yet)	(아직 로그가 없습니다)
+BotStrings.cs	ai.model	Model:	모델:
+BotStrings.cs	ai.model.size	{0} GB, {1}	{0}GB, {1}
+BotStrings.cs	ai.model.big	too big for this PC: slow	이 PC에서 실행하기에는 너무 커서 느릴 수 있음
+BotStrings.cs	ai.model.here	already on this PC	이 PC에 이미 있음
+BotStrings.cs	ai.model.tier	the pick for {0}	‘{0}’ 단계의 권장 모델
+BotStrings.cs	ai.model.any	any Ollama model	임의의 Ollama 모델
+BotStrings.cs	ai.model.any2	downloaded when turned on	기능을 켤 때 다운로드
+BotStrings.cs	ai.model.empty	pick a model or type its name	모델을 선택하거나 이름을 입력하세요.
+BotStrings.cs	ai.model.bad	not a model name	유효한 모델 이름이 아닙니다.
+BotStrings.cs	ai.err.model	Pick a model in the list, or type the name of an Ollama model (as on ollama.com, e.g. gemma4:12b).	목록에서 모델을 고르거나 Ollama 모델 이름을 입력하세요(ollama.com에서 확인 가능, 예: gemma4:12b).
+BotStrings.cs	ai.download.unix	Turning it on downloads what is missing: Ollama (about 1.5 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your system (python3 with venv). All free.	기능을 켜면 없는 항목만 다운로드합니다. Ollama(약 1.5GB, github.com/ollama)와 모델({0}GB)이 필요합니다. Python 3는 시스템에 설치된 것을 사용합니다(venv가 포함된 python3). 모두 무료입니다.
+BotStrings.cs	ai.download.unix.mac	Turning it on downloads what is missing: Ollama (about 0.2 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your Mac (brew install python). All free.	기능을 켜면 없는 항목만 다운로드합니다. Ollama(약 0.2GB, github.com/ollama)와 모델({0}GB)이 필요합니다. Python 3는 Mac에 설치된 것을 사용합니다(brew install python). 모두 무료입니다.
+BotStrings.cs	ai.busy.keep	The chat program could not be kept running: {0}	채팅 프로그램을 계속 실행하지 못했습니다: {0}
+BotStrings.cs	ai.service.btn	Chat service...	채팅 서비스...
+BotStrings.cs	ai.service.title	Chat service	채팅 서비스
+BotStrings.cs	ai.service.ollama	This PC (Ollama)	이 PC (Ollama)
+BotStrings.cs	ai.service.remote	Another PC with Ollama	Ollama가 설치된 다른 PC
+BotStrings.cs	ai.service.api	My own chat service	내 채팅 서비스
+BotStrings.cs	ai.service.program	My own program	내 프로그램
+BotStrings.cs	ai.service.ollama.note	Free, and nothing leaves this PC. The tiers and the Model list in the tab pick the model.	무료이며 이 PC에서 외부로 데이터를 보내지 않습니다. 탭에서 성능 단계를 고르거나 ‘모델’ 목록에서 직접 선택하세요.
+BotStrings.cs	ai.service.remote.note	Your own server or a stronger PC on your network: the models are downloaded there, and this tab watches it.	직접 운영하는 서버나 같은 네트워크의 성능이 더 좋은 PC를 사용합니다. 모델은 그 기기에 다운로드되고, 이 탭에서 상태를 확인할 수 있습니다.
+BotStrings.cs	ai.service.api.note	Any OpenAI-style address: another PC with Ollama, LM Studio, or an online service with your key.	Ollama를 실행하는 다른 PC, LM Studio 또는 API 키를 사용하는 온라인 서비스 등 OpenAI 호환 주소를 사용할 수 있습니다.
+BotStrings.cs	ai.service.program.note	Your own program answers for the bots: the server's bridge and its actions are turned on, ours is not started.	직접 준비한 프로그램이 봇 대신 답합니다. 서버의 브리지와 동작 기능은 켜지지만 기본 채팅 프로그램은 실행되지 않습니다.
+BotStrings.cs	ai.service.url	Address:	주소:
+BotStrings.cs	ai.service.model	Model:	모델:
+BotStrings.cs	ai.service.key	Key:	키:
+BotStrings.cs	ai.service.all	Also download all four tier models there (about {0} GB)	해당 PC에 네 가지 성능 단계의 모델도 모두 다운로드 (약 {0}GB)
+BotStrings.cs	ai.service.keynote	Leave the key empty if the service has none. It is kept only on this PC, in {0}.	서비스에 키가 필요 없다면 비워 두세요. 키는 이 PC의 {0}에만 저장됩니다.
+BotStrings.cs	ai.service.prognote	Your program reads and writes the files in {0}. The guide (README.txt in {1}) says how.	사용자 프로그램이 {0}에 있는 파일을 읽고 씁니다. 사용 방법은 {1}의 README.txt를 참고하세요.
+BotStrings.cs	ai.service.ok	OK	확인
+BotStrings.cs	ai.service.cancel	Cancel	취소
+BotStrings.cs	ai.err.service.url	Type the service's address, starting with http:// or https:// (for example http://192.168.1.20:11434/v1), and its model name.	http:// 또는 https://로 시작하는 서비스 주소(예: http://192.168.1.20:11434/v1)와 모델 이름을 입력하세요.
+BotStrings.cs	ai.err.service.model	Type the model name the service uses (for example gpt-4o-mini).	서비스에서 사용하는 모델 이름을 입력하세요(예: gpt-4o-mini).
+BotStrings.cs	ai.err.service.key	The key has a space, a quote or a # in it: copy it again.	키에 공백, 따옴표 또는 # 기호가 들어 있습니다. 키를 다시 복사하세요.
+BotStrings.cs	ai.err.remote.addr	Type the other PC's address, for example 192.168.1.20 or 192.168.1.20:11434, and pick a model.	다른 PC의 주소를 입력하고 모델을 선택하세요. 주소 예: 192.168.1.20 또는 192.168.1.20:11434.
+BotStrings.cs	ai.state.api	Bot chat is on: your own chat service ({0})	봇 채팅 켜짐: 내 채팅 서비스 ({0})
+BotStrings.cs	ai.state.program	Bot chat is on: your own program	봇 채팅 켜짐: 내 프로그램
+BotStrings.cs	ai.state.remote	Bot chat is on: {0} ({1}) on {2}	봇 채팅 켜짐: {0} ({1}), 실행 위치: {2}
+BotStrings.cs	ai.run.program	Your program answers in the server's BotBridge folder.	사용자 프로그램이 서버의 BotBridge 폴더를 통해 응답합니다.
+BotStrings.cs	ai.box.api	On: own service	켜짐: 내 서비스
+BotStrings.cs	ai.box.program	On: own program	켜짐: 내 프로그램
+BotStrings.cs	ai.model.notused	not used now	현재 사용하지 않음
+BotStrings.cs	ai.model.there	already on that PC	해당 PC에 이미 있음
+BotStrings.cs	ai.done.api	Bot chat is on: your own chat service ({0}).	봇 채팅을 켰습니다. 내 채팅 서비스({0})를 사용합니다.
+BotStrings.cs	ai.done.program	Bot chat is on: your own program answers.	봇 채팅을 켰습니다. 내 프로그램이 응답합니다.
+BotStrings.cs	ai.done.remote	Bot chat is on: {0} ({1}) on {2}.	봇 채팅을 켰습니다. {2}에서 {0} ({1}) 모델을 사용합니다.
+BotStrings.cs	ai.download.api	Turning it on downloads only a small Python (about 11 MB) if it is missing. Nothing is installed for the model.	기능을 켜면 경량 Python이 없을 때만 다운로드합니다(약 11MB). 모델은 따로 설치하지 않습니다.
+BotStrings.cs	ai.download.api.unix	Turning it on asks the service once. Python 3 comes from your system (python3 with venv). Nothing is installed for the model.	기능을 켜면 서비스에 요청을 한 번 보냅니다. Python 3는 시스템에 설치된 것을 사용합니다(venv가 포함된 python3). 모델은 따로 설치하지 않습니다.
+BotStrings.cs	ai.download.api.unix.mac	Turning it on asks the service once. Python 3 comes from your Mac (brew install python). Nothing is installed for the model.	기능을 켜면 서비스에 요청을 한 번 보냅니다. Python 3는 Mac에 설치된 것을 사용합니다(brew install python). 모델은 따로 설치하지 않습니다.
+BotStrings.cs	ai.download.program	Nothing to download: the server's bridge is turned on and your program answers.	다운로드할 항목이 없습니다. 서버 브리지를 켜면 내 프로그램이 응답합니다.
+BotStrings.cs	ai.download.remote	Turning it on downloads the model ({0} GB) onto that PC if it is missing, and a small Python here. Nothing is installed on this PC for Ollama.	기능을 켜면 다른 PC에 모델이 없는 경우 해당 PC로 모델({0}GB)을 다운로드하고, 이 PC에는 경량 Python을 받습니다. 이 PC에 Ollama는 설치하지 않습니다.
+BotStrings.cs	ai.download.remote.unix	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your system (python3 with venv). Nothing is installed on this PC for Ollama.	기능을 켜면 다른 PC에 모델이 없는 경우 해당 PC로 모델({0}GB)을 다운로드합니다. Python 3는 시스템에 설치된 것을 사용합니다(venv가 포함된 python3). 이 PC에 Ollama는 설치하지 않습니다.
+BotStrings.cs	ai.download.remote.unix.mac	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your Mac (brew install python). Nothing is installed on this PC for Ollama.	기능을 켜면 다른 PC에 모델이 없는 경우 해당 PC로 모델({0}GB)을 다운로드합니다. Python 3는 Mac에 설치된 것을 사용합니다(brew install python). 이 PC에 Ollama는 설치하지 않습니다.
+BotStrings.cs	ai.local.api	What players say to bots is sent to your chat service ({0}).	플레이어가 봇에게 보낸 메시지는 내 채팅 서비스({0})로 전송됩니다.
+BotStrings.cs	ai.local.program	Your own program decides where chat goes.	채팅을 어디로 보낼지는 내 프로그램이 결정합니다.
+BotStrings.cs	ai.local.remote	What players say to bots goes to the Ollama at {0}, on your own network.	플레이어가 봇에게 보낸 메시지는 같은 네트워크의 {0}에서 실행 중인 Ollama로 전송됩니다.
+BotStrings.cs	ai.remote.card	({0} of {1} GB on its card)	(그래픽 메모리 {0}/{1}GB)
+BotStrings.cs	ai.remote.none	Another PC with Ollama: set its address with chat service...	다른 PC의 Ollama: ‘채팅 서비스...’에서 주소를 설정하세요.
+BotStrings.cs	ai.remote.looking	Looking at {0}...	{0} 확인 중...
+BotStrings.cs	ai.remote.down	{0}: Ollama does not answer.	{0}: Ollama가 응답하지 않습니다.
+BotStrings.cs	ai.remote.up	{0}: Ollama {1} answers, {2} models there, none loaded now.	{0}: Ollama {1} 응답 확인. 모델 {2}개, 현재 로드된 모델 없음.
+BotStrings.cs	ai.remote.busy	{0}: Ollama {1}, {2} models, now: {3}	{0}: Ollama {1}, 모델 {2}개, 현재 사용 중: {3}
+BotStrings.cs	noserver	There is no server of its own to set up here: {0} does not exist. Set FOREVER_SERVER_DIR to the server folder (the one with worldserver.conf).	{0}이(가) 없어 여기서 설정할 서버가 없습니다. FOREVER_SERVER_DIR을 worldserver.conf가 들어 있는 서버 폴더로 설정하세요.
+BotStrings.cs	game.noconfig	No server folder is set up, so there are no game settings to edit here. Choose the server folder in the Server window first.	서버 폴더가 설정되지 않아 게임 설정을 편집할 수 없습니다. 먼저 서버 창에서 서버 폴더를 선택하세요.
+BotStrings.cs	game.nodir	The server folder \"{0}\" does not exist. Choose it again in the Server window.	서버 폴더 \"{0}\"이(가) 없습니다. 서버 창에서 폴더를 다시 선택하세요.
+BotStrings.cs	untested.yourgame	Your game ({0}) is build {1}, which is not tested yet. Press Allow to play it at your own risk.	게임({0})의 빌드 {1}은 아직 테스트하지 않았습니다. 문제 발생 가능성을 감수하고 플레이하려면 ‘허용’을 누르세요.
+BotStrings.cs	start.group	How to start the game	게임 실행 방식
+BotStrings.cs	start.command	Launch command  ({exe} {args} {gameDir})	실행 명령  ({exe} {args} {gameDir})
+BotStrings.cs	start.env	Environment (KEY=VALUE per line)	환경 변수 (한 줄에 KEY=VALUE 하나)
+BotStrings.cs	start.process	Game process name (only if it differs from the exe)	게임 프로세스 이름 (실행 파일 이름과 다를 때만 입력)
+BotStrings.cs	start.intro	Choose how the launcher starts the game: a ready-made command for the tool you use, or your own. {exe} is the game program, {args} its arguments, {gameDir} its folder.	런처에서 게임을 실행하는 방법을 선택하세요. 사용 중인 도구에 맞는 기본 명령을 고르거나 직접 입력할 수 있습니다. {exe}는 게임 실행 파일, {args}는 실행 인수, {gameDir}은 게임 폴더입니다.
+BotStrings.cs	start.preset	Ready-made command	기본 실행 명령
+BotStrings.cs	start.direct	Runs the game directly	게임을 직접 실행합니다.
+BotStrings.cs	start.uses	Starts the game with {0}	{0}을(를) 사용해 게임을 시작합니다.
+BotStrings.cs	start.check	Check	확인
+BotStrings.cs	start.save	Save	저장
+BotStrings.cs	start.cancel	Cancel	취소
+BotStrings.cs	yes	Yes	예
+BotStrings.cs	no	No	아니요
+BotStrings.cs	ok	OK	확인
+BotStrings.cs	pick.folder	Game folder (the one that contains Wow.exe)	게임 폴더 (Wow.exe가 들어 있는 폴더)
+HostStrings.cs	ways.title	Settings	설정
+HostStrings.cs	settings	Settings...	설정...
+HostStrings.cs	working	Working...	작업 중...
+HostStrings.cs	kit	Friend kit	친구용 접속 패키지
+HostStrings.cs	kit.tip	A zip with ca.pem, instructions and join scripts, for a friend who joins without the join code. Never contains ca.key.	참가 코드 없이 접속할 친구를 위한 ZIP 파일입니다. ca.pem, 안내문, 접속 스크립트가 들어 있으며 ca.key는 포함하지 않습니다.
+HostStrings.cs	back	Back	뒤로
+HostStrings.cs	tab.address	Address	주소
+HostStrings.cs	tab.folders	Folders	폴더
+HostStrings.cs	tab.cert	Certificate and hosts	인증서 및 hosts
+HostStrings.cs	mode.auto	My internet address	내 인터넷 주소
+HostStrings.cs	mode.auto.note	Looked up each time you turn hosting on. Friends anywhere reach you through the ports your router forwards.	호스팅을 켤 때마다 주소를 확인합니다. 친구는 어디서든 공유기가 전달하는 포트를 통해 접속할 수 있습니다.
+HostStrings.cs	mode.lan	Home network only	홈 네트워크만
+HostStrings.cs	mode.lan.note	Only players in your home network can join. Nothing to set up in your router.	같은 홈 네트워크의 플레이어만 참가할 수 있습니다. 공유기를 설정할 필요는 없습니다.
+HostStrings.cs	mode.custom	This name or address:	사용할 이름 또는 주소:
+HostStrings.cs	custom.hint	myserver.duckdns.org	myserver.duckdns.org
+HostStrings.cs	vpn	VPN address (optional)	VPN 주소 (선택 사항)
+HostStrings.cs	vpn.hint	Radmin VPN / ZeroTier address of this PC	이 PC의 Radmin VPN / ZeroTier 주소
+HostStrings.cs	realm	Realm id	서버 ID
+HostStrings.cs	dir.server	Server folder (contains bnetserver.conf and worldserver.conf)	서버 폴더 (bnetserver.conf와 worldserver.conf가 들어 있는 폴더)
+HostStrings.cs	dir.certs	Certificate folder (chain.pem, server.key, ca.pem, ca.key; keep ca.key private)	인증서 폴더 (chain.pem, server.key, ca.pem, ca.key가 들어 있는 폴더. ca.key는 외부에 공개하지 마세요.)
+HostStrings.cs	browse	Browse...	찾아보기...
+HostStrings.cs	portal	Portal	포털
+HostStrings.cs	portal.note	The login page name; ends in .{0}	로그인 페이지 이름입니다. .{0}(으)로 끝나야 합니다.
+HostStrings.cs	pick.server	Server folder	서버 폴더
+HostStrings.cs	pick.certs	Certificate folder	인증서 폴더
+HostStrings.cs	cert.gen	Generate	생성
+HostStrings.cs	cert.regen	Regenerate (new CA)	다시 생성 (새 인증 기관)
+HostStrings.cs	cert.renew	Renew server certificate	서버 인증서 갱신
+HostStrings.cs	cert.renew.tip	New server certificate under the same CA: friends keep trusting it.	같은 인증 기관에서 새 서버 인증서를 발급하므로 친구가 인증서를 다시 등록할 필요가 없습니다.
+HostStrings.cs	cert.trust	Trust on this PC	이 PC에서 신뢰
+HostStrings.cs	cert.untrust	Remove trust	신뢰 해제
+HostStrings.cs	hosts.add	Point the portal at this PC	포털이 이 PC를 가리키도록 설정
+HostStrings.cs	hosts.remove	Remove the line	해당 줄 제거
+HostStrings.cs	sum.cert	Certificate for {0}, valid until {1} ({2}).	{0} 인증서, 만료일: {1} ({2}).
+HostStrings.cs	sum.cert.none	No certificate yet: make one under Settings...	아직 인증서가 없습니다. ‘설정...’에서 생성하세요.
+HostStrings.cs	sum.cert.bad	The certificate files cannot be read.	인증서 파일을 읽을 수 없습니다.
+HostStrings.cs	sum.trust.no	The CA is not trusted in {0} yet: the game will refuse the certificate.	{0}에서 아직 이 인증 기관을 신뢰하지 않아 게임이 인증서를 거부합니다.
+HostStrings.cs	sum.hosts.no	{0} is not in the hosts file yet.	hosts 파일에 아직 {0} 항목이 없습니다.
+HostStrings.cs	days.left	{0} days left	{0}일 남음
+HostStrings.cs	days.expired	expired	만료됨
+HostStrings.cs	full.cert	Certificate for {0}, valid until {1} ({2}).\nCA fingerprint (SHA-256): {3}	{0} 인증서, 만료일: {1} ({2}).\n인증 기관 지문(SHA-256): {3}
+HostStrings.cs	full.cert.bad	The certificate files in {0} cannot be read: {1}	{0}의 인증서 파일을 읽을 수 없습니다: {1}
+HostStrings.cs	full.cert.none	No certificate yet in {0}. Generate one: a CA of your own, limited to names under {1}, and a certificate for the portal.	{0}에 인증서가 없습니다. {1} 하위 이름으로 제한된 자체 인증 기관과 포털 인증서를 생성하세요.
+HostStrings.cs	full.trust.yes	The CA is trusted in {0}.	{0}에서 이 인증 기관을 신뢰합니다.
+HostStrings.cs	full.trust.no	The CA is NOT trusted in {0} yet: the game will refuse the server's certificate.	{0}에서 아직 이 인증 기관을 신뢰하지 않습니다. 게임이 서버 인증서를 거부합니다.
+HostStrings.cs	full.hosts.no	{0} is not in the hosts file ({1}). bnetserver and the game need it to find the login server.	hosts 파일({1})에 {0} 항목이 없습니다. bnetserver와 게임이 로그인 서버를 찾으려면 이 항목이 필요합니다.
+HostStrings.cs	full.hosts.yes	{0} → {1} in {2}.	{2}의 항목: {0} → {1}.
+HostStrings.cs	log.nosave	Could not save the hosting settings: {0}	호스팅 설정을 저장하지 못했습니다: {0}
+HostStrings.cs	log.failed	Failed: {0}	실패: {0}
+HostStrings.cs	log.portal	The portal must end in .{0}.	포털 이름은 .{0}(으)로 끝나야 합니다.
+HostStrings.cs	ask.newca	This makes a new certificate authority. Friends who trusted the old one need a new friend kit. This PC stops trusting the old one. Continue?	새 인증 기관을 생성합니다. 기존 인증 기관을 신뢰한 친구에게는 새 접속 패키지가 필요합니다. 이 PC는 기존 인증 기관을 더 이상 신뢰하지 않습니다. 계속할까요?
+HostStrings.cs	log.oldca	This PC still trusts the old certificate authority, so no new one was made: {0}	이 PC가 아직 기존 인증 기관을 신뢰하고 있어 새 인증 기관을 만들지 않았습니다: {0}
+HostStrings.cs	log.certs	Certificates written to {0}.	인증서를 {0}에 저장했습니다.
+HostStrings.cs	log.conf.ok	bnetserver.conf now points at the new files. Restart the server.	bnetserver.conf가 새 파일을 가리키도록 수정했습니다. 서버를 다시 시작하세요.
+HostStrings.cs	log.conf.manual	Point CertificatesFile at {0} and PrivateKeyFile at {1} in bnetserver.conf.	bnetserver.conf에서 CertificatesFile을 {0}(으)로, PrivateKeyFile을 {1}(으)로 설정하세요.
+HostStrings.cs	log.renewed	New server certificate written under the same CA. Restart the server; friends need nothing new.	기존 인증 기관에서 새 서버 인증서를 발급했습니다. 서버를 다시 시작하세요. 친구가 할 일은 없습니다.
+HostStrings.cs	log.hosts.ok	The hosts file is up to date.	hosts 파일이 최신 상태입니다.
+HostStrings.cs	log.clipboard	The line is on the clipboard.	해당 줄을 클립보드에 복사했습니다.
+HostStrings.cs	log.nolan	No network card with a router was found. Connect this PC to your network and try again.	공유기에 연결된 네트워크 어댑터를 찾지 못했습니다. 이 PC를 네트워크에 연결한 뒤 다시 시도하세요.
+HostStrings.cs	log.badaddress	That is not an address or name.	유효한 주소나 이름이 아닙니다.
+HostStrings.cs	log.nolookup	Could not look up your internet address. Check the internet connection, or type an address.	인터넷 주소를 확인하지 못했습니다. 인터넷 연결을 확인하거나 주소를 직접 입력하세요.
+HostStrings.cs	log.fw.no	The Windows Firewall rule was not added. Allow TCP ports 1119, 8081 and 8085 in the firewall yourself, or friends cannot join.	Windows 방화벽 규칙을 추가하지 못했습니다. 방화벽에서 TCP 포트 1119, 8081, 8085를 직접 허용하세요. 그러지 않으면 친구가 접속할 수 없습니다.
+HostStrings.cs	log.gencert	Generate the certificate first.	인증서를 먼저 생성하세요.
+HostStrings.cs	kit.save	Save the friend kit	친구용 접속 패키지 저장
+HostStrings.cs	kit.zip	Zip file	ZIP 파일
+HostStrings.cs	log.kit	Friend kit written to {0}. It holds the certificate of your CA, never its key. Send it only to people you trust.	친구용 접속 패키지를 {0}에 저장했습니다. 인증 기관의 인증서만 포함되며 개인 키는 들어 있지 않습니다. 믿을 수 있는 사람에게만 보내세요.
+HostStrings.cs	ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet in your router when it allows that. Open them in your firewall too if you use one. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	친구가 이 서버에 참가하도록 허용할까요?\n\n공유기가 허용하면 이 PC의 로그인 및 월드 포트(TCP 1119, 8081, 8085)가 인터넷에 열립니다. 방화벽을 사용 중이라면 해당 포트를 방화벽에서도 열어 주세요. 데이터베이스는 외부에 공개되지 않습니다.\n\n코드는 믿을 수 있는 사람에게만 보내세요. 호스팅은 여기서 언제든 끌 수 있습니다.
+HostStrings.cs	ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened in your router when it allows that. Open them in your firewall too if you use one. A Cloudflare tunnel is opened too, as a backup. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	친구가 이 서버에 참가하도록 허용할까요?\n\n공유기가 허용하면 이 PC의 로그인 및 월드 포트(TCP 1119, 8081, 8085)가 열립니다. 방화벽을 사용 중이라면 해당 포트를 방화벽에서도 열어 주세요. 예비 연결로 Cloudflare 터널도 엽니다. 데이터베이스는 외부에 공개되지 않습니다.\n\n코드는 믿을 수 있는 사람에게만 보내세요. 호스팅은 여기서 언제든 끌 수 있습니다.
+HostStrings.cs	vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) must be open in your firewall if you use one; the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	친구가 {0}을 통해 이 서버에 참가하도록 허용할까요?\n\n친구는 {0} 네트워크의 {1} 주소로 이 PC에 접속합니다. 방화벽을 사용 중이라면 로그인 및 월드 포트(TCP 1119, 8081, 8085)를 열어야 합니다. 데이터베이스는 외부에 공개되지 않으며 공유기 설정도 바뀌지 않습니다.\n\n친구도 같은 {0} 네트워크에 접속해야 합니다.
+HostStrings.cs	step.conf	Setting up the server for friends...	친구가 접속할 수 있도록 서버를 설정하는 중...
+HostStrings.cs	nocode	No code could be made: the internet address or the certificate (ca.pem) is missing. Make the certificate under Settings first.	인터넷 주소 또는 인증서(ca.pem)가 없어 참가 코드를 만들지 못했습니다. 먼저 설정에서 인증서를 만드세요.
+HostStrings.cs	fw.hint	Open TCP 1119, 8081 and 8085 in your firewall if you use one.	방화벽을 사용하는 경우 TCP 1119, 8081, 8085 포트를 열어 주세요.
+HostStrings.cs	fw.hint.mac	If the macOS firewall asks whether bnetserver and worldserver may accept incoming connections, choose Allow (System Settings > Network > Firewall).	macOS 방화벽에서 bnetserver와 worldserver의 수신 연결을 허용할지 물으면 ‘허용’을 선택하세요(시스템 설정 > 네트워크 > 방화벽).
+JoinStrings.cs	paste	Paste	붙여넣기
+JoinStrings.cs	info.server	Server	서버
+JoinStrings.cs	info.address	Address	주소
+JoinStrings.cs	info.lan	Same network	같은 네트워크
+JoinStrings.cs	info.vpn	VPN	VPN
+JoinStrings.cs	info.tunnel	Tunnel	터널
+JoinStrings.cs	info.group	Region group	지역 그룹
+JoinStrings.cs	info.key	Public key	공개 키
+JoinStrings.cs	info.ca	Certificate	인증서
+JoinStrings.cs	info.unnamed	(unnamed)	(이름 없음)
+JoinStrings.cs	info.viatunnel	through a Cloudflare tunnel	Cloudflare 터널을 통해 연결
+JoinStrings.cs	err.save	The server was found but the settings could not be saved: {0}	서버를 찾았지만 설정을 저장하지 못했습니다: {0}
+JoinStrings.cs	ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nThe system may ask for your password once.	\"{0}\" 서버를 신뢰할까요?\n\n서버 인증서와 친구가 준 코드의 인증서가 일치합니다(지문: {1}). 이 인증서는 actual.battle.net 하위 이름에 대해서만 인증할 수 있으며, 다른 웹사이트는 인증할 수 없습니다.\n\n시스템에서 비밀번호를 한 번 요청할 수 있습니다.
+JoinStrings.cs	step.trust	Trusting your friend's certificate (the system may ask for permission)...	친구 서버 인증서를 신뢰 목록에 추가하는 중입니다. 시스템에서 권한을 요청할 수 있습니다...
+JoinStrings.cs	err.trust	The certificate was not added (permission refused?). Press Join to try again.	인증서를 추가하지 못했습니다. 권한이 거부되었을 수 있습니다. ‘참가’를 눌러 다시 시도하세요.
+MainStrings.cs	install.status	Not installed	설치되지 않음
+MainStrings.cs	install.msg	This WoW Forever Bots folder is not installed yet. Press Install on the realm card.	이 WoW Forever Bots 폴더는 아직 설치되지 않았습니다. 서버 카드에서 ‘설치’를 누르세요.
+MainStrings.cs	install.playsub	INSTALL FIRST	먼저 설치하세요
+MainStrings.cs	install.button	Install	설치
+MainStrings.cs	friend.msg	Press PLAY to join a friend's server: paste the join code your friend sent you.	플레이를 눌러 친구의 서버에 접속하세요: 친구가 보낸 참가 코드를 붙여 넣으세요.
+MainStrings.cs	friend.playsub	JOIN A FRIEND	친구에게 참가
+MainStrings.cs	friend.version	Friend download: for joining a friend's server	친구용 다운로드: 친구의 서버 접속용
+MainStrings.cs	login.check.dns	The login server's name does not lead to this server ({0}).\n\nThe hosts file or a game accelerator / VPN changes where it goes. Turn the accelerator or VPN off, then press PLAY again (the launcher sets the hosts line itself).	로그인 서버 이름으로 이 서버에 연결되지 않습니다({0}).\n\nhosts 파일, 게임 가속기 또는 VPN이 연결 대상을 바꾸고 있습니다. 가속기나 VPN을 끈 뒤 ‘지금 플레이’를 다시 누르세요. 필요한 hosts 항목은 런처가 설정합니다.
+MainStrings.cs	login.check.port	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, server\\logs\\Bnet.log says why.	서버의 로그인 페이지가 응답하지 않습니다({0}).\n\n게임이 "연결 중"에서 멈춥니다(ERROR_HTTP_FAILED). 다른 프로그램이 포트를 사용하거나, 방화벽이 차단했거나, 로그인 서버가 시작되지 않았을 수 있습니다.\n\n서버 탭에서 복구를 누르세요. 문제가 계속되면 server\\logs\\Bnet.log에서 원인을 확인하세요.
+MainStrings.cs	login.check.cert	Windows does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from Trusted Root. An antivirus (360, Huorong and others) often blocks adding it. Pause the antivirus, run Install.cmd again and answer Yes to the Windows permission question.	Windows가 서버의 인증서를 신뢰하지 않아({0}) 게임에서 로그인 페이지를 열 수 없습니다(ERROR_HTTP_FAILED).\n\n서버의 인증 기관(\"WoW Forever Local CA\")이 ‘신뢰할 수 있는 루트 인증 기관’에 없습니다. 360이나 Huorong 같은 백신이 인증서 등록을 차단하는 경우가 많습니다. 백신을 일시 중지한 뒤 Install.cmd를 다시 실행하고 Windows의 권한 요청에 ‘예’를 선택하세요.
+MainStrings.cs	login.check.name	The server's certificate is for another name than {0}. Make the certificates again (Install.cmd) on the server PC.	서버 인증서의 이름이 {0}과 다릅니다. 서버 PC에서 Install.cmd를 실행해 인증서를 다시 만드세요.
+MainStrings.cs	login.check.proxy	Windows sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip trinity.actual.battle.net and 127.0.0.1.	Windows가 프록시({0})를 통해 웹 요청을 보냅니다. 게임의 로그인 페이지도 이 프록시를 거치며, 이때 대개 연결에 실패합니다(ERROR_HTTP_FAILED).\n\nVPN, 프록시 또는 게임 가속기를 끄거나 trinity.actual.battle.net과 127.0.0.1을 예외로 설정하세요.
+MainStrings.cs	login.check.ask	Start the game anyway?	그래도 게임을 시작할까요?
+MainStrings.cs	hosts.missing	The login server could not start: this PC does not know the name {0} (server\\logs\\Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to the Windows hosts file, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	이 PC가 {0} 이름을 찾지 못해 로그인 서버를 시작하지 못했습니다(server\\logs\\Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). 이 때문에 ‘로그인’ 표시가 초록색으로 바뀌지 않고 게임에 로그인할 수 없습니다.\n\nWindows의 hosts 파일에 아래 줄을 추가한 뒤 런처에서 ‘다시 시작’을 누르세요.\n\n127.0.0.1 {0}\n\n자세한 단계는 ‘해결 방법’을 누르면 볼 수 있습니다. 추가할 줄도 복사됩니다.
+MainStrings.cs	hosts.missing.short	Login server stopped: add \"127.0.0.1 {0}\" to the hosts file, then Restart (Server tab).	로그인 서버가 중지되었습니다. hosts 파일에 \"127.0.0.1 {0}\"을 추가한 뒤 서버 탭에서 ‘다시 시작’을 누르세요.
+MainStrings.cs	hosts.howto	How to fix	해결 방법
+MainStrings.cs	hosts.play	Start the game anyway	그래도 게임 시작
+MainStrings.cs	hosts.close	Close	닫기
+MainStrings.cs	hosts.cancel	Cancel	취소
+MainStrings.cs	hosts.steps	Add the server name to the Windows hosts file\r\n\r\n1. Open the Start menu, type Notepad, right-click Notepad and choose \"Run as administrator\".\r\n2. In Notepad: File > Open, go to C:\\Windows\\System32\\drivers\\etc, set the file type to \"All files\" and open \"hosts\".\r\n3. Go to the very end and add this line on its own line (it is already copied, just paste it):\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. File > Save. If Windows refuses to save, an antivirus protects the hosts file: in Windows Security open Protection history, find the HostsFileHijack entry, choose Actions > Allow on device, then save again. Other antivirus programs have a similar \"hosts protection\" setting.\r\n5. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	Windows의 hosts 파일에 서버 이름 추가\r\n\r\n1. 시작 메뉴에서 메모장을 검색한 뒤, 마우스 오른쪽 버튼으로 클릭하고 \"관리자 권한으로 실행\"을 선택하세요.\r\n2. 메모장에서 ‘파일 > 열기’를 선택하고 C:\\Windows\\System32\\drivers\\etc로 이동하세요. 파일 유형을 \"모든 파일\"로 바꾸고 \"hosts\"를 여세요.\r\n3. 파일 끝에 아래 내용을 한 줄로 추가하세요. 이미 복사되어 있으니 붙여넣기만 하면 됩니다.\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. ‘파일 > 저장’을 선택하세요. Windows에서 저장을 막는다면 백신이 hosts 파일을 보호하고 있는 것입니다. Windows 보안의 ‘보호 기록’에서 HostsFileHijack 항목을 찾아 ‘작업 > 디바이스에서 허용’을 선택한 뒤 다시 저장하세요. 다른 백신에도 비슷한 \"hosts 파일 보호\" 설정이 있습니다.\r\n5. WoW Forever 런처의 서버 탭에서 ‘다시 시작’을 누르세요. ‘로그인’ 표시가 초록색으로 바뀌면 ‘지금 플레이’를 누르세요.\r\n\r\n런처는 사용자에게 묻지 않고 hosts 파일을 변경하지 않습니다.\r\n
+MainStrings.cs	login.check.port.linux	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, Bnet.log in the server's logs folder says why.	서버의 로그인 페이지가 응답하지 않습니다({0}).\n\n게임이 "연결 중"에서 멈춥니다(ERROR_HTTP_FAILED). 다른 프로그램이 포트를 사용하거나, 방화벽이 차단했거나, 로그인 서버가 시작되지 않았을 수 있습니다.\n\n서버 탭에서 복구를 누르세요. 문제가 계속되면 서버의 logs 폴더에 있는 Bnet.log에서 원인을 확인하세요.
+MainStrings.cs	login.check.cert.linux	This PC does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and allow the change when asked for your password.	이 PC가 서버의 인증서를 신뢰하지 않아({0}) 게임에서 로그인 페이지를 열 수 없습니다(ERROR_HTTP_FAILED).\n\n게임이 참조하는 인증서 저장소에 서버의 인증 기관(\"WoW Forever Local CA\")이 없습니다. 서버 탭의 설정 작업이나 ‘친구 서버 호스팅’을 다시 실행하고, 비밀번호를 요청하면 입력해 변경을 허용하세요.
+MainStrings.cs	login.check.name.linux	The server's certificate is for another name than {0}. Make the certificates again (setup, Certificates step) on the server PC.	서버 인증서의 이름이 {0}과 다릅니다. 서버 PC에서 설정의 ‘인증서’ 단계로 이동해 인증서를 다시 만드세요.
+MainStrings.cs	login.check.proxy.linux	The system sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip the server's name and 127.0.0.1.	시스템이 프록시({0})를 통해 웹 요청을 보냅니다. 게임의 로그인 페이지도 이 프록시를 거치며, 이때 대개 연결에 실패합니다(ERROR_HTTP_FAILED).\n\nVPN, 프록시 또는 게임 가속기를 끄거나 서버 이름과 127.0.0.1을 예외로 설정하세요.
+MainStrings.cs	hosts.missing.linux	The login server could not start: this PC does not know the name {0} (Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to /etc/hosts, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	이 PC가 {0} 이름을 찾지 못해 로그인 서버를 시작하지 못했습니다(Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). 이 때문에 ‘로그인’ 표시가 초록색으로 바뀌지 않고 게임에 로그인할 수 없습니다.\n\n/etc/hosts에 아래 줄을 추가한 뒤 런처에서 ‘다시 시작’을 누르세요.\n\n127.0.0.1 {0}\n\n자세한 단계는 ‘해결 방법’을 누르면 볼 수 있습니다. 추가할 줄도 복사됩니다.
+MainStrings.cs	hosts.steps.linux	Add the server name to the hosts file\r\n\r\n1. Open a terminal.\r\n2. Run this command (it is already copied as a line for the file, add it with sudo):\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	hosts 파일에 서버 이름 추가\r\n\r\n1. 터미널을 여세요.\r\n2. 아래 명령을 실행하세요. 파일에 추가할 줄은 이미 복사되어 있으며, sudo를 사용해 추가할 수 있습니다.\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. WoW Forever 런처의 서버 탭에서 ‘다시 시작’을 누르세요. ‘로그인’ 표시가 초록색으로 바뀌면 ‘지금 플레이’를 누르세요.\r\n\r\n런처는 사용자에게 묻지 않고 hosts 파일을 변경하지 않습니다.\r\n
+MainStrings.cs	hosts.missing.short.linux	Login server stopped: add \"127.0.0.1 {0}\" to /etc/hosts, then Restart (Server tab).	로그인 서버가 중지되었습니다. /etc/hosts에 \"127.0.0.1 {0}\"을 추가한 뒤 서버 탭에서 ‘다시 시작’을 누르세요.
+MainStrings.cs	login.check.cert.mac	This Mac does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and enter your Mac's administrator password when macOS asks for it.	이 Mac이 서버의 인증서를 신뢰하지 않아({0}) 게임에서 로그인 페이지를 열 수 없습니다(ERROR_HTTP_FAILED).\n\n게임이 참조하는 인증서 저장소에 서버의 인증 기관(\"WoW Forever Local CA\")이 없습니다. 서버 탭의 설정 작업이나 ‘친구 서버 호스팅’을 다시 실행한 뒤 macOS가 요청하면 관리자 비밀번호를 입력하세요.
+MainStrings.cs	hosts.steps.mac	Add the server name to the hosts file\r\n\r\n1. Open Terminal (press Cmd+Space, type Terminal, press Return).\r\n2. Run this command (it already holds the line for the file). macOS asks for your administrator password; nothing shows while you type it:\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Then run this, so macOS forgets the old answer:\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	hosts 파일에 서버 이름 추가\r\n\r\n1. 터미널을 여세요. Cmd+Space를 누르고 ‘터미널’을 입력한 뒤 Return을 누르면 됩니다.\r\n2. 아래 명령을 실행하세요. 파일에 추가할 줄이 명령에 들어 있습니다. macOS에서 관리자 비밀번호를 요청하며, 입력 중에는 화면에 아무것도 표시되지 않습니다.\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. 이전 주소가 캐시에 남지 않도록 아래 명령을 실행하세요.\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. WoW Forever 런처의 서버 탭에서 ‘다시 시작’을 누르세요. ‘로그인’ 표시가 초록색으로 바뀌면 ‘지금 플레이’를 누르세요.\r\n\r\n런처는 사용자에게 묻지 않고 hosts 파일을 변경하지 않습니다.\r\n
+MainStrings.cs	hosts.noaddress	Could not find the address '{0}'. Check the spelling and your internet connection.	‘{0}’ 주소를 찾을 수 없습니다. 주소의 철자와 인터넷 연결을 확인하세요.
+MainStrings.cs	hosts.ask	To connect to '{0}', one line must be added to the Windows hosts file:\n\n{2} {1}\n\nIt tells the game where that server is. Windows asks for permission once. Continue?	‘{0}’에 연결하려면 Windows hosts 파일에 한 줄을 추가해야 합니다.\n\n{2} {1}\n\n이 줄은 게임에 서버의 위치를 알려 줍니다. Windows에서 한 번 권한을 요청합니다. 계속할까요?
+MainStrings.cs	hosts.ask.linux	To connect to '{0}' this PC must be told that {1} is {2} (a line in /etc/hosts). You will be asked for your password once. Continue?	‘{0}’에 연결하려면 이 PC의 /etc/hosts에 {1}이(가) {2}을(를) 가리키도록 설정해야 합니다. 비밀번호를 한 번 요청합니다. 계속할까요?
+MainStrings.cs	hosts.ask.mac	To connect to '{0}' this Mac must be told that {1} is {2} (a line in /etc/hosts). macOS will ask for your administrator password once. Continue?	‘{0}’에 연결하려면 이 Mac의 /etc/hosts에 {1}이(가) {2}을(를) 가리키도록 설정해야 합니다. macOS에서 관리자 비밀번호를 한 번 요청합니다. 계속할까요?
+MainStrings.cs	hosts.failed	Could not update the hosts file: {0}	hosts 파일을 업데이트하지 못했습니다: {0}
+MainStrings.cs	hosts.failed.help	Could not update the hosts file. {0}	hosts 파일을 업데이트하지 못했습니다. {0}
+MainStrings.cs	play.nowowexe	No Wow.exe or WowB.exe in {0}	{0}에 Wow.exe 또는 WowB.exe가 없습니다.
+MainStrings.cs	play.nowowexe.mac	No game program in {0}: neither World of Warcraft.app (the Mac client) nor Wow.exe or WowB.exe (the Windows client)	{0}에 게임 실행 파일이 없습니다. Mac용 World of Warcraft.app과 Windows용 Wow.exe, WowB.exe를 모두 찾지 못했습니다.
+MainStrings.cs	play.startfail	Could not start the game: {0}	게임을 시작하지 못했습니다: {0}
+MainStrings.cs	play.nowow	Wow.exe was not found in \"{0}\". Pick the game folder (the one named _forever_) in Settings.	\"{0}\"에서 Wow.exe를 찾지 못했습니다. 설정에서 게임 폴더(_forever_)를 선택하세요.
+MainStrings.cs	play.starting	Starting the game...	게임을 시작하는 중...
+MainStrings.cs	play.memory	The game started, but the launcher cannot reach it, so the login will fail. Close the game and press PLAY again. If it happens again, check that your antivirus does not block the launcher. Details: {0}	게임은 시작했지만 런처가 게임에 접근할 수 없어 로그인에 실패합니다. 게임을 닫고 지금 플레이를 다시 누르세요. 계속 같은 문제가 생기면 백신이 런처를 차단하는지 확인하세요. 자세한 내용: {0}
+MainStrings.cs	play.ptrace	  (needs kernel.yama.ptrace_scope <= 1 and the game started by this launcher)	(kernel.yama.ptrace_scope 값이 1 이하여야 하며, 이 런처에서 게임을 시작해야 합니다.)
+MainStrings.cs	play.taskport	  (the launcher could not take control of the game: it was started outside the launcher, or the workspace could not be prepared. Close the game and press PLAY in the launcher)	  (런처가 게임을 제어하지 못했습니다. 게임을 런처 밖에서 시작했거나 작업 공간을 준비하지 못했습니다. 게임을 닫고 런처에서 지금 플레이를 누르세요)
+MainStrings.cs	play.taskport.wine	  (macOS must let the launcher control the Wine process: start the launcher with sudo, or sign it with tools/mac/sign-launcher.sh and run \"sudo DevToolsSecurity -enable\" once, then approve the \"Developer Tools Access\" prompt; the Wine build must not be hardened)	  (macOS에서 런처가 Wine 프로세스를 제어하도록 허용해야 합니다. sudo로 런처를 시작하거나, tools/mac/sign-launcher.sh로 서명한 다음 \"sudo DevToolsSecurity -enable\"을 한 번 실행하고 \"개발자 도구 접근\" 요청을 승인하세요. Wine 빌드에 강화된 런타임이 적용되어 있으면 작동하지 않습니다.)
+MainStrings.cs	play.prepare	Preparing the game workspace (one time)...	게임 작업 공간을 준비하는 중(한 번만)...
+MainStrings.cs	play.prepare.fail	The game workspace could not be prepared: {0}	게임 작업 공간을 준비하지 못했습니다: {0}
+MainStrings.cs	play.closed	The game was closed.	게임이 종료되었습니다.
+MainStrings.cs	play.already	The game is already running.	게임이 이미 실행 중입니다.
+MainStrings.cs	play.hostsfix	The hosts-fix steps were saved to {0}	hosts 파일 수정 방법을 {0}에 저장했습니다.
+MainStrings.cs	game.searching.ask	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder, usually C:\\Program Files (x86)\\World of Warcraft.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	런처가 WoW Forever 게임을 찾는 중입니다. 최대 30초 정도 걸립니다.\n\n설치 위치를 아신다면 지금 \"World of Warcraft\" 폴더를 선택하세요. 보통 C:\\Program Files (x86)\\World of Warcraft에 있습니다.\n\n예: 지금 폴더를 선택합니다.   아니요: 계속 검색합니다. 검색이 끝나면 ‘지금 플레이’를 다시 누르세요.
+MainStrings.cs	game.searching.ask.linux	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (inside your Wine prefix or Battle.net install), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	런처가 WoW Forever 게임을 찾는 중입니다. 최대 30초 정도 걸립니다.\n\n설치 위치를 아신다면 Wine 접두사 또는 Battle.net 설치 경로의 \"World of Warcraft\" 폴더나 _forever_ 폴더를 지금 선택하세요.\n\n예: 지금 폴더를 선택합니다.   아니요: 계속 검색합니다. 검색이 끝나면 ‘지금 플레이’를 다시 누르세요.
+MainStrings.cs	game.searching.ask.mac	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft; or inside your Wine prefix, CrossOver bottle or Whisky bottle for the Windows client), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	런처가 WoW Forever 게임을 찾는 중입니다. 최대 30초 정도 걸립니다.\n\n설치 위치를 아신다면 \"World of Warcraft\" 폴더나 _forever_ 폴더를 지금 선택하세요. 보통 Mac용은 /Applications/World of Warcraft에, Windows용은 Wine 접두사나 CrossOver 또는 Whisky의 보틀 안에 있습니다.\n\n예: 지금 폴더를 선택합니다.   아니요: 계속 검색합니다. 검색이 끝나면 ‘지금 플레이’를 다시 누르세요.
+MainStrings.cs	game.notfound	Your WoW Forever game was not found. Press PLAY to choose its folder (usually C:\\Program Files (x86)\\World of Warcraft), or Settings > Browse.	WoW Forever를 찾지 못했습니다. ‘지금 플레이’ 또는 ‘설정 > 찾아보기’를 눌러 게임 폴더를 선택하세요. 보통 C:\\Program Files (x86)\\World of Warcraft에 있습니다.
+MainStrings.cs	game.notfound.linux	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder), or Settings > Browse.	WoW Forever를 찾지 못했습니다. ‘지금 플레이’ 또는 ‘설정 > 찾아보기’를 눌러 \"World of Warcraft\" 폴더를 선택하세요.
+MainStrings.cs	game.notfound.mac	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder, usually /Applications/World of Warcraft), or Settings > Browse.	WoW Forever를 찾지 못했습니다. ‘지금 플레이’ 또는 ‘설정 > 찾아보기’를 눌러 \"World of Warcraft\" 폴더를 선택하세요. 보통 /Applications/World of Warcraft에 있습니다.
+MainStrings.cs	game.pick	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually C:\\Program Files (x86)\\World of Warcraft), or the _forever_ folder inside it.	WoW Forever 게임 폴더를 선택하세요. \"World of Warcraft\" 폴더(보통 C:\\Program Files (x86)\\World of Warcraft) 또는 그 안의 _forever_ 폴더를 선택하면 됩니다.
+MainStrings.cs	game.pick.linux	Choose your WoW Forever game folder: the \"World of Warcraft\" folder, or the _forever_ folder inside it.	WoW Forever 게임 폴더를 선택하세요. \"World of Warcraft\" 폴더 또는 그 안의 _forever_ 폴더를 선택하면 됩니다.
+MainStrings.cs	game.pick.mac	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft), or the _forever_ folder inside it.	WoW Forever 게임 폴더를 선택하세요. \"World of Warcraft\" 폴더(보통 /Applications/World of Warcraft) 또는 그 안의 _forever_ 폴더를 선택하면 됩니다.
+MainStrings.cs	dpi.short	{0} is running: close it, then press PLAY again (it breaks the login to another PC).	{0}이(가) 실행 중이라 다른 PC의 서버에 로그인할 수 없습니다. 해당 프로그램을 닫은 뒤 ‘지금 플레이’를 다시 누르세요.
+MainStrings.cs	import.legacy	Your settings moved over from the earlier launcher.	이전 런처에서 설정을 가져왔습니다.
+MainStrings.cs	import.legacy.servers	Your settings and {0} server(s) moved over from the earlier launcher.	이전 런처에서 설정과 서버 {0}개를 가져왔습니다.
+MainStrings.cs	pkg.temp.linux	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive. Extract the whole WoW-Forever-Bots-<version>-linux-x64.zip into a folder of your own (for example ~/WoWForeverBots) and open the launcher from there.	런처가 임시 폴더에서 실행 중입니다.\n{0}\n\n압축 파일 안에서 바로 열면 이 문제가 발생합니다. WoW-Forever-Bots-<version>-linux-x64.zip 전체의 압축을 ~/WoWForeverBots 같은 개인 폴더에 풀고 그곳에서 런처를 여세요.
+MainStrings.cs	pkg.spaces.linux	MySQL cannot use this folder because its path has letters other than English ones:\n{0}\n\nMove the whole folder to a simple path such as ~/WoWForeverBots and open the launcher again.	폴더 경로에 영문이 아닌 문자가 있어 MySQL이 이 폴더를 사용할 수 없습니다.\n{0}\n\n전체 폴더를 ~/WoWForeverBots처럼 단순한 경로로 옮기고 런처를 다시 여세요.
+MainStrings.cs	pkg.missing.linux	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-linux-x64.zip again into a new, empty folder (unzip it, or use Extract in your file manager), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	패키지 파일 {0}개가 없거나 불완전합니다. 예:\n{1}\n\n압축이 완전히 풀리지 않았습니다. WoW-Forever-Bots-<version>-linux-x64.zip 전체를 새 빈 폴더에 다시 푸세요. unzip이나 파일 관리자의 압축 풀기 기능을 사용한 뒤 그 폴더에서 런처를 여세요.\n\n작은 업데이트 파일이 아니라 전체 패키지가 필요합니다.
+MainStrings.cs	pkg.temp.mac	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive, or when macOS runs a downloaded app from a protected temporary copy (App Translocation). Extract the whole WoW-Forever-Bots-<version>-osx-arm64.zip into a folder of your own (for example ~/WoWForeverBots), run xattr -dr com.apple.quarantine on that folder in Terminal and open the launcher from there.	런처가 임시 폴더에서 실행 중입니다.\n{0}\n\n압축 파일에서 바로 열었거나 macOS가 다운로드한 앱을 보호된 임시 복사본에서 실행할 때(App Translocation) 발생합니다. WoW-Forever-Bots-<version>-osx-arm64.zip 전체를 ~/WoWForeverBots 같은 개인 폴더에 풀고, 터미널에서 해당 폴더를 대상으로 xattr -dr com.apple.quarantine을 실행한 다음 그 폴더에서 런처를 여세요.
+MainStrings.cs	pkg.missing.mac	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-osx-arm64.zip again into a new, empty folder (unzip it in Terminal, or double-click it in Finder), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	패키지 파일 {0}개가 없거나 불완전합니다. 예:\n{1}\n\n압축이 완전히 풀리지 않았습니다. WoW-Forever-Bots-<version>-osx-arm64.zip 전체를 새 빈 폴더에 다시 푸세요. 터미널에서 unzip을 사용하거나 Finder에서 ZIP을 더블 클릭한 뒤 압축을 푼 폴더에서 런처를 여세요.\n\n작은 업데이트 파일이 아니라 전체 패키지가 필요합니다.
+MainStrings.cs	pkg.translocated	The launcher is running from a protected temporary copy that macOS makes of a downloaded app (App Translocation):\n{0}\n\nMove WoW Forever Launcher.app into your Applications folder (drag it there in Finder), then open it again from there.	macOS가 다운로드한 앱의 보호된 임시 복사본에서 런처를 실행하고 있습니다(App Translocation).\n{0}\n\nFinder에서 WoW Forever Launcher.app을 ‘응용 프로그램’ 폴더로 드래그해 옮긴 뒤 그곳에서 다시 여세요.
+MainStrings.cs	pkg.diskimage	The launcher is running from a disk image, which is read-only:\n{0}\n\nCopy the whole content into a folder of your own (for example ~/WoWForeverBots), eject the disk image and open the launcher from there.	런처가 읽기 전용 디스크 이미지에서 실행 중입니다.\n{0}\n\n전체 내용을 ~/WoWForeverBots 같은 개인 폴더에 복사하고 디스크 이미지를 추출한 뒤, 복사한 폴더에서 런처를 여세요.
+MainStrings.cs	pkg.quarantined	macOS marked this package as downloaded from the internet and would block its programs:\n{0}\n\nIn Terminal run:\n\nxattr -dr com.apple.quarantine \"{0}\"\n\nthen open the launcher again.	macOS가 이 패키지를 인터넷에서 다운로드한 것으로 표시해 프로그램 실행을 차단할 수 있습니다.\n{0}\n\n터미널에서 아래 명령을 실행하세요.\n\nxattr -dr com.apple.quarantine \"{0}\"\n\n그런 다음 런처를 다시 여세요.
+MainStrings.cs	update.none	You already have the newest version ({0}). Nothing to update.	이미 최신 버전({0})을 사용하고 있습니다. 업데이트할 항목이 없습니다.
+MainStrings.cs	update	Update...	업데이트...
+MainStrings.cs	yes	Yes	예
+MainStrings.cs	no	No	아니요
+MainStrings.cs	ok	OK	확인
+MainStrings.cs	tray.show	Show	표시
+MainStrings.cs	tray.quit	Quit	종료
+MainStrings.cs	tray.playing	The game is running.	게임이 실행 중입니다.
+ServerStrings.cs	yes	Yes	예
+ServerStrings.cs	mysql.title	MySQL database	MySQL 데이터베이스
+ServerStrings.cs	mysql.what	The MySQL that came with this repack. The game servers keep their accounts and characters in it, so it has to run while they do. Stopping it under running servers makes them fail.	이 리팩에 포함된 MySQL입니다. 게임 서버가 계정과 캐릭터 데이터를 여기에 저장하므로 게임 서버가 실행되는 동안 MySQL도 실행되어야 합니다. 게임 서버가 켜진 상태에서 MySQL을 중지하면 서버가 제대로 작동하지 않습니다.
+ServerStrings.cs	mysql.btn.running	MySQL: running (port {0})	MySQL: 실행 중 (포트 {0})
+ServerStrings.cs	mysql.btn.stopped	MySQL: stopped	MySQL: 중지됨
+ServerStrings.cs	mysql.btn.starting	MySQL: starting...	MySQL: 시작 중...
+ServerStrings.cs	mysql.btn.stopping	MySQL: stopping...	MySQL: 중지 중...
+ServerStrings.cs	mysql.btn.taken	MySQL: port {0} used by another program	MySQL: 다른 프로그램이 포트 {0} 사용 중
+ServerStrings.cs	mysql.info.running	pid {0}   port {1}	PID {0}   포트 {1}
+ServerStrings.cs	mysql.info.stopped	port {0}	포트 {0}
+ServerStrings.cs	mysql.info.taken	port {0} is held by another program (usually another MySQL on this PC)	다른 프로그램이 포트 {0}을 사용 중입니다. 대개 이 PC에 설치된 다른 MySQL입니다.
+ServerStrings.cs	mysql.ask.start	MySQL is not running. The game servers keep their accounts and characters in it and stop at once without it (port {0}).\n\nStart MySQL too?	MySQL이 실행 중이 아닙니다. 게임 서버는 MySQL(포트 {0})에 계정과 캐릭터를 저장합니다. MySQL이 없으면 게임 서버가 즉시 중지됩니다.\n\nMySQL도 함께 시작할까요?
+ServerStrings.cs	mysql.ask.stop	The game servers are running and need MySQL. Stop MySQL anyway?	게임 서버가 실행 중이며 MySQL을 사용하고 있습니다. 그래도 MySQL을 중지할까요?
+ServerStrings.cs	mysql.ask.restart	The game servers are running and need MySQL. Restart MySQL anyway? They lose the database for a moment and may have to be restarted too.	게임 서버가 실행 중이며 MySQL을 사용하고 있습니다. 그래도 MySQL을 다시 시작할까요? 데이터베이스 연결이 잠시 끊겨 게임 서버도 다시 시작해야 할 수 있습니다.
+ServerStrings.cs	mysql.withserver	Stop MySQL too when I stop the server	서버를 중지할 때 MySQL도 함께 중지
+ServerStrings.cs	mysql.keep.servers	MySQL keeps running: a game server is still using it.	MySQL을 계속 실행합니다. 게임 서버가 아직 사용 중입니다.
+ServerStrings.cs	mysql.keep.backup	MySQL keeps running: a backup or restore is still using it.	MySQL을 계속 실행합니다. 백업 또는 복원 작업이 아직 사용 중입니다.
+ServerStrings.cs	no	No	아니요
+ServerStrings.cs	tab.nonative	This server was not installed from a Bots repack, so the launcher cannot update it.\n\nDownload the newer server build from the project's releases page and replace the server files; characters and accounts stay in the database.\n\nOpen the releases page now?	이 서버는 봇 리팩으로 설치되지 않아 런처에서 업데이트할 수 없습니다.\n\n프로젝트의 릴리스 페이지에서 새 서버 빌드를 다운로드해 서버 파일을 교체하세요. 캐릭터와 계정은 데이터베이스에 그대로 남습니다.\n\n지금 릴리스 페이지를 열까요?
+ServerStrings.cs	tab.noserver	No server folder is set yet. The server window asks for it.	아직 서버 폴더가 설정되지 않았습니다. 서버 창을 열면 폴더를 지정할 수 있습니다.
+ServerStrings.cs	tab.hostneeds	Host for friends needs this PC's own server: set its folder in the Console menu first.	친구 서버 호스팅에는 이 PC의 서버가 필요합니다. 먼저 콘솔 메뉴에서 서버 폴더를 지정하세요.
+ServerStrings.cs	tab.notlocal	The selected server is not on this PC. Pick \"This PC (own server)\" on the right to control a server here.	선택한 서버는 이 PC에 없습니다. 이 PC의 서버를 제어하려면 오른쪽에서 \"이 PC(내 서버)\"를 선택하세요.
+ServerStrings.cs	tab.stopped	Stopped.	중지했습니다.
+ServerStrings.cs	tab.failed.cancel	Cancelled.	취소했습니다.
+ServerStrings.cs	acct.title	Create account	계정 만들기
+ServerStrings.cs	acct.head	A login for the game on your server	내 서버에서 사용할 게임 계정
+ServerStrings.cs	acct.what	The account is made through your running server with its own console command. The server must be online. In the game you log in with the name and the password you choose here.	실행 중인 서버의 콘솔 명령으로 계정을 생성하므로 서버가 온라인 상태여야 합니다. 게임에서는 여기서 정한 계정 이름과 비밀번호로 로그인하세요.
+ServerStrings.cs	acct.gmbox	Game Master: this account gets the GM commands (.gm on, .tele and more)	게임 마스터: 이 계정은 GM 명령어(.gm on, .tele 등)를 받습니다
+ServerStrings.cs	acct.name	Account name	계정 이름
+ServerStrings.cs	acct.pass	Password (6 to 16 characters)	비밀번호 (6~16자)
+ServerStrings.cs	acct.pass2	Password again	비밀번호 확인
+ServerStrings.cs	acct.create	Create	만들기
+ServerStrings.cs	acct.differ	The two passwords differ.	비밀번호가 일치하지 않습니다.
+ServerStrings.cs	acct.working	Creating the account. This waits for the server to finish starting...	계정을 만드는 중입니다. 서버가 완전히 시작될 때까지 기다립니다...
+ServerStrings.cs	acct.failed	The account was not created	계정을 만들지 못했습니다.
+ServerStrings.cs	gm.open	GM rights...	GM 권한...
+ServerStrings.cs	gm.title	GM rights	GM 권한
+ServerStrings.cs	gm.head	Give or take GM rights	GM 권한 부여 또는 해제
+ServerStrings.cs	gm.what	Pick an account or type its name. The list needs the database running, Grant and Remove need the server online. The change counts from the next login.	계정을 고르거나 이름을 입력하세요. 목록은 데이터베이스가 실행 중이어야 하고, 부여와 해제는 서버가 온라인이어야 합니다. 변경은 다음 로그인부터 적용됩니다.
+ServerStrings.cs	gm.pick	Account	계정
+ServerStrings.cs	gm.name	Or type its name	또는 이름 입력
+ServerStrings.cs	gm.grant	Grant GM	GM 부여
+ServerStrings.cs	gm.remove	Remove GM	GM 해제
+ServerStrings.cs	gm.refresh	Update list	목록 새로고침
+ServerStrings.cs	gm.is	(GM)	(GM)
+ServerStrings.cs	gm.none	There is no account yet. Create one first.	아직 계정이 없습니다. 먼저 하나 만드세요.
+ServerStrings.cs	gm.noname	Pick an account or type its name.	계정을 고르거나 이름을 입력하세요.
+ServerStrings.cs	gm.working	Changing the GM rights...	GM 권한을 바꾸는 중...
+ServerStrings.cs	pw.open	Password...	비밀번호...
+ServerStrings.cs	pw.title	Change password	비밀번호 변경
+ServerStrings.cs	pw.head	Give an account a new password	계정에 새 비밀번호 지정
+ServerStrings.cs	pw.what	For any account of your server: pick it or type its name, then the new password twice. The old password is not needed. The server must be online.	서버의 모든 계정에 사용할 수 있습니다: 계정을 고르거나 이름을 입력한 뒤 새 비밀번호를 두 번 입력하세요. 이전 비밀번호는 필요 없습니다. 서버가 온라인이어야 합니다.
+ServerStrings.cs	pw.old	Old password	이전 비밀번호
+ServerStrings.cs	pw.new	New password (6 to 16 characters)	새 비밀번호 (6~16자)
+ServerStrings.cs	pw.set	Set password	비밀번호 지정
+ServerStrings.cs	pw.working	Changing the password...	비밀번호를 바꾸는 중...
+ServerStrings.cs	pw.my.open	My account	내 계정
+ServerStrings.cs	pw.my.title	My account	내 계정
+ServerStrings.cs	pw.my.head	Your account on {0}	{0}의 내 계정
+ServerStrings.cs	pw.my.what	Accounts on a friend's server are made by its host: ask them for one. To change your password, fill this in and press Copy, then paste the line into the game's chat.	친구 서버의 계정은 호스트가 만듭니다: 호스트에게 요청하세요. 비밀번호를 바꾸려면 아래를 채우고 복사를 누른 뒤, 그 줄을 게임 채팅창에 붙여 넣으세요.
+ServerStrings.cs	pw.copy	Copy	복사
+ServerStrings.cs	pw.my.noold	Type your old password.	이전 비밀번호를 입력하세요.
+ServerStrings.cs	pw.my.oldbad	The old password has a space in it, so it cannot go on a chat line. Ask the host to set a new one.	이전 비밀번호에 공백이 있어 채팅으로 보낼 수 없습니다. 호스트에게 새 비밀번호를 지정해 달라고 하세요.
+ServerStrings.cs	pw.my.copied	Copied. In the game press Enter, paste (Ctrl+V) and press Enter. The server answers \"The password was changed\". The clipboard is emptied in {0} minutes.\nForgot the old one? The host can set a new password for you.	복사했습니다. 게임에서 Enter를 누르고 붙여 넣은(Ctrl+V) 뒤 Enter를 누르세요. 서버가 비밀번호가 바뀌었다고 답합니다. 클립보드는 {0}분 뒤에 비워집니다.\n이전 비밀번호를 잊었나요? 호스트가 새 비밀번호를 지정해 줄 수 있습니다.
+ServerStrings.cs	pw.my.nocopy	Could not copy. Type in the game's chat:  .bnetaccount password OLD NEW NEW	복사할 수 없습니다. 게임 채팅에 입력하세요:  .bnetaccount password 이전 새 새
+ServerStrings.cs	console.title	Console menu	콘솔 메뉴
+ServerStrings.cs	console.folder	Server folder (the one with bnetserver and worldserver)	서버 폴더 (bnetserver와 worldserver가 들어 있는 폴더)
+ServerStrings.cs	console.browse	Browse...	찾아보기...
+ServerStrings.cs	console.log	Log	로그
+ServerStrings.cs	console.world.conf	worldserver.conf	worldserver.conf
+ServerStrings.cs	console.login.conf	bnetserver.conf	bnetserver.conf
+ServerStrings.cs	console.send	Send	보내기
+ServerStrings.cs	console.command	Command for the world server's console	월드 서버 콘솔에 보낼 명령
+ServerStrings.cs	console.found	Server files found.	서버 파일을 찾았습니다.
+ServerStrings.cs	console.remote	The server selected in the launcher is \"{0}\" ({1}). This window only manages the server running on this PC.	런처에서 선택한 서버는 \"{0}\"({1})입니다. 이 창에서는 이 PC에서 실행 중인 서버만 관리할 수 있습니다.
+ServerStrings.cs	console.nosave	Could not save the server settings: {0}	서버 설정을 저장하지 못했습니다: {0}
+ServerStrings.cs	console.lamp.rest	REST	REST
+ServerStrings.cs	console.lamp.db	Database	데이터베이스
+ServerStrings.cs	console.external	 (external)	(외부)
+ServerStrings.cs	console.inuse	in use by another program	다른 프로그램이 사용 중
+ServerStrings.cs	console.backup	Backup now	지금 백업
+ServerStrings.cs	console.backup.done	Backup made: backups\\{0}	백업 완료: backups\\{0}
+ServerStrings.cs	console.restore	Restore...	복원...
+ServerStrings.cs	console.restore.none	No backups yet. Use \"Backup now\" first (updates also make one).	아직 백업이 없습니다. 먼저 \"지금 백업\"을 실행하세요. 업데이트할 때도 백업이 만들어집니다.
+ServerStrings.cs	console.restore.ask	Restore the backup {0}?\n\nThe server is stopped, and your current accounts, characters and bots are replaced by the ones in the backup. Anything played since then is lost.	백업 {0}을 복원할까요?\n\n서버를 중지한 뒤 현재 계정, 캐릭터, 봇을 백업에 저장된 데이터로 교체합니다. 백업 이후의 플레이 내역은 모두 사라집니다.
+ServerStrings.cs	console.restore.running	Restoring {0}...	{0} 복원 중...
+ServerStrings.cs	console.restore.done	Restored {0}. Start the server to play.	{0}을 복원했습니다. 플레이하려면 서버를 시작하세요.
+ServerStrings.cs	console.script.failed	{0} did not finish (exit code {1}). The last lines in the log box say why. Fix that, then run it again.	{0} 작업이 끝나지 않았습니다(종료 코드 {1}). 로그 창의 마지막 줄에서 원인을 확인하고 해결한 뒤 다시 실행하세요.
+ServerStrings.cs	console.sent	Sent: {0}	보냄: {0}
+ServerStrings.cs	console.logs.world	Server.log (world)	Server.log (월드)
+ServerStrings.cs	console.logs.login	Bnet.log (login)	Bnet.log (로그인)
+ServerStrings.cs	console.logs.worldout	worldserver console output	worldserver 콘솔 출력
+ServerStrings.cs	console.logs.loginout	bnetserver console output	bnetserver 콘솔 출력
+ServerStrings.cs	add.title	Add a server	서버 추가
+ServerStrings.cs	add.name	Name	이름
+ServerStrings.cs	add.name.hint	e.g. a friend's server	예: 친구 서버
+ServerStrings.cs	add.address	Address	주소
+ServerStrings.cs	add.address.hint	IP address or host name	IP 주소 또는 호스트 이름
+ServerStrings.cs	add.portal	Portal name	포털 이름
+ServerStrings.cs	add.portal.hint	ends in .actual.battle.net	.actual.battle.net으로 끝나는 이름
+ServerStrings.cs	add.key	Public key	공개 키
+ServerStrings.cs	add.key.hint	64 hex characters	16진수 64자
+ServerStrings.cs	add.group	Region group	지역 그룹
+ServerStrings.cs	add.group.hint	2-12, not 9	2~12 (9 제외)
+ServerStrings.cs	add.link	How to join a friend (certificate, address)	친구 서버에 접속하는 방법 (인증서, 주소)
+ServerStrings.cs	add.ok	Add server	서버 추가
+ServerStrings.cs	add.cancel	Cancel	취소
+ServerStrings.cs	add.err.name	Give the server a name.	서버 이름을 입력하세요.
+ServerStrings.cs	add.err.dup	A server with that name already exists.	같은 이름의 서버가 이미 있습니다.
+ServerStrings.cs	add.err.address	Enter the IP address or host name of the server.	서버의 IP 주소 또는 호스트 이름을 입력하세요.
+ServerStrings.cs	add.err.portal	The portal name must end in .actual.battle.net.	포털 이름은 .actual.battle.net으로 끝나야 합니다.
+ServerStrings.cs	add.err.key	The public key must be 64 hex characters.	공개 키는 16진수 64자여야 합니다.
+ServerStrings.cs	add.err.group	The region group must be 2-12 (not 9).	지역 그룹은 2~12 사이여야 하며 9는 사용할 수 없습니다.
+DayNightStrings.cs	btn.daycycle	Day and night...	낮과 밤...
+DayNightStrings.cs	day.title	Day and night speed (experimental)	낮과 밤의 전환 속도
+DayNightStrings.cs	day.what	Experimental: this speeds up the realm's in-game clock, but the sky in the game may not follow it (the clock runs fast while it does not get lighter or darker). 1x (normal) is the default, as on live. Events, resets and respawns keep the real clock.	서버에서 낮과 밤이 바뀌는 속도입니다. 모든 플레이어에게 같은 하늘이 보입니다. 하늘만 바뀌며 이벤트, 초기화, 재생성 시간은 실제 시간 기준으로 유지됩니다.
+DayNightStrings.cs	day.x1	1x (normal)	1배 (보통)
+DayNightStrings.cs	day.x2	2x	2배
+DayNightStrings.cs	day.x3	3x	3배
+DayNightStrings.cs	day.x5	5x	5배
+DayNightStrings.cs	day.x10	10x	10배
+DayNightStrings.cs	day.now	Now: {0}. One day takes {1} hours.	현재: {0}. 게임 속 하루는 실제 {1}시간입니다.
+DayNightStrings.cs	day.own	Now: your own speed = {0}. Choosing one above replaces it.	현재: 사용자 지정 속도 = {0}. 위 옵션 중 하나를 선택하면 현재 값을 덮어씁니다.
+DayNightStrings.cs	day.later	But {0} sets the speed too and wins: take that line out of it.	{0} 파일에도 속도가 설정되어 있어 그 값이 우선합니다. 해당 파일에서 그 줄을 삭제하세요.
+DayNightStrings.cs	day.time	In the game you can also type .time day, .time night or .time auto for your own character.	게임에서 .time day, .time night 또는 .time auto를 입력하면 내 캐릭터에게 보이는 시간을 따로 설정할 수 있습니다.
+DayNightStrings.cs	day.saved	Saved: {0}.	저장됨: {0}.
+DayNightStrings.cs	day.restart	A running server restarts when you close this window, so the new speed takes effect.	이 창을 닫으면 실행 중인 서버가 다시 시작되고 새 속도가 적용됩니다.
+MainStrings.cs	play.norunner	{0} is a Windows program and needs Proton or Wine here, and none was found. Install one (Steam Deck: GE-Proton with ProtonUp-Qt), pick it in Settings > Configure launch method, then press PLAY again.	{0}은(는) Windows 프로그램이라 여기서는 Proton 또는 Wine이 필요하지만 찾지 못했습니다. 하나를 설치하고(Steam Deck: ProtonUp-Qt로 GE-Proton 설치) 설정 > 실행 방식 설정에서 선택한 뒤 ‘지금 플레이’를 다시 누르세요.
+MainStrings.cs	play.runnerchosen	No game start command was set: using {0} (change it in Settings > Configure launch method).	게임 실행 명령이 설정되지 않았습니다: {0}을(를) 사용합니다(설정 > 실행 방식 설정에서 변경).
+LocalizationTable.cs	bots.living	Living world	살아있는 세계
+LocalizationTable.cs	bots.livingsub	{0} awake\nwhole continent\n16 GB or more	{0}명 활동\n대륙 전체\n16GB 이상
+LocalizationTable.cs	bots.livingsmall	whole continent\nneeds 16 GB\nthis PC: {0} GB	대륙 전체\n16GB 필요\n이 PC: {0}GB
+LocalizationTable.cs	bots.livingwhat	Living world: about 600 bots stay awake across the whole continent you are on, levelling and travelling even far from you. The server then uses about 6 to 7 GB of memory.	살아있는 세계: 약 600명의 봇이 당신이 있는 대륙 전체에서 활동하며, 멀리 떨어져 있어도 레벨을 올리고 여행합니다. 이때 서버는 약 6~7GB의 메모리를 사용합니다.
+LocalizationTable.cs	bots.livingsaved	Bots now fill the whole continent you are on, not only the area around you.	이제 봇이 주변뿐 아니라 당신이 있는 대륙 전체를 채웁니다.
+LocalizationTable.cs	bots.livingalso	The Living world file ({0}) is there too, so the bots fill the whole continent.	살아있는 세계 파일({0})도 있어서 봇이 대륙 전체를 채웁니다.
+LocalizationTable.cs	bots.livingtight	This PC has {0} GB of memory. Living world keeps about 600 bots awake across the whole continent: the server alone uses about 6 to 7 GB, and the game 3 to 5 GB more. It works with {0} GB, but close other big programs (browsers, other games) while you play.\n\nYes: use Living world.\nNo: keep the bots as they are.	이 PC의 메모리는 {0}GB입니다. 살아있는 세계는 대륙 전체에서 약 600명의 봇을 활동시킵니다: 서버만 약 6~7GB, 게임이 3~5GB를 더 사용합니다. {0}GB로도 작동하지만, 플레이하는 동안 다른 큰 프로그램(브라우저, 다른 게임)은 닫아 주세요.\n\n예: 살아있는 세계 사용.\n아니요: 봇 설정 유지.
+LocalizationTable.cs	bots.livingunknown	The launcher could not read how much memory this PC has. Living world keeps about 600 bots awake across the whole continent and needs 16 GB of memory or more (24 GB to be comfortable): the server alone uses about 6 to 7 GB.\n\nYes: use Living world.\nNo: keep the bots as they are.	런처가 이 PC의 메모리 크기를 읽지 못했습니다. 살아있는 세계는 대륙 전체에서 약 600명의 봇을 활동시키며 16GB 이상의 메모리가 필요합니다(여유 있게는 24GB): 서버만 약 6~7GB를 사용합니다.\n\n예: 살아있는 세계 사용.\n아니요: 봇 설정 유지.
+MainStrings.cs	update.download	Download	다운로드
+MainStrings.cs	update.fromzip	From a zip...	zip에서 설치...
+MainStrings.cs	update.zip.pick	Choose the Bots repack zip	봇 리팩 zip 선택
+MainStrings.cs	update.zip.type	Bots repack	봇 리팩
+MainStrings.cs	update.zip.ask	Do you want to install an update package (zip) you already have instead? The server is stopped and restarted, characters are kept and a backup is made first.	이미 가지고 있는 업데이트 파일(zip)을 대신 설치할까요? 먼저 백업한 뒤 서버를 중지하고 다시 시작합니다. 캐릭터는 그대로 유지됩니다.
+MainStrings.cs	update.copy	This launcher is an old copy: {0}, from {1}. Updates replace the launcher's own file, never a renamed or copied one.\n\nClose this window and start {2} instead (a shortcut may still point to the copy).	이 런처는 오래된 사본입니다: {0}, 날짜 {1}. 업데이트는 런처의 원본 파일만 교체하며, 이름을 바꾸거나 복사한 파일은 교체하지 않습니다.\n\n이 창을 닫고 대신 {2}을(를) 실행하세요(바로 가기가 아직 사본을 가리킬 수 있습니다).
+SetupText.cs	btn.back	Back	뒤로
+SetupText.cs	btn.next	Next	다음
+SetupText.cs	btn.finish	Finish	마침
+SetupText.cs	btn.cancel	Cancel	취소
+LocalizationTable.cs	build.olderplays	Your game is build {0}; this release is made for build {1}. Older builds still work, but if the login fails (a certificate error, for example), update the game with Battle.net (WoW Forever) first.	현재 게임 빌드는 {0}이고, 이 버전은 빌드 {1}용입니다. 이전 빌드도 작동하지만 로그인에 실패하면(예: 인증서 오류) 먼저 Battle.net에서 게임(WoW Forever)을 업데이트하세요.
+LocalizationTable.cs	relay.second	Playing \"{0}\" while your own server runs. If the game is cut off when it joins the realm, {0}'s realm hands out 127.0.0.1 as its address: set its realm address to that PC's network address.	내 서버가 실행 중인 상태에서 "{0}"에서 플레이하고 있습니다. 서버에 들어갈 때 연결이 끊기면 {0} 서버가 주소로 127.0.0.1을 알려 주는 것입니다. 그 서버의 realm 주소를 해당 PC의 네트워크 주소로 설정하세요.
+SetupText.cs	welcome.setup	Set up my server	내 서버 설정
+SetupText.cs	welcome.setup.what	Your own server with bots on this PC. A guided setup: game folder, start command, server folder, certificate, hosts line and your first account.	이 PC에서 봇이 있는 나만의 서버를 운영합니다. 게임 폴더, 시작 명령, 서버 폴더, 인증서, hosts 줄, 첫 계정까지 단계별로 안내합니다.
+SetupText.cs	welcome.own.what	Nothing is made for you. For a server you built and run yourself on this PC: the setup asks for its folder and connects your game to it.	자동으로 만들어 주는 것은 없습니다. 이 PC에서 직접 빌드해 운영하는 서버용입니다. 설정에서 서버 폴더를 묻고 게임을 그 서버에 연결합니다.
+SetupText.cs	welcome.install	Install my server	내 서버 설치
+SetupText.cs	welcome.install.what	Your own server with bots on this PC, in one click: the database, your game's map data, the certificate, the add-on and the shortcuts. About 20 to 40 minutes the first time.	클릭 한 번으로 이 PC에 봇이 있는 나만의 서버를 설치합니다. 데이터베이스, 내 게임의 지도 데이터, 인증서, 애드온, 바로 가기가 포함됩니다. 처음에는 약 20~40분이 걸립니다.
+SetupText.cs	install.title	Install	설치
+SetupText.cs	install.ready.head	Install WoW Forever Bots on this PC	이 PC에 WoW Forever Bots 설치
+SetupText.cs	install.ready.what	This folder is not installed yet. The install sets up the database, the certificate and the ForeverBots add-on, builds the map data from your own game, and starts the server.	이 폴더는 아직 설치되지 않았습니다. 데이터베이스, 인증서, ForeverBots 애드온을 설정하고 내 게임에서 지도 데이터를 만든 다음 서버를 시작합니다.
+SetupText.cs	install.folder	Package folder	패키지 폴더
+SetupText.cs	install.game	Game folder	게임 폴더
+SetupText.cs	install.space	Free space	남은 공간
+SetupText.cs	install.browse	Browse...	찾아보기...
+SetupText.cs	install.game.looking	Looking for your game folder...	게임 폴더를 찾는 중...
+SetupText.cs	install.game.ok	✓ Build {0}: the server accepts this client	✓ 빌드 {0}: 서버에서 사용할 수 있습니다
+SetupText.cs	install.game.none	No game folder found. Press Browse and choose the folder of your WoW Forever game.	게임 폴더를 찾지 못했습니다. 찾아보기를 눌러 WoW Forever 게임 폴더를 선택하세요.
+SetupText.cs	install.game.untested	! Build {0} is newer than this package was tested with. Install asks whether to play it anyway, at your own risk.	! 빌드 {0}: 테스트한 빌드보다 새 버전입니다. 설치할 때 계속할지 묻습니다.
+SetupText.cs	install.game.bad	✗ Build {0}: this server does not accept it. Choose another game folder.	✗ 빌드 {0}: 이 서버에서 사용할 수 없습니다. 다른 게임 폴더를 선택하세요.
+SetupText.cs	install.space.ok	{0} free. About 50 GB are needed while the game data is built; 3 GB stay.	{0} 남음. 게임 데이터를 만드는 동안 약 50GB가 필요하고, 끝나면 3GB만 사용합니다.
+SetupText.cs	install.space.low	Only {0} free, about 50 GB are needed. Free some space before you install.	{0}만 남았습니다. 약 50GB가 필요하니 설치 전에 공간을 확보하세요.
+SetupText.cs	install.space.unknown	About 50 GB are needed while the game data is built; 3 GB stay.	게임 데이터를 만드는 동안 약 50GB가 필요하고, 끝나면 3GB만 사용합니다.
+SetupText.cs	install.note.win	About 20 to 40 minutes the first time. Windows asks for permission when a step needs it: the certificate and the hosts line, and the add-on if the game folder is protected.	처음에는 약 20~40분이 걸립니다. 필요한 단계에서 Windows가 권한을 요청합니다. 인증서와 hosts 줄, 그리고 게임 폴더가 보호된 경우 애드온입니다.
+SetupText.cs	install.note.linux	About 20 to 40 minutes the first time. Your system asks for your password when a step needs it (certificate and hosts entry).	처음에는 약 20~40분이 걸립니다. 필요한 단계(인증서와 hosts 항목)에서 시스템이 암호를 묻습니다.
+SetupText.cs	install.note.mac	About 20 to 40 minutes the first time. Your Mac asks for your password when a step needs it (certificate and hosts entry).	처음에는 약 20~40분이 걸립니다. 필요한 단계(인증서와 hosts 항목)에서 Mac이 암호를 묻습니다.
+SetupText.cs	install.btn.install	Install	설치
+SetupText.cs	install.btn.retry	Try again	다시 시도
+SetupText.cs	install.btn.log	Open log	로그 열기
+SetupText.cs	install.btn.account	Create account	계정 만들기
+SetupText.cs	install.cancelled	The install was stopped. The steps that are done are kept.	설치를 중지했습니다. 완료된 단계는 유지됩니다.
+SetupText.cs	install.run.head	Installing... step {0} of {1}	설치 중... {0}/{1}단계
+SetupText.cs	install.run.starting	Starting the install...	설치를 시작하는 중...
+SetupText.cs	install.run.slow	The slow part: 10 to 20 minutes. You can minimise this window; the install keeps running.	가장 오래 걸리는 단계입니다(10~20분). 이 창을 최소화해도 설치는 계속됩니다.
+SetupText.cs	install.run.perm	A permission window may be waiting for you (certificate and hosts entry). Answer it so the install can go on.	권한 요청 창이 기다리고 있을 수 있습니다(인증서와 hosts 항목). 응답해야 설치가 계속됩니다.
+SetupText.cs	install.done.head	The install is finished	설치가 끝났습니다
+SetupText.cs	install.done.next	Next: create your account, then press PLAY.	다음: 계정을 만든 뒤 지금 플레이를 누르세요.
+SetupText.cs	install.fail.head	The install stopped at step {0} of {1}	{0}/{1}단계에서 설치가 멈췄습니다
+SetupText.cs	install.fail.nostart	The install did not start	설치를 시작하지 못했습니다
+SetupText.cs	install.fail.fix	Fix that, then press Try again: the steps already done are kept.	문제를 해결한 뒤 다시 시도를 누르세요. 이미 끝난 단계는 유지됩니다.
+SetupText.cs	install.cancel.ask	Stop the install?\n\nThe steps that are done are kept. Press Install again to go on from there.	설치를 중지할까요?\n\n완료된 단계는 유지됩니다. 설치를 다시 누르면 그 지점부터 이어서 진행합니다.
+SetupText.cs	install.cancel.yes	Stop the install	설치 중지
+SetupText.cs	install.cancel.no	Keep installing	계속 설치
+SetupText.cs	install.step.1	Checking the folder	폴더 확인
+SetupText.cs	install.step.2	Finding your WoW Forever game folder	WoW Forever 게임 폴더 찾기
+SetupText.cs	install.step.3	Setting up the database	데이터베이스 설정
+SetupText.cs	install.step.4	Game data (maps) from your own client	내 클라이언트에서 게임 데이터(지도) 만들기
+SetupText.cs	install.step.5	Certificate and hosts entry	인증서와 hosts 항목
+SetupText.cs	install.step.6	Installing the ForeverBots add-on	ForeverBots 애드온 설치
+SetupText.cs	install.step.7	Application menu and desktop shortcuts	애플리케이션 메뉴와 바탕 화면 바로 가기
+SetupText.cs	install.step.7.win	Start Menu and Desktop shortcuts	시작 메뉴와 바탕 화면 바로 가기
+SetupText.cs	install.step.7.mac	Applications and Desktop shortcuts	응용 프로그램과 데스크탑 바로 가기
+SetupText.cs	install.step.8	Starting the server	서버 시작
+SetupText.cs	install.data	Game data	게임 데이터
+SetupText.cs	install.data.browse	Folder with game data (an install folder or its server/data)	게임 데이터가 있는 폴더(설치 폴더 또는 그 안의 server/data)
+SetupText.cs	install.data.looking	Looking for game data of an earlier install...	이전 설치의 게임 데이터를 찾는 중...
+SetupText.cs	install.data.extract	Extract from my game (10 to 20 minutes)	내 게임에서 추출(10~20분)
+SetupText.cs	install.data.none	No game data of an earlier install was found next to this folder. Browse to pick one.	이 폴더 옆에서 이전 설치의 게임 데이터를 찾지 못했습니다. 찾아보기를 눌러 직접 선택할 수 있습니다.
+SetupText.cs	install.data.none.picked	No game data in that folder.	그 폴더에는 게임 데이터가 없습니다.
+SetupText.cs	install.data.counts	{0} map files, {1} pathfinding maps	지도 파일 {0}개, 길찾기 지도 {1}개
+SetupText.cs	install.data.unfinished	 (not finished)	 (미완성)
+SetupText.cs	install.data.copy	Copy the complete data of {0} (skips the extraction)	{0}의 완성된 데이터 복사(추출 생략)
+SetupText.cs	install.data.finish	Copy the unfinished data of {0}, build what is missing	{0}의 미완성 데이터를 복사하고 빠진 부분 만들기
+SetupText.cs	install.data.fresh	Do not copy: extract everything from my game	복사하지 않고 모두 내 게임에서 추출
+SetupText.cs	install.data.fresh.info	Takes 10 to 20 minutes and about 45 GB of free space while it runs.	10~20분이 걸리며 작업 중에 약 45GB의 여유 공간이 필요합니다.
+SetupText.cs	install.data.keep	Keep the game data of this folder (skips the extraction)	이 폴더의 게임 데이터 유지(추출 생략)
+SetupText.cs	install.data.continue	Continue where the extraction stopped	추출이 멈춘 곳부터 계속
+SetupText.cs	install.data.again	Delete it and extract the game data again	삭제하고 게임 데이터 다시 추출
+SetupText.cs	install.data.again.info	The data in this folder is deleted first. Takes 10 to 20 minutes.	이 폴더의 데이터를 먼저 삭제합니다. 10~20분이 걸립니다.
+SetupText.cs	install.data.own	Already in this folder: {0}.	이 폴더에 이미 있음: {0}.
+SetupText.cs	install.data.own.partial	Not finished in this folder: {0}. Only what is missing is built.	이 폴더에 미완성 상태로 있음: {0}. 빠진 부분만 만듭니다.
+SetupText.cs	install.data.stale	Not used: {0} ({1}).	사용 안 함: {0} ({1}).
+SetupText.cs	install.data.stale.own	This folder's data was {0}. It is kept; extract again if the server does not start.	이 폴더의 데이터 상태: {0}. 데이터는 유지됩니다. 서버가 시작되지 않으면 다시 추출하세요.
+StartHelpStrings.cs	help.runtime.old	This PC has an old Microsoft Visual C++ runtime (version {0}). The server and the map tools can crash with it.\n\nInstall the current one from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	이 PC의 Microsoft Visual C++ 런타임이 오래되었습니다(버전 {0}). 서버와 지도 도구가 이 때문에 비정상 종료될 수 있습니다.\n\n지금 Microsoft의 최신 버전을 설치할까요? 약 25MB이며 Windows가 권한을 한 번 묻습니다. 캐릭터는 그대로입니다.
+StartHelpStrings.cs	help.runtime.missing	A part of the Microsoft Visual C++ runtime is missing on this PC ({0}). The database and the server cannot start without it.\n\nInstall it from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	이 PC에 Microsoft Visual C++ 런타임의 일부({0})가 없습니다. 이 파일이 없으면 데이터베이스와 서버가 시작되지 않습니다.\n\n지금 Microsoft에서 설치할까요? 약 25MB이며 Windows가 권한을 한 번 묻습니다. 캐릭터는 그대로입니다.
+StartHelpStrings.cs	help.runtime.work	Installing the Microsoft Visual C++ runtime. Press Yes when Windows asks...	Microsoft Visual C++ 런타임을 설치하는 중입니다. Windows가 물으면 예를 누르세요...
+StartHelpStrings.cs	help.runtime.failed	The Microsoft Visual C++ runtime could not be installed, or Windows still uses the old files.\n\nRestart the PC and open the launcher again. If the question comes back, download the installer from Microsoft, run it and choose Install or Repair.	Microsoft Visual C++ 런타임을 설치하지 못했거나 Windows가 아직 이전 파일을 사용하고 있습니다.\n\nPC를 다시 시작한 뒤 런처를 다시 여세요. 같은 질문이 다시 나오면 Microsoft에서 설치 프로그램을 내려받아 실행하고 설치 또는 복구를 선택하세요.
+StartHelpStrings.cs	help.btn.install	Install	설치
+StartHelpStrings.cs	help.btn.download	Download	내려받기
+StartHelpStrings.cs	help.btn.later	Later	나중에

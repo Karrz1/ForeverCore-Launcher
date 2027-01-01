@@ -1,0 +1,48 @@
+# Build image for the Linux package: Ubuntu 22.04 (glibc 2.35), with the OLDEST toolchain and libraries the server source accepts.
+# The programs only need the glibc they were linked against, and everything else travels in the package (build-package.ps1 copies it with
+# ldd), so building on the oldest glibc we support makes the package run on Ubuntu 22.04 and on everything newer.
+#
+# Minimums of the server source (karrz1-TrinityCore, forever-bots):
+#   cmake 3.24      CMakeLists.txt                  (22.04 ships 3.22: the pinned 3.24.3 comes from PyPI, which has no 3.24.4)
+#   gcc 11.1        cmake/compiler/gcc/settings.cmake  (22.04: 11.4)
+#   Boost 1.74      dep/boost/CMakeLists.txt (Linux)   (22.04: 1.74.0)
+#   OpenSSL 3.0, MySQL 8.0 client library, readline, zlib, bzip2  (22.04: 3.0.2, 8.0.x, ...)
+#
+# Built and run by build-server.ps1 -Docker and build-package.ps1 -Docker (Invoke-InDocker in linux-common.ps1); not meant to be used by hand.
+FROM ubuntu:22.04
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    DOTNET_CLI_TELEMETRY_OPTOUT=1 \
+    DOTNET_NOLOGO=1 \
+    DOTNET_ROOT=/usr/share/dotnet
+
+# server build + packaging tools (patchelf, zip, 7z/bsdtar for the base database, ss from iproute2 for build-database.ps1's port test) + what mysqld, mysql and PowerShell load (libaio1, libnuma1, libicu70)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential git curl ca-certificates xz-utils unzip zip p7zip-full libarchive-tools patchelf \
+        python3 python3-pip pkg-config \
+        libssl-dev libmysqlclient-dev libreadline-dev libbz2-dev zlib1g-dev libncurses-dev \
+        libboost1.74-dev libboost-filesystem1.74-dev libboost-program-options1.74-dev libboost-regex1.74-dev \
+        libboost-locale1.74-dev libboost-system1.74-dev libboost-thread1.74-dev \
+        libaio1 libnuma1 libicu70 iproute2 \
+    && rm -rf /var/lib/apt/lists/*
+
+# the oldest cmake the source accepts
+RUN pip3 install --no-cache-dir cmake==3.24.3
+
+# PowerShell 7 (runs the build scripts); same release as build-package.ps1 puts into the package
+ARG PWSH_VERSION=7.6.10
+ARG PWSH_SHA256=e261cabc91c78a9afe8d1e5f24731ab0d38204735ab2ec94b0af55102652e10d
+RUN curl -fsSL -o /tmp/pwsh.tgz "https://github.com/PowerShell/PowerShell/releases/download/v${PWSH_VERSION}/powershell-${PWSH_VERSION}-linux-x64.tar.gz" \
+    && echo "${PWSH_SHA256}  /tmp/pwsh.tgz" | sha256sum -c - \
+    && mkdir -p /opt/pwsh && tar -xzf /tmp/pwsh.tgz -C /opt/pwsh && chmod 755 /opt/pwsh/pwsh \
+    && ln -s /opt/pwsh/pwsh /usr/local/bin/pwsh && rm /tmp/pwsh.tgz
+
+# .NET SDK: build-package.ps1 publishes the launcher
+RUN curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh \
+    && bash /tmp/dotnet-install.sh --channel 10.0 --install-dir "$DOTNET_ROOT" \
+    && ln -s "$DOTNET_ROOT/dotnet" /usr/local/bin/dotnet && rm /tmp/dotnet-install.sh
+
+# the build runs as the user of the host (docker run --user) on folders that user owns
+RUN git config --system safe.directory '*'
+
+WORKDIR /work/launcher

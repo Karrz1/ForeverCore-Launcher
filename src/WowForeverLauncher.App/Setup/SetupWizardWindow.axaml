@@ -1,0 +1,139 @@
+<skin:ForeverWindow xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:skin="using:WowForeverLauncher.App.Skin"
+                    xmlns:setup="using:WowForeverLauncher.App.Setup"
+                    x:Class="WowForeverLauncher.App.Setup.SetupWizardWindow"
+                    Title="WoW Forever setup"
+                    WindowStartupLocation="CenterOwner"
+                    DesignWidth="680" DesignHeight="404" DragHeight="56" LanguageLeft="500" ArtName="setup" ShowLogo="False" ShowLanguageButtons="True">
+  <!-- The original SetupForm's layout (680 x 520): stage header, progress bar, body area (24,164,632,276), status line, two buttons at y 454.
+       Every control sits at design coordinates; the window scales them. -->
+  <skin:ForeverWindow.Styles>
+    <Style Selector="TextBlock.body">
+      <Setter Property="FontSize" Value="12.67" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+      <Setter Property="Foreground" Value="{StaticResource FlTextBrush}" />
+    </Style>
+    <Style Selector="TextBlock.label">
+      <Setter Property="FontSize" Value="13.33" />
+      <Setter Property="Foreground" Value="{StaticResource FlTextBrush}" />
+    </Style>
+    <Style Selector="TextBlock.small">
+      <Setter Property="FontSize" Value="11.33" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+      <Setter Property="Foreground" Value="{StaticResource FlText2Brush}" />
+    </Style>
+    <Style Selector="TextBlock.mono">
+      <Setter Property="FontFamily" Value="{x:Static skin:SkinFonts.Mono}" />
+      <Setter Property="FontSize" Value="11.33" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+      <Setter Property="Foreground" Value="{StaticResource FlText2Brush}" />
+    </Style>
+    <Style Selector="TextBox.input">
+      <Setter Property="Background" Value="#140A09" />
+      <Setter Property="Height" Value="26" />
+      <Setter Property="MinHeight" Value="26" />
+      <Setter Property="Padding" Value="5,2" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="ListBoxItem">
+      <Setter Property="MinHeight" Value="22" />
+      <Setter Property="Padding" Value="6,2" />
+    </Style>
+    <Style Selector="TextBox.mono">
+      <Setter Property="FontFamily" Value="{x:Static skin:SkinFonts.Mono}" />
+      <Setter Property="FontSize" Value="11.33" />
+    </Style>
+  </skin:ForeverWindow.Styles>
+
+  <Canvas Width="680" Height="520">
+
+    <!-- stage header -->
+    <skin:PanelHeader x:Name="HeaderText" Canvas.Left="24" Canvas.Top="130" PointSize="16" Outlined="False" />
+    <TextBlock x:Name="StepTitle" Canvas.Left="47" Canvas.Top="198" Width="398" TextWrapping="NoWrap" FontSize="20" FontWeight="Bold" Foreground="#FFF4D8" TextTrimming="CharacterEllipsis" />
+    <TextBlock x:Name="StepCounter" Classes="small" Canvas.Left="453" Canvas.Top="207" Width="180" TextAlignment="Right" TextWrapping="NoWrap" />
+    <setup:SetupBar x:Name="Bar" Canvas.Left="44" Canvas.Top="232" Width="592" Height="18" />
+
+    <!-- welcome -->
+    <Canvas x:Name="WelcomePanel" Width="680" Height="520">
+      <TextBlock x:Name="WelcomeText" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+    </Canvas>
+
+    <!-- game folder -->
+    <Canvas x:Name="GamePanel" Width="680" Height="520" IsVisible="False">
+      <TextBlock x:Name="GameIntro" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+      <TextBox x:Name="GameDirBox" Classes="input" Canvas.Left="44" Canvas.Top="324" Width="384" />
+      <skin:FButton x:Name="GameBrowseButton" Canvas.Left="434" Canvas.Top="320" Width="100" Height="34" />
+      <skin:FButton x:Name="GameFindButton" Canvas.Left="540" Canvas.Top="320" Width="96" Height="34" />
+      <Canvas x:Name="CandidatesPanel" Width="680" Height="520" IsVisible="False">
+        <ListBox x:Name="CandidatesList" Canvas.Left="44" Canvas.Top="358" Width="430" Height="40" />
+        <skin:FButton x:Name="UseCandidateButton" Canvas.Left="482" Canvas.Top="360" Width="154" Height="34" />
+      </Canvas>
+    </Canvas>
+
+    <!-- how to start the game -->
+    <Canvas x:Name="LaunchPanel" Width="680" Height="520" IsVisible="False">
+      <TextBlock x:Name="LaunchIntro" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+      <TextBlock x:Name="PresetLabel" Classes="label" Canvas.Left="47" Canvas.Top="301" />
+      <ComboBox x:Name="PresetBox" Canvas.Left="160" Canvas.Top="298" Width="368" Height="26" />
+      <skin:FButton x:Name="CheckCommandButton" Canvas.Left="536" Canvas.Top="294" Width="100" Height="34" />
+      <TextBlock x:Name="CommandLabel" Classes="label" Canvas.Left="47" Canvas.Top="332" />
+      <TextBox x:Name="CommandBox" Classes="input mono" Canvas.Left="160" Canvas.Top="328" Width="476" />
+      <TextBlock x:Name="EnvLabel" Classes="label" Canvas.Left="47" Canvas.Top="362" />
+      <TextBox x:Name="EnvBox" Classes="mono" Canvas.Left="160" Canvas.Top="358" Width="476" Height="36" AcceptsReturn="True" TextWrapping="NoWrap" />
+    </Canvas>
+
+    <!-- server folder -->
+    <Canvas x:Name="ServerPanel" Width="680" Height="520" IsVisible="False">
+      <TextBlock x:Name="ServerIntro" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+      <skin:FButton x:Name="GetServerButton" Canvas.Left="488" Canvas.Top="330" Width="148" Height="34" />
+      <skin:FCheck x:Name="SkipServerCheck" Canvas.Left="44" Canvas.Top="298" Width="592" Height="24" />
+      <Canvas x:Name="ServerFolderRow" Width="680" Height="520">
+        <TextBox x:Name="ServerDirBox" Classes="input" Canvas.Left="44" Canvas.Top="334" Width="330" />
+        <skin:FButton x:Name="ServerBrowseButton" Canvas.Left="380" Canvas.Top="330" Width="100" Height="34" />
+        <TextBlock x:Name="ServerFound" Classes="mono" Canvas.Left="47" Canvas.Top="368" Width="586" />
+      </Canvas>
+    </Canvas>
+
+    <!-- certificates and hosts -->
+    <Canvas x:Name="CertPanel" Width="680" Height="520" IsVisible="False">
+      <TextBlock x:Name="CertIntro" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+      <TextBlock x:Name="PortalLabel" Classes="label" Canvas.Left="47" Canvas.Top="305" />
+      <TextBox x:Name="PortalBox" Classes="input" Canvas.Left="160" Canvas.Top="302" Width="260" />
+      <skin:FButton x:Name="SetUpCertButton" Canvas.Left="428" Canvas.Top="298" Width="208" Height="34" />
+      <TextBlock x:Name="CertResult" Classes="small" Canvas.Left="47" Canvas.Top="338" Width="440" MaxLines="2" TextTrimming="CharacterEllipsis" />
+      <TextBlock x:Name="HostsResultText" Classes="small" Canvas.Left="47" Canvas.Top="370" Width="440" MaxLines="2" TextTrimming="CharacterEllipsis" />
+      <skin:FButton x:Name="CopyLineButton" Canvas.Left="496" Canvas.Top="352" Width="140" Height="34" IsVisible="False" />
+    </Canvas>
+
+    <!-- account -->
+    <Canvas x:Name="AccountPanel" Width="680" Height="520" IsVisible="False">
+      <TextBlock x:Name="AccountIntro" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+      <skin:FButton x:Name="StartServerButton" Canvas.Left="486" Canvas.Top="304" Width="150" Height="30" IsVisible="False" />
+      <TextBlock x:Name="AccountNameLabel" Classes="label" Canvas.Left="47" Canvas.Top="310" />
+      <TextBox x:Name="AccountNameBox" Classes="input" Canvas.Left="206" Canvas.Top="306" Width="216" MaxLength="60" />
+      <TextBlock x:Name="PasswordLabel" Classes="label" Canvas.Left="47" Canvas.Top="340" />
+      <TextBox x:Name="PasswordBox" Classes="input" Canvas.Left="206" Canvas.Top="336" Width="300" PasswordChar="●" MaxLength="16" />
+      <TextBlock x:Name="PasswordAgainLabel" Classes="label" Canvas.Left="47" Canvas.Top="370" />
+      <TextBox x:Name="PasswordAgainBox" Classes="input" Canvas.Left="206" Canvas.Top="366" Width="300" PasswordChar="●" MaxLength="16" />
+      <TextBlock x:Name="LoginHint" Classes="small" Canvas.Left="514" Canvas.Top="368" Width="122" Foreground="{StaticResource FlGoldBrush}" />
+      <TextBlock x:Name="PasswordHint" Classes="small" Canvas.Left="514" Canvas.Top="338" Width="122" />
+    </Canvas>
+
+    <!-- done -->
+    <Canvas x:Name="DonePanel" Width="680" Height="520" IsVisible="False">
+      <TextBlock x:Name="DoneText" Classes="body" Canvas.Left="47" Canvas.Top="260" Width="586" />
+      <TextBox x:Name="SummaryText" Classes="mono" Canvas.Left="44" Canvas.Top="286" Width="592" Height="106" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap" BorderThickness="0" />
+    </Canvas>
+
+    <!-- status line (the original's accountMsg / infoText place) -->
+    <TextBlock x:Name="StatusText" Canvas.Left="47" Canvas.Top="402" Width="586" Height="45" FontSize="11.33" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxLines="3" />
+
+    <!-- buttons: y 454, height 40 -->
+    <skin:FButton x:Name="SkipSetupButton" Canvas.Left="44" Canvas.Top="454" Width="150" Height="40" />
+    <skin:FButton x:Name="CancelButton" Canvas.Left="200" Canvas.Top="454" Width="100" Height="40" IsVisible="False" />
+    <skin:FButton x:Name="BackButton" Canvas.Left="306" Canvas.Top="454" Width="78" Height="40" />
+    <skin:FButton x:Name="SkipStepButton" Canvas.Left="390" Canvas.Top="454" Width="128" Height="40" />
+    <skin:FButton x:Name="NextButton" Canvas.Left="526" Canvas.Top="454" Width="110" Height="40" />
+  </Canvas>
+</skin:ForeverWindow>

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- UI tests: the launcher's windows run headless (no screen) and every action button is pressed the way a player would, against a fake
+       package (server conf files, certificates, a mysql client in mysql\bin) with no MySQL on PATH. Anything that changes the PC (UAC, firewall,
+       the root store, the hosts file, the router) is faked. Part of the release checks: "dotnet test" runs it with the other tests. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.2" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+    <PackageReference Include="Avalonia.Headless" Version="12.1.6" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Content Include="xunit.runner.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/WowForeverLauncher.App/WowForeverLauncher.App.csproj" />
+  </ItemGroup>
+</Project>

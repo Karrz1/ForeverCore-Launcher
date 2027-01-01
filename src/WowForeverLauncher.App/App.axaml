@@ -1,0 +1,25 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="WowForeverLauncher.App.App"
+             RequestedThemeVariant="Dark">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://WowForeverLauncher/Skin/ThemeResources.axaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme>
+      <FluentTheme.Palettes>
+        <ColorPaletteResources x:Key="Dark" Accent="#E0B048" RegionColor="#18120F"
+                               AltHigh="#18120F" AltMediumHigh="#CC18120F" AltMedium="#9918120F" AltMediumLow="#6618120F" AltLow="#3318120F"
+                               BaseHigh="#F0E8D8" BaseMediumHigh="#CCF0E8D8" BaseMedium="#99F0E8D8" BaseMediumLow="#66F0E8D8" BaseLow="#33F0E8D8"
+                               ChromeLow="#120D0A" ChromeMediumLow="#241B15" ChromeMedium="#1C1510" ChromeHigh="#8C7448"
+                               ChromeAltLow="#D6C6A8" ChromeDisabledLow="#8A7F70" ChromeDisabledHigh="#2A2019"
+                               ListLow="#26E0B048" ListMedium="#40E0B048" />
+      </FluentTheme.Palettes>
+    </FluentTheme>
+    <StyleInclude Source="avares://WowForeverLauncher/Skin/Theme.axaml" />
+  </Application.Styles>
+</Application>

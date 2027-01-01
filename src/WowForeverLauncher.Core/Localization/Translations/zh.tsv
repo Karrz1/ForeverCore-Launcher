@@ -1,0 +1,947 @@
+# Simplified Chinese launcher texts by y83800211 (GitHub issue #19 on Karrz1/Karrz-playerbots-wow-forever), 21 Nov 2026. Columns: file, key, English, Simplified Chinese.
+LocalizationTable.cs	app	WoW Forever Bots	WoW Forever Bots
+LocalizationTable.cs	tab.news	News	新闻
+LocalizationTable.cs	tab.notes	Patch Notes	更新日志
+LocalizationTable.cs	tab.server	Server	服务器
+LocalizationTable.cs	tab.settings	Settings	设置
+LocalizationTable.cs	tab.ai	Bots	机器人
+LocalizationTable.cs	news.empty	No news yet. News and patch notes are read from the release page on GitHub when the launcher can reach it.	暂无新闻。当启动器能够访问 GitHub 时，将从发布页面读取新闻和更新日志。
+LocalizationTable.cs	btn.start	Start server	启动服务器
+LocalizationTable.cs	btn.stop	Stop server	停止服务器
+LocalizationTable.cs	btn.restart	Restart	重启
+LocalizationTable.cs	btn.autorestart	Auto-restart	自动重启
+LocalizationTable.cs	btn.update	Update	更新
+LocalizationTable.cs	btn.account	Create account	创建账号
+LocalizationTable.cs	btn.settingsfile	Bots / settings	机器人 / 设置
+LocalizationTable.cs	btn.backup	Backup now	立即备份
+LocalizationTable.cs	btn.console	Console menu	控制台菜单
+LocalizationTable.cs	btn.add	Add...	添加...
+LocalizationTable.cs	btn.remove	Remove	移除
+LocalizationTable.cs	btn.join	Join a friend	加入好友
+LocalizationTable.cs	btn.browse	Browse...	浏览...
+LocalizationTable.cs	btn.close	Close	关闭
+LocalizationTable.cs	btn.play	PLAY NOW	开始游戏
+LocalizationTable.cs	btn.ingame	IN GAME	游戏中
+LocalizationTable.cs	play.sub	FOREVER BOTS	FOREVER BOTS
+LocalizationTable.cs	play.sub.running	GAME RUNNING	游戏运行中
+LocalizationTable.cs	play.sub.offline	SERVER OFFLINE	服务器离线
+LocalizationTable.cs	server.hint	Auto-restart: {0}   (the server is started again by itself if it crashes)	自动重启：{0}（若服务器崩溃，将自动重新启动）
+LocalizationTable.cs	server.on	on	开启
+LocalizationTable.cs	server.off	off	关闭
+LocalizationTable.cs	status.title	Realm status	服务器状态
+LocalizationTable.cs	status.online	Online	在线
+LocalizationTable.cs	status.starting	Starting	正在启动
+LocalizationTable.cs	status.offline	Offline	离线
+LocalizationTable.cs	status.checking	Checking...	正在检查...
+LocalizationTable.cs	status.login	Login	登录服务
+LocalizationTable.cs	status.world	World	世界服务
+LocalizationTable.cs	status.noanswer	no answer	无响应
+LocalizationTable.cs	status.ms	{0} ms	{0} 毫秒
+LocalizationTable.cs	status.server	SERVER	服务器
+LocalizationTable.cs	status.autorestart	Auto-restart	自动重启
+LocalizationTable.cs	msg.keepopen	Keep this window open while you play.	游戏期间请保持此窗口开启。
+LocalizationTable.cs	msg.ready	READY. If your first attempt to enter failed, enter again without closing the game.	已就绪。如果首次进入游戏失败，请勿关闭游戏，直接重新登录即可。
+LocalizationTable.cs	msg.starting	The server is starting.	服务器正在启动。
+LocalizationTable.cs	msg.startingfirst	The server is starting. The first start after an update takes a few minutes.	服务器正在启动。更新后的首次启动需要几分钟时间。
+LocalizationTable.cs	msg.offline.local	The server is offline. Press Start server in the Server tab.	服务器已离线。请在“服务器”选项卡中点击“启动服务器”。
+LocalizationTable.cs	msg.offline.remote	This server does not answer. Check the address in the Server tab.	此服务器无响应。请检查“服务器”选项卡中的地址。
+LocalizationTable.cs	msg.gamestarting	Starting the game...	正在启动游戏...
+LocalizationTable.cs	version.known	Bots repack {0}	机器人整合包 {0}
+LocalizationTable.cs	version.ownbuild	Server: own build	服务端：自建版本
+LocalizationTable.cs	version.none	No server package installed yet	尚未安装服务端整合包
+LocalizationTable.cs	version.unknown	Not an installed repack (version unknown)	非已安装的整合包（版本未知）
+LocalizationTable.cs	version.new	Bots repack {0} is out	机器人整合包 {0} 已发布
+LocalizationTable.cs	set.folder	Game folder (_forever_ or _classic_beta_)	游戏目录（_forever_ 或 _classic_beta_）
+LocalizationTable.cs	set.folder.none	(not set, press Browse...)	（未设置，请点击“浏览...”）
+LocalizationTable.cs	set.tray	Hide to the tray while the game runs	游戏运行时最小化到系统托盘
+LocalizationTable.cs	set.update	Read news and check for a new repack on start	启动时读取新闻并检查新整合包
+LocalizationTable.cs	set.autostart	Start the server when the launcher opens	打开启动器时自动启动服务器
+LocalizationTable.cs	set.look	Look	外观主题
+LocalizationTable.cs	set.language	Language	语言
+LocalizationTable.cs	look.ember	Horde	部落
+LocalizationTable.cs	look.slate	Alliance	联盟
+LocalizationTable.cs	look.nightelf	Night Elf	暗夜精灵
+LocalizationTable.cs	nav.home	Home	主页
+LocalizationTable.cs	nav.multi	Multiplayer	联机
+LocalizationTable.cs	news.read	Read news	阅读新闻
+LocalizationTable.cs	multi.join	Play on a friend's server: paste the join code your friend sent you.	在好友的服务器上游玩：粘贴好友发给你的加入代码。
+LocalizationTable.cs	multi.host	Let friends play on this PC's server: turn it on and send them the join code.	让好友连接到此电脑的服务器：开启主机功能并将加入代码发给他们。
+LocalizationTable.cs	play.build	Build: {0}	客户端版本：{0}
+LocalizationTable.cs	play.check	Check for updates	检查更新
+LocalizationTable.cs	play.checking	Checking for updates...	正在检查更新...
+LocalizationTable.cs	play.files	Game files	游戏文件
+LocalizationTable.cs	play.builds	Supported client builds	支持的客户端版本
+LocalizationTable.cs	play.uptodate	Your build is up to date.	你的客户端已是最新版本。
+LocalizationTable.cs	play.checkfail	Could not refresh release information.	无法刷新版本发布信息。
+LocalizationTable.cs	discord.title	Join our Discord	加入我们的 Discord
+LocalizationTable.cs	discord.sub	Help, News & Bug Reports	帮助、新闻与问题反馈
+LocalizationTable.cs	task.start	Starting the server. The first start after an install or update can take several minutes...	正在启动服务器。安装或更新后的首次启动可能需要几分钟...
+LocalizationTable.cs	task.stop	Saving characters and stopping the server (up to a minute)...	正在保存角色数据并停止服务器（最多需要一分钟）...
+LocalizationTable.cs	task.restart	Restarting the server...	正在重启服务器...
+LocalizationTable.cs	task.update	Updating. Please do not close this window...	正在更新，请勿关闭此窗口...
+LocalizationTable.cs	task.backup	Making a backup of accounts, characters and bots...	正在备份账号、角色和机器人数据...
+LocalizationTable.cs	task.done	Done.	完成。
+LocalizationTable.cs	update.cmd	The update could not be started from the launcher. Close the launcher and double-click Update-WoWForever.cmd in the main folder: it does the same update.	无法从启动器直接启动更新。请关闭启动器，然后双击主文件夹中的 Update-WoWForever.cmd：它将执行相同的更新操作。
+LocalizationTable.cs	update.relaunch	The launcher was updated too. It now closes and opens again.	启动器也已更新。现在将自动关闭并重新打开。
+LocalizationTable.cs	task.failed	That did not finish. The lines above say why. If they don't help, run Bug-Report in the main folder and post the zip in #bug-report on our Discord.	操作未完成。上方的文字说明了原因。如果仍无法解决，请运行主文件夹中的 Bug-Report，并把生成的 zip 发到我们 Discord 的 #bug-report 频道。
+LocalizationTable.cs	task.busy	Something is already running. Wait until it is finished.	已有任务正在运行。请等待其完成。
+LocalizationTable.cs	task.running	Working...	正在处理...
+LocalizationTable.cs	task.autoreston	Auto-restart is ON: the server is started again by itself if it crashes.	自动重启已开启：若服务器崩溃，将自动重新启动。
+LocalizationTable.cs	task.autorestoff	Auto-restart is off. The server keeps running; if it crashes it stays down until you start it.	自动重启已关闭：服务器将保持运行；若崩溃，在您手动启动前将保持关闭状态。
+LocalizationTable.cs	task.alreadyup	The server is already running.	服务器已在运行中。
+LocalizationTable.cs	task.alreadydown	The server is not running.	服务器尚未运行。
+LocalizationTable.cs	ask.update	A new version is out. Install it now?\n\nThe server stops, a backup is made, the new files go in and the server starts again. Your characters, accounts and your own settings stay.\n\nThe first start can take several minutes. Don't close the launcher while it works.	有新版本可用。现在安装吗？\n\n服务器将停止，先创建备份，再装入新文件，然后重新启动。你的角色、账号和自己的设置都会保留。\n\n首次启动可能需要几分钟。过程中请不要关闭启动器。
+LocalizationTable.cs	ask.update.game	The game is running. Close it first, then update.	游戏正在运行中。请先关闭游戏，然后再进行更新。
+LocalizationTable.cs	ask.stop	Stop the server now? Anyone playing on it is disconnected.	现在停止服务器吗？所有正在游玩的玩家都会断开连接。
+LocalizationTable.cs	ask.remove	Remove '{0}' from the list?	确定要从列表中移除“{0}”吗？
+LocalizationTable.cs	remove.untrust.failed	This PC still trusts the certificate of '{0}': {1}\n\nRemove the server from the list anyway? Its certificate then stays trusted.	本机仍然信任“{0}”的证书：{1}\n\n仍要从列表中移除该服务器吗？其证书将继续受信任。
+LocalizationTable.cs	ask.closegame	The game is still running. If you close this window the login key is no longer re-applied when you log out and in again. Close anyway?	游戏仍在运行。如果关闭此窗口，当您注销并重新登录时，登录密钥将无法再次自动应用。确定要关闭吗？
+LocalizationTable.cs	ask.closeserver	The server is still running. It keeps running after this window is closed. Close the launcher?	服务器仍在运行。关闭此窗口后服务器将继续在后台运行。确定关闭启动器吗？
+LocalizationTable.cs	ask.serveroffline	The server does not seem to be online. Start the game anyway?	服务器似乎尚未在线。仍要启动游戏吗？
+LocalizationTable.cs	ask.untrustedhost	This PC does not trust this server's certificate yet, so the game will say \"disconnected\" (BLZ51901016) at login.\n\nOn the server PC open Host for friends and copy the join code. Here press Join a friend, paste the code and press Join. That sets this server up here.\n\nStart the game anyway?	此电脑尚未信任该服务器的证书，因此登录时游戏会提示\"已断开连接\"（BLZ51901016）。\n\n请在服务器电脑上打开“为好友开启主机”并复制加入代码。然后在此处点击“加入好友”，粘贴代码并点击“加入”，即可在此电脑上完成配置。\n\n仍要启动游戏吗？
+LocalizationTable.cs	err.searching	Still looking for your WoW Forever game (at most half a minute). Press PLAY again in a moment.	仍在查找您的 WoW Forever 游戏（最多需要半分钟）。请稍后再按一次“开始游戏”。
+LocalizationTable.cs	err.nofolder	Choose your game folder (_forever_ with Wow.exe, or _classic_beta_ with WowB.exe) to play.	请先选择您的游戏目录（包含 Wow.exe 的 _forever_ 文件夹，或包含 WowB.exe 的 _classic_beta_ 文件夹）以开始游戏。
+LocalizationTable.cs	err.gamerunning	The game is already running. Close it first.	游戏已在运行中。请先关闭游戏。
+LocalizationTable.cs	err.wrongflavor	This game folder would load the data of another WoW installed in the same place ({1}), not WoW Forever, and stop with an error:\n{0}\n\nChoose the _forever_ folder of the WoW Forever game Battle.net installed, not a copy of it.	此游戏目录会加载安装在同一位置的其他魔兽世界（{1}）的数据，而不是 WoW Forever，并将报错停止：\n{0}\n\n请选择战网安装的 WoW Forever 游戏中的 _forever_ 文件夹，而不是其副本。
+LocalizationTable.cs	pkg.temp	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the zip. Right-click the zip, choose Extract All, and open WoWForeverLauncher.exe in the unpacked folder.	启动器正在临时文件夹中运行：\n{0}\n\n这是因为您直接从压缩包内打开了它。请右键点击压缩包，选择“全部解压缩”，然后在解压后的文件夹中打开 WoWForeverLauncher.exe。
+LocalizationTable.cs	pkg.missing	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe zip was not fully unpacked. Unpack the whole zip again into a new, empty folder without spaces, such as C:\\WoWForever (right-click the zip, Extract All), and open the launcher from there.\n\nThe full download is WoW-Forever-Bots-<version>.zip, not the small update zip.	整合包缺失或不完整，缺少 {0} 个文件，例如：\n{1}\n\n压缩包未完全解压。请将整个压缩包重新解压到一个新的、不含空格的空文件夹中，例如 C:\\WoWForever（右键点击压缩包 -> 全部解压缩），然后从那里打开启动器。\n\n完整安装包为 WoW-Forever-Bots-<版本号>.zip，而不是体积较小的更新包。
+LocalizationTable.cs	pkg.spaces	This folder has a space in its path:\n{0}\n\nThe server can't run from there. Move the whole folder to a path without spaces, such as C:\\WoWForever, and open the launcher again.	此文件夹路径中包含空格：\n{0}\n\n服务器无法在此路径下运行。请将整个文件夹移动到不含空格的路径（例如 C:\\WoWForever），然后重新打开启动器。
+LocalizationTable.cs	pkg.cloud	This folder is inside OneDrive:\n{0}\n\nOneDrive copies the database to the internet while the server writes it, which can break it and lose characters. Move the whole folder out of OneDrive (Windows often keeps the Desktop and Documents in it), to a path such as C:\\WoWForever, and open the launcher again.	此文件夹位于 OneDrive 中：\n{0}\n\n服务器写入数据库时，OneDrive 会同时将其上传到网络，这可能损坏数据库并导致角色丢失。请将整个文件夹移出 OneDrive（Windows 常把桌面和文档放在其中），例如移动到 C:\\WoWForever，然后重新打开启动器。
+LocalizationTable.cs	port.busy	Port {0} is already in use by another program.	端口 {0} 已被其他程序占用。
+LocalizationTable.cs	port.busy.by	Port {0} is already in use by {1}.	端口 {0} 已被 {1} 占用。
+LocalizationTable.cs	port.reserved	Port {0} is reserved by Windows (Hyper-V/WSL). Restart the PC, or in an admin terminal run: net stop winnat, then net start winnat.	端口 {0} 被 Windows 保留（Hyper-V/WSL）。请重启电脑，或在管理员终端中依次运行：net stop winnat，然后 net start winnat。
+LocalizationTable.cs	port.forwarded	Port {0} is taken by a port forwarding rule in Windows ({1}), not by a program, so the server cannot use it. If you do not need the rule, right-click Start, open Terminal (Admin) and run:\n{2}\nThen start the server again.	端口 {0} 被 Windows 的端口转发规则（{1}）占用，而不是被某个程序占用，因此服务器无法使用它。如果您不需要该规则，请右键点击“开始”，打开“终端（管理员）”并运行：\n{2}\n然后重新启动服务器。
+LocalizationTable.cs	patch.applied	Server key applied.	服务器密钥已应用。
+LocalizationTable.cs	patch.again	Server key applied again.	服务器密钥已重新应用。
+LocalizationTable.cs	patch.waiting	Log in now: the server key is applied when you press Log in.	现在可以登录：当您点击“登录”时，服务器密钥将自动应用。
+LocalizationTable.cs	patch.retry	Could not write the key; trying again.	无法写入密钥；正在重试。
+LocalizationTable.cs	patch.several	The game holds more than one set of login keys; waiting until one is left. If the login fails, close the game and press PLAY again.	在游戏中发现了多组登录密钥；正在等待只剩一组。如果登录失败，请关闭游戏并再次点击“开始游戏”。
+LocalizationTable.cs	patch.late	Press Log in in the game; the server key is applied then. If the login fails, log in again.	请在游戏内点击“登录”，届时将自动应用服务器密钥。如果登录失败，请再点一次“登录”。
+LocalizationTable.cs	patch.open	Could not open the game process. Start the launcher as the same Windows user as the game.	无法打开游戏进程。请使用运行游戏的同一个 Windows 用户身份启动启动器。
+LocalizationTable.cs	info.name	Name	名称
+LocalizationTable.cs	info.address	Address	地址
+LocalizationTable.cs	info.portal	Portal name	门户名称
+LocalizationTable.cs	info.group	Region group	区域组
+LocalizationTable.cs	info.ports	Login port {0}, world port {1}	登录端口 {0}，世界端口 {1}
+LocalizationTable.cs	bots.title	Bots	机器人
+LocalizationTable.cs	bots.what	Wandering bots: how many bots live in the world around you. More bots need more memory.	漫游机器人：世界中在您周围活动的机器人数量。机器人越多，占用的内存越多。
+LocalizationTable.cs	bots.master	Bots on (untick: no bots of any kind, as if the server had none)	开启机器人（取消勾选：禁用所有类型的机器人，如同纯净无机器人服务器）
+LocalizationTable.cs	bots.nowmasteroff	Now: bots are off, a plain server. No bots of any kind: none in the world, no bots you call yourself, no dungeon finder or battleground bots, no auction house bot.	当前：机器人已关闭，当前为纯净服务器。没有任何类型的机器人：野外无漫游机器人，无法召唤个人机器人，无地下城查找器或战场机器人，也无拍卖行机器人。
+LocalizationTable.cs	bots.savedmasteroff	Saved: bots off. The server starts with no bots at all, the auction house bot included.	已保存：机器人已关闭。服务器启动时将不包含任何机器人（包括拍卖行机器人）。
+LocalizationTable.cs	bots.savedmasteron	Saved: bots on. The wandering bots below are as you set them.	已保存：机器人已开启。下方的漫游机器人数量将按您的设置生效。
+LocalizationTable.cs	bots.masterlater	But {0} sets Playerbot.Enable too and wins: take that line out of it.	但 {0} 中也设置了 Playerbot.Enable 且优先级更高：请从该文件中删除那一行。
+LocalizationTable.cs	bots.ram	This PC has {0} GB: {1} fits it best.	此电脑拥有 {0} GB 内存：最适合“{1}”档位。
+LocalizationTable.cs	bots.low	Low	低
+LocalizationTable.cs	bots.default	Normal (the server's default)	标准（服务器默认）
+LocalizationTable.cs	bots.ownsize	your own numbers (up to {0} awake)	您的自定义数量（最多 {0} 个活跃）
+LocalizationTable.cs	bots.toomany	This PC has {0} GB of memory. Bots are set to {1}, which is made for 16 GB or more: the server, its bots and the game together can fill the memory and make the whole PC freeze.\n\nYes: switch to Low (best for this PC) and start.\nNo: keep it and start.\n\nThis question comes once for this setting; the Bots / settings button changes it any time.	此电脑拥有 {0} GB 内存。当前机器人设置为“{1}”，该档位适用于 16 GB 或更高内存：服务器、机器人与游戏同时运行可能会占满内存并导致整台电脑卡死。\n\n是：切换到“低”（最适合此电脑）并启动。\n否：保持当前设置并启动。\n\n此设置仅提示一次；您随时可以通过“机器人 / 设置”按钮进行修改。
+LocalizationTable.cs	bots.normal	Normal	标准
+LocalizationTable.cs	bots.high	High	高
+LocalizationTable.cs	bots.off	Off	关闭
+LocalizationTable.cs	bots.offsub	no wandering bots\nyour bots still come	无野外漫游机器人\n您召唤的机器人仍可用
+LocalizationTable.cs	bots.nowoff	Now: Off: no wandering bots. Your own bots, dungeon finder and battleground bots still come.	当前：关闭：无野外漫游机器人。您自己的随从机器人、地下城查找器和战场机器人仍会正常出现。
+LocalizationTable.cs	bots.savedoff	Saved: Off. A World bots pick made in game (ForeverBots panel) wins over this until Use config file is pressed there.	已保存：关闭。在游戏内（ForeverBots 插件面板）选择的“世界机器人”数量优先级高于此处，直到您在插件中点击“使用配置文件”为止。
+LocalizationTable.cs	bots.sub	{0} awake\n{1} per zone	{0} 个活跃\n每张地图 {1} 个
+LocalizationTable.cs	bots.ram0	under 16 GB	16 GB 以下
+LocalizationTable.cs	bots.ram1	16 GB or more	16 GB 或以上
+LocalizationTable.cs	bots.ram2	32 GB or more	32 GB 或以上
+LocalizationTable.cs	bots.numbers	up to {0} awake, {1} per zone, {2} in a city	最多 {0} 个活跃，每张地图 {1} 个，主城 {2} 个
+LocalizationTable.cs	bots.best	best for this PC	最适合此电脑
+LocalizationTable.cs	bots.now	Now: {0}: {1}.	当前：{0}：{1}。
+LocalizationTable.cs	bots.own	Now: your own numbers: {0}. Choosing one above replaces them.	当前：您的自定义数量：{0}。在上方选择任意预设档位将替换它们。
+LocalizationTable.cs	bots.none	Now: no Bots lines yet, so the server uses its older bot numbers. Choosing one above sets them.	当前：尚未设置机器人数量配置行，因此服务器使用旧版默认数量。在上方选择一档即可进行设置。
+LocalizationTable.cs	bots.later	But {0} sets bot numbers too and wins: take those lines out of it.	但 {0} 中也设置了机器人数量且优先级更高：请从该文件中删除那些配置行。
+LocalizationTable.cs	bots.adopted	{0} set bot numbers too and won over {1}. Its numbers are now in {1} and its lines are turned off (the old file is kept as .bak). The server uses the same numbers as before.	{0} 中也设置了机器人数量且覆盖了 {1} 的设置。其数值现已写入 {1}，原文件中的配置行已禁用（旧文件已保留为 .bak 备份）。服务器将继续使用与之前相同的数量。
+LocalizationTable.cs	bots.lateroff	The same lines in {0} were turned off, so this choice is the one the server uses.	{0} 中的相同配置行已被禁用，因此服务器将采用此处的设置。
+LocalizationTable.cs	realm.adopted	{0} set GameType too and won over {1}. Its value is now in {1} and its line is turned off (the old file is kept as .bak). The realm type stays the same.	{0} 中也设置了 GameType 且覆盖了 {1} 的设置。其数值现已写入 {1}，原文件中的配置行已禁用（旧文件已保留为 .bak 备份）。服务器类型保持不变。
+LocalizationTable.cs	bots.where	(These lines are in {0}.)	（这些配置行位于 {0} 中。）
+LocalizationTable.cs	bots.saved	Saved: {0}: {1}.	已保存：{0}：{1}。
+LocalizationTable.cs	bots.tidied	{0} line(s) in your settings file would have stopped the server and were turned off (the old file is {1}.bak).	您配置文件中的 {0} 行设置会导致服务器无法启动，现已自动禁用（原文件已备份为 {1}.bak）。
+LocalizationTable.cs	bots.failed	Could not save: {0}	无法保存：{0}
+LocalizationTable.cs	bots.restart	A running server restarts when you close this window, so the bots change.	关闭此窗口时，正在运行的服务器将自动重启以使机器人设置生效。
+LocalizationTable.cs	bots.file	Edit the settings file	编辑配置文件
+LocalizationTable.cs	btn.realmtype	Realm type...	服务器类型...
+LocalizationTable.cs	realm.title	Realm type	服务器类型
+LocalizationTable.cs	realm.what	The rules for fighting other players on your realm. The game's realm list shows the type after the server restarts.	此服务器上与其他玩家战斗的规则。服务器重启后，游戏内的服务器列表将显示对应类型。
+LocalizationTable.cs	realm.normal	Normal	普通 (PvE)
+LocalizationTable.cs	realm.pvp	PvP	PvP
+LocalizationTable.cs	realm.rp	RP	RP (角色扮演)
+LocalizationTable.cs	realm.rppvp	RP-PvP	RP-PvP
+LocalizationTable.cs	realm.ffa	FFA PvP	自由混战 PvP (FFA)
+LocalizationTable.cs	realm.d0	Players of the other faction can attack you only when you turn PvP on yourself.	只有当您自己开启 PvP 状态时，敌对阵营玩家才能攻击您。
+LocalizationTable.cs	realm.d1	In contested zones and enemy lands players of the other faction can attack you at any time.	在争夺中的领土和敌对领土中，敌对阵营玩家随时可以攻击您。
+LocalizationTable.cs	realm.d6	Role-play realm; fighting players works as on Normal.	角色扮演服务器；玩家间战斗规则与“普通”服务器相同。
+LocalizationTable.cs	realm.d8	Role-play realm; fighting players works as on PvP.	角色扮演服务器；玩家间战斗规则与“PvP”服务器相同。
+LocalizationTable.cs	realm.d16	Everyone can attack everyone outside cities and inns, your own faction too. The realm list shows it as PvP.	在主城和旅店之外，任何人都可以攻击任何人，包括同阵营玩家。服务器列表中显示为 PvP。
+LocalizationTable.cs	realm.onefaction	A new character must be of the same faction as the account's other characters here; characters you already have stay.	新建角色必须与该账号在此服务器上的其他角色属于同一阵营；已创建的角色不受影响。
+LocalizationTable.cs	realm.now	Now: {0}.	当前：{0}。
+LocalizationTable.cs	realm.own	Now: your own GameType = {0}. Choosing one above replaces it.	当前：您的自定义 GameType = {0}。在上方选择任意一项将替换它。
+LocalizationTable.cs	realm.later	But {0} sets GameType too and wins: take that line out of it.	但 {0} 中也设置了 GameType 且优先级更高：请从该文件中删除那一行。
+LocalizationTable.cs	realm.saved	Saved: {0}.	已保存：{0}。
+LocalizationTable.cs	realm.restart	A running server restarts when you close this window, so the new type takes effect.	关闭此窗口时，正在运行的服务器将自动重启以使新类型生效。
+LocalizationTable.cs	chat.close	Close	关闭
+LocalizationTable.cs	ru.nopack	Battle.net has not downloaded Russian for this game yet, so it starts in English this time. In Battle.net: WoW Forever, the gear next to Play, Game Settings, Game Languages: Text Language Russian (and Spoken Language if you like). Let it download, then press PLAY here again.	战网尚未下载此游戏的俄语语言包，因此本次将以英语启动。请在战网中打开 WoW Forever，点击“开始游戏”旁的齿轮图标 -> 游戏设置 -> 游戏语言：将文本语言设为俄语（如有需要也可设置语音语言），等待下载完成后，再在此处点击“开始游戏”。
+LocalizationTable.cs	build.hint	Update the game with Battle.net (WoW Forever), then choose its folder: the one with _forever_ (Wow.exe) or _classic_beta_ (WowB.exe).	请通过战网更新游戏（WoW Forever），然后选择其目录：包含 _forever_（Wow.exe）或 _classic_beta_（WowB.exe）的文件夹。
+LocalizationTable.cs	build.newer.update	The newest Bots repack ({0}) works with build {1}: press Update on the Server tab to get it.	最新的机器人整合包（{0}）支持客户端版本 {1}：请点击“服务器”选项卡中的“更新”以获取。
+LocalizationTable.cs	build.newer.wait	Battle.net has updated the game to build {0}, newer than this repack knows. A repack update for it usually follows soon (see our Discord).	战网已将游戏更新至版本 {0}，高于当前整合包所支持的版本。适配该版本的整合包更新通常很快就会发布（请关注我们的 Discord）。
+LocalizationTable.cs	build.older	Update the game with Battle.net (WoW Forever) to build {0}.	请通过战网将游戏（WoW Forever）更新至版本 {0}。
+LocalizationTable.cs	build.ask	The game in {0} is build {1}. This server is set up for {2}.\n\n{3}\n\nWith another build you can log in, but the realm list may stay empty. {4}	位于 {0} 的游戏客户端版本为 {1}，而此服务器配置的版本为 {2}。\n\n{3}\n\n使用其他版本虽然可以登录，但服务器列表可能会显示为空。{4}
+LocalizationTable.cs	build.ask.play	Start the game anyway?	仍要启动游戏吗？
+LocalizationTable.cs	build.ask.folder	Use this folder anyway?	仍要使用此文件夹吗？
+LocalizationTable.cs	build.untested.title	Untested game build	未经测试的游戏版本
+LocalizationTable.cs	build.untested	The game ({0}) is build {1}. Battle.net has updated it to a build this repack has not been tested with yet (it knows {2}).\n\nYou can play it anyway, AT YOUR OWN RISK:\n- the game can crash or disconnect,\n- some things can look or work wrong (visual bugs, missing or odd game data),\n- it is not supported: please report what you see in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nThis PC's server will let build {1} in from now on (it restarts if it is running). You are asked only once for this build; Settings, Untested builds takes it back.\n\nPlay build {1} anyway?	该游戏（{0}）的版本为 {1}。战网已将其更新到此整合包尚未测试过的版本（当前已知版本为 {2}）。\n\n您可以强行游玩，但需自行承担风险：\n- 游戏可能会崩溃或断开连接，\n- 部分内容可能显示或运行异常（画面错误、游戏数据缺失或异常），\n- 暂不提供官方支持：请在我们的 Discord #bug-report 频道反馈您遇到的问题。\n\n适配此版本的整合包更新通常很快就会发布，届时将自动替换此临时设置。\n\n从现在起，此电脑的服务器将允许版本 {1} 连入（如果服务器正在运行将自动重启）。此版本仅询问这一次；您可在“设置 -> 未经测试的版本”中撤销此设置。\n\n仍要使用版本 {1} 游玩吗？
+LocalizationTable.cs	untested.restarting	Restarting the server so it lets in build {0}; the game starts by itself when it is up.	正在重启服务器以允许版本 {0} 连入；启动完成后游戏会自动启动。
+LocalizationTable.cs	untested.playing	Untested build {0}, at your own risk: report problems in #bug-report.	正在运行未经测试的版本 {0}，风险自负：如遇问题请在 #bug-report 反馈。
+LocalizationTable.cs	btn.untested	Untested builds	未经测试的版本
+LocalizationTable.cs	btn.repair	Repair	修复
+LocalizationTable.cs	repair.tip	Server does not start right, or no realm in the game? Stops it cleanly, puts its settings right and starts it again. Characters, accounts and your own settings are kept.	服务器无法正常启动，或游戏内看不到服务器列表？此功能会安全停止服务器、修正配置文件并重新启动。角色、账号及您的个人设置都会保留。
+LocalizationTable.cs	repair.ask	Repair the server now? It is stopped (characters are saved), its settings are put right and it starts again. Anyone playing on it is disconnected.	现在修复服务器吗？服务器将先停止（角色数据会保存），修正配置后重新启动。当前正在游玩的玩家将断开连接。
+LocalizationTable.cs	repair.game	Close the game first, then press Repair.	请先关闭游戏，然后再点击“修复”。
+LocalizationTable.cs	task.repair	Repairing the server: stop, check the settings, start. This can take several minutes...	正在修复服务器：停止服务、检查配置、重新启动。这可能需要几分钟时间...
+LocalizationTable.cs	btn.respawn.on	Fast respawns: on	快速刷新：开启
+LocalizationTable.cs	btn.respawn.off	Fast respawns: off	快速刷新：关闭
+LocalizationTable.cs	respawn.tip	On: mobs come back sooner in low-level zones, and quest mobs, herbs, ore and open-world mobs also sooner the more players are in the zone. Off (the default): everything respawns at its normal time. Click to switch.	开启：低等级区域的怪物刷新更快，且区域内玩家越多，任务怪、草药、矿点和野外怪物的刷新速度也越快。关闭（默认）：所有内容按正常时间刷新。点击可切换状态。
+LocalizationTable.cs	respawn.saved	Fast respawns are now {0}. This takes effect the next time the server starts, or right away if you type .reload config in the server window.	快速刷新现已设为{0}。将在下次服务器启动时生效，您也可以在服务器控制台窗口中输入 .reload config 使其立即生效。
+LocalizationTable.cs	respawn.word.on	on	开启
+LocalizationTable.cs	respawn.word.off	off	关闭
+LocalizationTable.cs	respawn.later	{0} also sets Respawn.DynamicMode and wins: take that line out of it.	{0} 中也设置了 Respawn.DynamicMode 且优先级更高：请从该文件中删除那一行。
+LocalizationTable.cs	host.builds	New game build	新游戏版本
+LocalizationTable.cs	untested.title	Untested game builds	未经测试的游戏版本
+LocalizationTable.cs	untested.what	Builds newer than this repack knows ({1}) that this PC's server lets in anyway, at the players' own risk (crashes, disconnects, visual bugs). Only newer {0} builds can be added. A repack update that knows a build removes it here.	允许高于当前整合包已知版本（{1}）的客户端连入此电脑的服务器，玩家需自行承担风险（可能出现崩溃、掉线或画面错误）。仅可添加较新的 {0} 版本。当整合包更新正式支持该版本后，此处会自动将其移除。
+LocalizationTable.cs	untested.list	Let in now:	当前允许连入的版本：
+LocalizationTable.cs	untested.none	None: only the builds this repack knows are let in.	无：仅允许当前整合包已知的客户端版本连入。
+LocalizationTable.cs	untested.build	Build number (for example 70700):	客户端版本号（例如 70700）：
+LocalizationTable.cs	untested.add	Allow	允许
+LocalizationTable.cs	untested.remove	Stop letting in the selected build	停止允许所选版本连入
+LocalizationTable.cs	build.untested.host	Let players on build {0} into this PC's server? This repack has not been tested with that build yet (it knows {1}).\n\nThey play AT THEIR OWN RISK: the game can crash or disconnect, and some things can look or work wrong (visual bugs, missing or odd game data). Tell them to report problems in #bug-report on our Discord.\n\nA repack update for this build usually follows soon; it then replaces this.\n\nLet build {0} in?	允许使用版本 {0} 的玩家连入此电脑的服务器吗？此整合包尚未测试过该版本（当前已知版本为 {1}）。\n\n玩家需自行承担风险：游戏可能会崩溃或断开连接，部分内容可能显示或运行异常（画面错误、游戏数据缺失或异常）。请提醒他们在我们的 Discord #bug-report 频道反馈问题。\n\n适配此版本的整合包更新通常很快就会发布，届时将自动替换此设置。\n\n允许版本 {0} 连入吗？
+LocalizationTable.cs	untested.bad	\"{0}\" is not a build number. Type only the last number of the game version, for example 70700.	\"{0}\"不是有效的版本号。请仅输入游戏版本号的最后一组数字，例如 70700。
+LocalizationTable.cs	untested.have	Build {0} is already let in.	版本 {0} 已在允许列表中。
+LocalizationTable.cs	untested.notnewer	Build {0} can't be added: only {1} builds newer than {2} can be played untested. Older builds: update the game with Battle.net.	无法添加版本 {0}：仅允许添加高于 {2} 的未经测试 {1} 版本。旧版本请通过战网更新游戏。
+LocalizationTable.cs	untested.added	Build {0} is let in after the server restarts.	服务器重启后将允许版本 {0} 连入。
+LocalizationTable.cs	untested.removed	Build {0} is no longer let in after the server restarts.	服务器重启后将不再允许版本 {0} 连入。
+LocalizationTable.cs	untested.restart	Changes take effect when the server restarts (the launcher restarts a running server when you close this window).	更改将在服务器重启后生效（关闭此窗口时，启动器会自动重启正在运行的服务器）。
+LocalizationTable.cs	ai.tier.cpu	No graphics card	无独立显卡
+LocalizationTable.cs	ai.tier.low	Low	低
+LocalizationTable.cs	ai.tier.med	Medium	中
+LocalizationTable.cs	ai.tier.high	High	高
+LocalizationTable.cs	ai.need.cpu	any PC	任意电脑
+LocalizationTable.cs	ai.need.card	card {0} GB+	需 {0} GB 以上显存
+LocalizationTable.cs	ai.box	Bots	机器人
+LocalizationTable.cs	ai.box.on	On: {0}	已开启：{0}
+LocalizationTable.cs	ai.box.off	Off (click to set up)	已关闭（点击进行设置）
+LocalizationTable.cs	ai.box.other	On (from another folder)	已开启（来自其他文件夹）
+LocalizationTable.cs	ai.suggested	suggested	推荐
+LocalizationTable.cs	ai.pc.card	This PC: graphics card {0} GB, memory {1} GB. Suggested: {2}.	此电脑：显卡 {0} GB，内存 {1} GB。推荐档位：{2}。
+LocalizationTable.cs	ai.pc.nocard	This PC: graphics card not found, memory {0} GB. Suggested: {1}.	此电脑：未检测到独立显卡，内存 {0} GB。推荐档位：{1}。
+LocalizationTable.cs	ai.what	Bots talk like players: they answer whispers and party chat, remember you, like or dislike you, and do what you ask when they want to (fight, cast spells, follow, sit, dance...). Pick what this PC can run.	机器人能像真人玩家一样聊天：他们会回复私聊和小队聊天，记住你，喜欢或讨厌你，并在愿意时执行你的请求（战斗、施法、跟随、坐下、跳舞等）。请选择适合此电脑配置的性能档位。
+LocalizationTable.cs	ai.swear	Bots may swear (rude words only, never slurs)	允许机器人说脏话（仅限粗口，绝不包含歧视性侮辱词汇）
+LocalizationTable.cs	ai.on.download	Download and turn on	下载并开启
+LocalizationTable.cs	ai.on	Turn on	开启
+LocalizationTable.cs	ai.on.change	Apply the change	应用更改
+LocalizationTable.cs	ai.on.again	Check and turn on	检查并开启
+LocalizationTable.cs	ai.off	Turn off	关闭
+LocalizationTable.cs	ai.remove	Remove models	移除模型
+LocalizationTable.cs	ai.state.on	Bot chat is on: {0} ({1})	机器人聊天已开启：{0}（{1}）
+LocalizationTable.cs	ai.state.off	Bot chat is off	机器人聊天已关闭
+LocalizationTable.cs	ai.state.oldchat	The old bot chat is on ({0}): turn on bot chat to replace it	旧版机器人聊天已开启（{0}）：开启 机器人聊天即可替换它
+LocalizationTable.cs	ai.run.on	Running now.	正在运行中。
+LocalizationTable.cs	ai.state.other	Bot chat is running from another folder	聊天程序正在从其他文件夹运行
+LocalizationTable.cs	ai.run.other	A chat program from another folder answers for the bots: {0}, {1} at a time. Turn off stops it.	来自其他文件夹的 聊天程序正在为机器人提供对话服务：{0}，同时处理 {1} 个对话。点击“关闭”可停止该程序。
+LocalizationTable.cs	ai.run.other.realmoff	A chat program from another folder is running, but this server has bot chat off, so bots don't use it. Turn off stops it.	来自其他文件夹的 聊天程序正在运行，但当前服务器已关闭 机器人聊天功能，因此机器人未使用它。点击“关闭”可停止该程序。
+LocalizationTable.cs	ai.other.note	To set bot chat up here instead, press Turn off first: it stops the other chat program.	若要改为在此处配置 机器人聊天，请先点击“关闭”：这将停止另一个正在运行的 聊天程序。
+LocalizationTable.cs	ai.other.ask	A chat program from another folder already answers for the bots. Press Turn off first (it stops that program), then press this button again.	来自其他文件夹的 聊天程序已在为机器人提供对话服务。请先点击“关闭”（停止该程序），然后再按一次此按钮。
+LocalizationTable.cs	ai.run.starting	Starting with the server...	正随服务器一起启动...
+LocalizationTable.cs	ai.run.withserver	They start with the server.	它们将随服务器一同启动。
+LocalizationTable.cs	ai.run.nopython	The server runs, but the chat program is missing: press Check and turn on.	服务器正在运行，但缺少 聊天程序：请点击“检查并开启”。
+LocalizationTable.cs	ai.run.realmoff	The server setting is off: press Check and turn on.	服务器设置中该功能处于关闭状态：请点击“检查并开启”。
+LocalizationTable.cs	ai.download	Turning it on downloads what is missing: Ollama (about 1 GB, ollama.com), the model ({0} GB) and a small Python (about 11 MB, python.org). All free.	开启此功能将自动下载缺失的组件：Ollama（约 1 GB，ollama.com）、语言模型（{0} GB）以及精简版 Python（约 11 MB，python.org）。全部免费。
+LocalizationTable.cs	ai.kept	The setting is kept: bot chat starts with the server until you turn it off.	设置已保存：每次启动服务器时 机器人聊天都将自动开启，直到您手动关闭为止。
+LocalizationTable.cs	ai.local	Everything runs on this PC: nothing you say to bots is sent anywhere. Ollama runs only while the server runs.	所有运算均在此电脑本地运行：您对机器人说的任何话都不会发送到外部网络。Ollama 仅在服务器运行时启动。
+LocalizationTable.cs	ai.later	Note: {0} set these lines too and was read later; its lines are turned off now, a copy is kept as .bak.	注意：{0} 中也设置了这些配置行且加载顺序靠后；现已禁用该文件中的对应配置行，原文件已备份为 .bak。
+LocalizationTable.cs	ai.guide	Guide: what to ask bots, licences, by hand	指南：如何向机器人提问、许可协议与手动配置
+LocalizationTable.cs	ai.step.check	Looking for Ollama...	正在查找 Ollama...
+LocalizationTable.cs	ai.step.download	Downloading Ollama...	正在下载 Ollama...
+LocalizationTable.cs	ai.step.install	Installing Ollama (a minute or two)...	正在安装 Ollama（需要一两分钟）...
+LocalizationTable.cs	ai.step.starting	Starting Ollama...	正在启动 Ollama...
+LocalizationTable.cs	ai.step.model	Downloading the model {0}...	正在下载模型 {0}...
+LocalizationTable.cs	ai.step.python	Downloading Python for the chat program...	正在为 聊天程序下载 Python...
+LocalizationTable.cs	ai.step.verify	Checking the download...	正在校验下载文件...
+LocalizationTable.cs	ai.step.saving	Saving the server setting...	正在保存服务器设置...
+LocalizationTable.cs	ai.step.remove	Removing {0}...	正在移除 {0}...
+LocalizationTable.cs	ai.mb	{0} of {1} MB	{0} / {1} MB
+LocalizationTable.cs	ai.retry	Download stopped ({3}): trying again ({0} of {1}) in {2} s...	下载中断（{3}）：{2} 秒后重试（第 {0} 次，共 {1} 次）...
+LocalizationTable.cs	ai.short	the connection closed at {0} of {1} MB	连接在 {0} / {1} MB 处断开
+LocalizationTable.cs	ai.err.signed	The downloaded Ollama installer is not signed by Ollama ({0}), so it was not run and was deleted. Press the button again, or install Ollama yourself from ollama.com.	下载的 Ollama 安装程序未经 Ollama 官方签名（{0}），因此未运行并已删除。请重新点击按钮，或自行前往 ollama.com 下载安装 Ollama。
+LocalizationTable.cs	ai.err.unsigned	no valid signature	无有效签名
+LocalizationTable.cs	ai.needrepack	This launcher is not in the WoW Forever folder, so it has no server here to set up. Open WoWForeverLauncher.exe in the main WoW Forever folder (the one with the repack folder) to turn bot chat on.	此启动器不在 WoW Forever 文件夹中，因此此处没有可配置的服务器。请打开主 WoW Forever 文件夹（包含 repack 文件夹的目录）中的 WoWForeverLauncher.exe 来开启 机器人聊天。
+LocalizationTable.cs	ai.done.on	Bot chat is on: {0} ({1}).	机器人聊天已开启：{0}（{1}）。
+LocalizationTable.cs	ai.done.off	Bot chat is off.	机器人聊天已关闭。
+LocalizationTable.cs	ai.done.removed	Bot chat is off and the models are removed. Ollama itself stays installed (Windows Settings, Apps removes it).	机器人聊天已关闭，且模型文件已移除。Ollama 本体仍保留在系统中（可通过 Windows 设置 -> 应用卸载）。
+LocalizationTable.cs	ai.done.next	It takes effect when the server starts.	将在服务器启动时生效。
+LocalizationTable.cs	ai.done.next.restart	It takes effect when the server restarts.	将在服务器重启后生效。
+LocalizationTable.cs	ai.ask.restart	The server is running. Restart it now so the bots use this? Players in the game are disconnected for about a minute.	服务器正在运行中。是否立即重启服务器以让机器人使用新设置？游戏内的玩家将断开连接约一分钟。
+LocalizationTable.cs	ai.ask.remove	Turn bot chat off and remove the downloaded models and Python to free disk space?	关闭 机器人聊天并删除已下载的模型和 Python 以释放磁盘空间吗？
+LocalizationTable.cs	ai.ask.cancel	A bot chat download is running. Stop it and close? What is downloaded so far is kept.	机器人聊天组件正在下载中。停止下载并关闭吗？已下载的部分将会保留。
+LocalizationTable.cs	ai.cancelled	Stopped. Press the button again to continue; finished downloads are kept.	已停止。再次点击按钮可继续下载；已完成下载的文件已保留。
+LocalizationTable.cs	ai.err.noserve	Ollama is installed but does not answer. Start Ollama from the Start menu and try again.	Ollama 已安装但无响应。请从“开始”菜单启动 Ollama 后重试。
+LocalizationTable.cs	ai.err.install	Ollama's installer did not finish (code {0}). You can install it from ollama.com yourself, then press the button again.	Ollama 安装程序未完成安装（错误代码 {0}）。您可以自行从 ollama.com 安装，然后再按一次此按钮。
+LocalizationTable.cs	chat.err.pull	The model download failed: {0}	模型下载失败：{0}
+LocalizationTable.cs	chat.retry	The connection broke off ({0}). Trying again in {1} s (try {2} of {3})...	连接已断开（{0}）。{1} 秒后重试（第 {2} 次，共 {3} 次）...
+LocalizationTable.cs	chat.err.download	Ollama could not be downloaded: {0} Press the button again later; it carries on where it stopped.	无法下载 Ollama：{0}。请稍后再按一次按钮，它将从断点处继续下载。
+LocalizationTable.cs	chat.err.short	the download stopped at {0} of {1} MB.	下载在 {0} / {1} MB 处停止。
+LocalizationTable.cs	chat.ask.remove	Remove the downloaded llama3.2 models to free disk space? Bot chat is switched off too.	删除已下载的 llama3.2 模型以释放磁盘空间吗？机器人聊天功能也将同时关闭。
+LocalizationTable.cs	chat.ask.cancel	Stop now? What is downloaded so far is kept.	立即停止吗？已下载的部分将会保留。
+LocalizationTable.cs	ai.err.pull	The model {0} could not be downloaded: {1}. A newer Ollama may be needed (ollama.com).	无法下载模型 {0}：{1}。可能需要更新版本的 Ollama（ollama.com）。
+LocalizationTable.cs	ai.err.python	Python could not be set up ({0}). Check the internet connection and press the button again.	无法配置 Python（{0}）。请检查网络连接后再次点击按钮。
+LocalizationTable.cs	btn.host	Host for friends	为好友开启主机
+LocalizationTable.cs	btn.hostset	Host for friends...	为好友开启主机...
+LocalizationTable.cs	set.host.on	On: friends can join \"{0}\"	已开启：好友可以加入\"{0}\"
+LocalizationTable.cs	host.start	Start the server on the Server tab: friends can join while it runs.	请在“服务器”选项卡中启动服务器：服务器运行期间好友即可加入。
+LocalizationTable.cs	set.host.off	Off: only this PC plays here	已关闭：仅限此电脑本地游玩
+LocalizationTable.cs	set.host.needinstall	Finish the install (Install.cmd) to host	请先完成安装（Install.cmd）再开启主机功能
+LocalizationTable.cs	host.needinstall	Host for friends needs this PC's own server, and its install has not finished. Run Install.cmd in the main folder and let it finish; then Host for friends works here.	“为好友开启主机”需要此电脑拥有自己的本地服务器，而其安装尚未完成。请在主文件夹中运行 Install.cmd 并等待完成；之后即可使用此功能。
+LocalizationTable.cs	host.needfiles	Host for friends needs the repack's files next to the launcher (repack\\HostForOthers.ps1 is missing). Open WoWForeverLauncher.exe from the main repack folder, or unpack the whole zip again.	“为好友开启主机”需要启动器旁边存在整合包文件（缺少 repack\\HostForOthers.ps1）。请从主整合包文件夹打开 WoWForeverLauncher.exe，或重新解压整个压缩包。
+LocalizationTable.cs	info.code	Friends can join: Host for friends shows the code	好友可加入：点击“为好友开启主机”查看加入代码
+LocalizationTable.cs	host.title	Host for friends (beta)	为好友开启主机（测试版）
+LocalizationTable.cs	host.state.off	Only this PC can play on your server	仅限此电脑在您的服务器上游玩
+LocalizationTable.cs	host.state.on	Friends can join \"{0}\"	好友可以加入\"{0}\"
+LocalizationTable.cs	host.name	My server name (your friends see it in their launcher)	我的服务器名称（您的好友将在其启动器中看到此名称）
+LocalizationTable.cs	host.name.note	Change it any time; the code changes with it.	随时可修改；加入代码也会随之更新。
+LocalizationTable.cs	host.what	Turn this on and your launcher makes a join code. Send the code to a friend: they paste it into Join a friend in their launcher and are on your server, no files or settings to swap. Off puts everything back.	开启此功能后，启动器会生成一个加入代码。将代码发给好友：他们在自己的启动器中点击“加入好友”并粘贴代码即可连入您的服务器，无需手动替换任何文件或配置。关闭后一切恢复原状。
+LocalizationTable.cs	host.code	Join code: send it to your friends (Discord, a message)	加入代码：发送给您的好友（通过 Discord 或聊天消息）
+LocalizationTable.cs	host.copy	Copy	复制
+LocalizationTable.cs	host.copied	The code is copied. Paste it into a message to your friend.	代码已复制。请将其粘贴到消息中发送给好友。
+LocalizationTable.cs	host.where	Internet address {0}, home network {1}	公网地址 {0}，局域网地址 {1}
+LocalizationTable.cs	host.on	Turn on	开启
+LocalizationTable.cs	host.off	Turn off	关闭
+LocalizationTable.cs	host.safety	Friends get only the game ports of this PC (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. The code holds your internet address: give it only to people you trust.	好友仅能访问此电脑的游戏端口（1119、8081、8085）；数据库保持关闭状态，且您的证书私钥绝不会离开此电脑。加入代码包含您的公网 IP 地址：请仅将其分享给您信任的人。
+LocalizationTable.cs	host.accounts	Each friend needs an account on your server: Server tab, Create account. Give the code only to people you trust.	每位好友都需要在您的服务器上拥有一个账号：请在“服务器”选项卡中点击“创建账号”。请仅将代码发给您信任的人。
+LocalizationTable.cs	host.ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet: in Windows Firewall, and in your router when it allows that. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	允许好友加入此服务器吗？\n\n此电脑的登录和世界端口（TCP 1119、8081、8085）将对互联网开放：包括在 Windows 防火墙中放行，以及在路由器支持的情况下自动配置端口映射。数据库将保持关闭。Windows 会弹出一次权限请求。\n\n请仅将代码提供给您信任的人。您随时可以在此处关闭此功能。
+LocalizationTable.cs	host.step.script	Setting up the server for friends (Windows asks for permission)...	正在为好友配置服务器（Windows 将请求权限）...
+LocalizationTable.cs	host.step.router	Asking your router to open the ports...	正在请求路由器打开端口...
+LocalizationTable.cs	host.step.address	Checking your internet address...	正在检查您的公网地址...
+LocalizationTable.cs	host.done.on	Done: send the code to your friends	完成：请将加入代码发送给您的好友
+LocalizationTable.cs	host.done.off	Done: only this PC can play on the server again. The ports are closed again.	完成：已恢复为仅限此电脑游玩，相关端口已重新关闭。
+LocalizationTable.cs	host.failed	That did not work	操作未成功
+LocalizationTable.cs	host.err.script	The setup stopped: {0}	配置已中止：{0}
+LocalizationTable.cs	host.err.nocode	No code could be made: the internet address or certs\\ca.pem is missing.	无法生成加入代码：缺少公网地址或 certs\\ca.pem 文件。
+LocalizationTable.cs	host.router.ok	Your router opened the ports by itself. Friends on the internet and in your home network can join.	您的路由器已自动打开端口。互联网和同一局域网内的好友均可加入。
+LocalizationTable.cs	host.router.manual	Your router did not open the ports by itself. Friends in your home network can join now; for friends on the internet forward TCP 1119, 8081 and 8085 to {0} in your router (Port forwarding / Virtual server).	您的路由器未能自动打开端口。同一局域网内的好友现在即可加入；若要让互联网上的好友加入，请在路由器中将 TCP 1119、8081 和 8085 端口转发（端口映射 / 虚拟服务器）到 {0}。
+LocalizationTable.cs	host.cgnat	Your internet provider shares one internet address between many homes (CGNAT), so friends on the internet cannot reach this PC. Friends in your home network can join. For others: Turn off, Turn on again and pick Radmin VPN / ZeroTier.	您的网络运营商在多个家庭之间共享同一个公网 IP（CGNAT 内网穿透限制），因此互联网上的好友无法直接连接到此电脑。同一局域网内的好友仍可加入。其他好友请点击“关闭”，然后重新“开启”并选择 Radmin VPN / ZeroTier 模式。
+LocalizationTable.cs	host.newaddress	Your internet address changed since last time, so the code changed too. Send your friends the new one.	自上次使用以来，您的公网地址已发生变化，因此加入代码也已更新。请将新代码发送给好友。
+LocalizationTable.cs	host.restart	The server restarts when you close this window, so it uses the new settings.	关闭此窗口时，服务器将自动重启以应用新设置。
+LocalizationTable.cs	host.ask.way	How do you want friends to reach your server?\n\nYes: Cloudflare tunnel (recommended). Nothing to set up in your router; a new code each time you turn it on.\n\nNo: port forwarding. Your router has to forward TCP 1119, 8081 and 8085 to this PC.\n\nCancel: do nothing.	您希望好友通过哪种方式连接到您的服务器？\n\n是：Cloudflare 隧道（推荐）。无需在路由器中进行任何设置；每次开启时都会生成新的加入代码。\n\n否：端口转发。需要在您的路由器中将 TCP 1119、8081 和 8085 端口转发到此电脑。\n\n取消：不执行任何操作。
+LocalizationTable.cs	host.ask.way.tunnelonly	Friends will reach your server through a Cloudflare tunnel (nothing to set up in your router; a new code each time you turn it on).\n\nPress OK to continue.	好友将通过 Cloudflare 隧道连接到您的服务器（无需在路由器中进行任何设置；每次开启时都会生成新的加入代码）。\n\n点击“确定”继续。
+LocalizationTable.cs	host.what.all	Turn this on and your launcher makes one join code for every way in: your home network, Radmin VPN / ZeroTier when it is on, your internet address (the router ports) and a Cloudflare tunnel as a backup. Your friend pastes the code into Join a friend; their launcher uses the first way that gets through.	开启此功能后，启动器会生成一个包含所有连接方式的通用加入代码：局域网、已开启的 Radmin VPN / ZeroTier、公网地址（路由器端口）以及作为备用的 Cloudflare 隧道。好友在“加入好友”中粘贴代码后，其启动器会自动选用第一条畅通的线路。
+LocalizationTable.cs	host.ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened: in Windows Firewall, and in your router when it allows that. A Cloudflare tunnel is opened too, as a backup. The database stays closed. Windows asks for permission once.\n\nOnly give the code to people you trust. Turn it off here any time.	允许好友加入此服务器吗？\n\n此电脑的登录和世界端口（TCP 1119、8081、8085）将会打开：包括在 Windows 防火墙中放行，以及在路由器支持的情况下自动映射端口。同时还会开启一条 Cloudflare 隧道作为备用线路。数据库保持关闭。Windows 会弹出一次权限请求。\n\n请仅将代码提供给您信任的人。您随时可以在此处关闭此功能。
+LocalizationTable.cs	host.all.router.ok	Router: ports opened.	路由器：端口已成功打开。
+LocalizationTable.cs	host.all.router.manual	Router: ports not opened by itself (forward TCP 1119, 8081, 8085 to {0} for the direct way).	路由器：未能自动打开端口（若需直连，请手动将 TCP 1119、8081、8085 转发至 {0}）。
+LocalizationTable.cs	host.all.cgnat	Your provider shares one internet address (CGNAT): no direct way from the internet.	您的运营商使用了共享公网 IP（CGNAT）：无法从互联网直接连接。
+LocalizationTable.cs	host.all.vpn	{0}: on, friends in your network get in through it.	{0}：已开启，同一虚拟局域网内的好友可通过它连入。
+LocalizationTable.cs	host.all.novpn	Friends in Russia who cannot get in: both install Radmin VPN, join one network, then Turn off and on here.	若俄罗斯地区的好友无法连入：双方均安装 Radmin VPN 并加入同一网络，然后在此处先点击“关闭”再重新“开启”。
+LocalizationTable.cs	host.all.tunnel.no	Cloudflare backup: off ({0}).	Cloudflare 备用隧道：已关闭（{0}）。
+LocalizationTable.cs	host.all.blocked	cannot be reached from here	无法从此处访问
+LocalizationTable.cs	host.where.cf	Cloudflare backup	Cloudflare 备用线路
+LocalizationTable.cs	join.err.allways	No way to {0} got through: {1}\n\nIf you are in Russia (or behind a strict network): you and your friend both install Radmin VPN (free, radmin-vpn.com) and join the same network. Your friend turns hosting off and on and sends you the new code.	没有任何一条连接至 {0} 的线路畅通：{1}\n\n如果您位于俄罗斯（或处于严格的网络环境中）：请您和好友都安装 Radmin VPN（免费，radmin-vpn.com）并加入同一个网络。然后请好友将主机功能关闭再重新开启，并将新的加入代码发给您。
+LocalizationTable.cs	host.vpn.none	No Radmin VPN, ZeroTier, Tailscale or Hamachi network is on on this PC.\n\nInstall Radmin VPN (free, radmin-vpn.com), create a network, give your friends its name and password, and wait until it says you are connected. Then press Turn on again.	此电脑上尚未开启任何 Radmin VPN、ZeroTier、Tailscale 或 Hamachi 网络。\n\n请安装 Radmin VPN（免费，radmin-vpn.com），创建一个网络，将网络名称和密码告诉好友，并等待状态显示已连接。然后再按一次“开启”。
+LocalizationTable.cs	host.vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) are allowed in Windows Firewall (Windows asks for permission once); the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	允许好友通过 {0} 加入此服务器吗？\n\n好友将通过 {0} 中的地址 {1} 连接到此电脑。登录和世界端口（TCP 1119、8081、8085）将在 Windows 防火墙中放行（Windows 会请求一次权限）；数据库保持关闭。路由器无需任何更改。\n\n您的好友必须加入同一个 {0} 网络。
+LocalizationTable.cs	host.vpn.ok	Friends in your {0} network can join now with the code.	同一 {0} 网络中的好友现在可以使用加入代码连入了。
+LocalizationTable.cs	host.where.vpn	Shared network address {0}, home network {1}	虚拟局域网地址 {0}，家庭局域网地址 {1}
+LocalizationTable.cs	host.what.vpn	Turn this on and your launcher makes a join code with this PC's Radmin VPN / ZeroTier address. Friends in the same network paste it into Join a friend and are on your server. No router setup and no Cloudflare.	开启此功能后，启动器会使用此电脑的 Radmin VPN / ZeroTier 地址生成加入代码。同一网络中的好友在“加入好友”中粘贴代码即可连入您的服务器。无需配置路由器，也无需使用 Cloudflare。
+LocalizationTable.cs	host.safety.vpn	Only people in your Radmin VPN / ZeroTier network can reach the game ports (1119, 8081, 8085); the database stays closed and your certificate's private key never leaves this PC. Give the code only to people you trust.	只有位于同一 Radmin VPN / ZeroTier 网络中的人才能访问游戏端口（1119、8081、8085）；数据库保持关闭，您的证书私钥绝不会离开此电脑。请仅将代码提供给您信任的人。
+LocalizationTable.cs	host.mode.direct	Port forwarding	端口转发
+LocalizationTable.cs	host.mode.note	Port forwarding: for a router that forwards TCP 1119, 8081 and 8085 to this PC. Press it again for the tunnel (no router setup).	端口转发：适用于已将 TCP 1119、8081 和 8085 转发到此电脑的路由器。再次点击可切换回隧道模式（无需路由器设置）。
+LocalizationTable.cs	tunnel.what	Turn this on and your launcher opens a tunnel through Cloudflare and makes a join code. Send the code to a friend: they paste it into Join a friend and are on your server. Nothing to set up in your router.	开启此功能后，启动器将通过 Cloudflare 建立一条加密隧道并生成加入代码。将代码发给好友：他们在“加入好友”中粘贴即可连入您的服务器。无需在路由器中进行任何设置。
+LocalizationTable.cs	tunnel.safety	The tunnel goes out from this PC to Cloudflare, so no port is opened in your router or firewall and your home address is not in the code. Friends reach only the game ports; the database stays closed.	该隧道由本机主动向外连接至 Cloudflare，因此无需在路由器或防火墙中开放端口，加入代码中也不会暴露您的家庭公网 IP。好友仅能访问游戏端口；数据库保持关闭。
+LocalizationTable.cs	tunnel.ask.on	Let friends join this server?\n\nYour launcher starts Cloudflare's free tunnel program (cloudflared, downloaded once, about 55 MB). It connects out to Cloudflare, so your router and firewall stay closed. It runs only while hosting is on.\n\nThe code changes each time you turn this on. Only give it to people you trust.	允许好友加入此服务器吗？\n\n启动器将运行 Cloudflare 的免费隧道程序（cloudflared，仅需首次下载，约 55 MB）。它通过出站方式连接 Cloudflare，因此您的路由器和防火墙端口均保持关闭。该程序仅在开启主机期间运行。\n\n每次开启时加入代码都会变化。请仅将代码提供给您信任的人。
+LocalizationTable.cs	tunnel.step.download	Downloading the tunnel program (once, about 55 MB): {0}%	正在下载隧道程序（仅需首次下载，约 55 MB）：{0}%
+LocalizationTable.cs	tunnel.step.open	Opening the tunnel...	正在建立隧道...
+LocalizationTable.cs	tunnel.step.close	Closing the tunnel...	正在关闭隧道...
+LocalizationTable.cs	tunnel.ok	The tunnel is open. Friends anywhere can join while this PC and the server run.	隧道已开启。只要此电脑和服务器保持运行，各地的好友均可加入。
+LocalizationTable.cs	tunnel.done.off	Done: the tunnel is closed and only this PC can play on the server again.	完成：隧道已关闭，已恢复为仅限此电脑游玩。
+LocalizationTable.cs	tunnel.where	Through Cloudflare: {0} (your home address stays hidden)	通过 Cloudflare 连接：{0}（您的家庭真实地址已隐藏）
+LocalizationTable.cs	tunnel.newcode	The tunnel had to reconnect and got a new name, so the code changed. Send your friends the new one.	隧道因重新连接而分配了新域名，因此加入代码已变更。请将新代码发送给好友。
+LocalizationTable.cs	tunnel.err.ended	The tunnel closed by itself. Press Turn on to open a new one.	隧道已自动断开。请点击“开启”重新建立连接。
+LocalizationTable.cs	tunnel.err.download	The tunnel program could not be downloaded ({0}). Check your internet connection and try again.	无法下载隧道程序（{0}）。请检查网络连接后重试。
+LocalizationTable.cs	tunnel.err.gaveup	Cloudflare did not keep the tunnel open after several tries. Try again later, or use Port forwarding.	多次尝试后 Cloudflare 仍未能保持隧道开启。请稍后再试，或改用“端口转发”模式。
+LocalizationTable.cs	tunnel.step.check	Checking that Cloudflare can be reached...	正在检查是否可以连接到 Cloudflare...
+LocalizationTable.cs	tunnel.err.blocked	Cloudflare tunnels cannot be reached from your network (it may be blocked where you are). Pick Shared VPN (Radmin VPN / ZeroTier) or Port forwarding under Connection instead.	您当前的网络无法连接 Cloudflare 隧道（可能所在地区或网络屏蔽了该服务）。请在“连接方式”下改选“共享 VPN（Radmin VPN / ZeroTier）”或“端口转发”。
+LocalizationTable.cs	tunnel.err.noname	Cloudflare gave no tunnel name within a minute. Check your internet connection and try again.	Cloudflare 在一分钟内未返回隧道域名。请检查网络连接后重试。
+LocalizationTable.cs	host.pick.title	Connection: how friends reach your server	连接方式：好友如何连接到您的服务器
+LocalizationTable.cs	host.pick.auto	Automatic	自动（多线整合）
+LocalizationTable.cs	host.pick.tunnel	Cloudflare tunnel	Cloudflare 隧道
+LocalizationTable.cs	host.pick.direct	Port forwarding	端口转发
+LocalizationTable.cs	host.pick.vpn	Shared VPN	共享 VPN
+LocalizationTable.cs	host.pick.auto.note	Every way at once in one code: home network, your internet address (the router opens the ports by itself when it can), Radmin VPN / ZeroTier when it is on, and a Cloudflare tunnel. Your friend's launcher uses the first one that gets through.	将所有可用路径整合进同一个加入代码：家庭局域网、公网地址（支持自动端口映射时自动开启）、已启用的 Radmin VPN / ZeroTier 以及 Cloudflare 隧道。好友的启动器会自动选用第一条畅通的线路。
+LocalizationTable.cs	host.pick.noserver	Automatic, Port forwarding and Shared VPN need this PC's server folder (the one with bnetserver.conf): set it under Settings... > Folders. The Cloudflare tunnel works without it.	自动、端口转发和共享 VPN 模式需要指定此电脑的服务端目录（包含 bnetserver.conf 的文件夹）：请在“设置... > 文件夹”中进行设置。Cloudflare 隧道模式无需此目录即可工作。
+LocalizationTable.cs	host.pick.tunnel.note	Nothing to set up: no router, no firewall rule. Cloudflare gives a new address each time you turn it on. Needs Cloudflare's port 7844 open on your network; slow or blocked in some countries.	无需任何配置：无需改动路由器，无需防火墙规则。每次开启时 Cloudflare 都会分配一个新地址。需要您的网络放行 Cloudflare 的 7844 端口；部分国家或地区可能较慢或被屏蔽。
+LocalizationTable.cs	host.pick.direct.note	Friends connect straight to your internet address. The router opens TCP 1119, 8081 and 8085 by itself (UPnP) or you forward them to this PC. Fastest; needs a real internet address (no CGNAT).	好友直接连接到您的公网地址。路由器会自动打开 TCP 1119、8081 和 8085 端口（UPnP），或由您手动将端口转发到此电脑。连接速度最快，但需要独立的公网 IP（无 CGNAT 限制）。
+LocalizationTable.cs	host.pick.vpn.note	You and your friends join the same network in Radmin VPN, ZeroTier, Tailscale or Hamachi first. No router, no Cloudflare: works where Cloudflare is blocked.	您和好友需先在 Radmin VPN、ZeroTier、Tailscale 或 Hamachi 中加入同一个虚拟网络。无需配置路由器，也不依赖 Cloudflare：在 Cloudflare 受限的地区依然可用。
+LocalizationTable.cs	host.all.edge	Cloudflare's tunnel port 7844 is blocked on this network	当前网络屏蔽了 Cloudflare 的隧道端口 7844
+LocalizationTable.cs	tunnel.err.edge	This network blocks Cloudflare's tunnel port 7844 (a firewall, antivirus, VPN or your provider), so the tunnel cannot open. Pick Port forwarding or Shared VPN under Connection, or allow cloudflared through the firewall.	当前网络屏蔽了 Cloudflare 的隧道端口 7844（可能受防火墙、杀毒软件、VPN 或运营商限制），因此无法建立隧道。请在“连接方式”下改选“端口转发”或“共享 VPN”，或在防火墙中放行 cloudflared。
+LocalizationTable.cs	tunnel.wait.name	Opening the tunnel: asking Cloudflare for an address ({0} s)...	正在建立隧道：向 Cloudflare 请求分配地址（{0} 秒）...
+LocalizationTable.cs	tunnel.wait.edge	Opening the tunnel: address received, connecting to Cloudflare ({0} s)...	正在建立隧道：已获取地址，正在连接至 Cloudflare（{0} 秒）...
+LocalizationTable.cs	tunnel.wait.http2	Opening the tunnel: trying again over TCP ({0} s)...	正在建立隧道：正在尝试通过 TCP 重新连接（{0} 秒）...
+LocalizationTable.cs	tunnel.err.why	The tunnel did not open: {0} (details: {1}). Pick another way under Connection, or try again.	隧道未能开启：{0}（详情：{1}）。请在“连接方式”下选择其他模式，或稍后重试。
+LocalizationTable.cs	tunnel.err.port	Port {0} on this PC is already in use, so your friend's server cannot be reached through it. Close the program that uses it.	此电脑上的端口 {0} 已被占用，因此无法通过它连接到好友的服务器。请关闭占用该端口的程序。
+LocalizationTable.cs	tunnel.err.portby	Port {0} on this PC is already used by {1}, so your friend's server cannot be reached through it. Close {1} (or stop it in Task Manager, Details tab) and press Play again.	此电脑上的端口 {0} 已被 {1} 占用，因此无法通过它连接到好友的服务器。请关闭 {1}（或在任务管理器的“详细信息”选项卡中结束它），然后再按一次“开始游戏”。
+LocalizationTable.cs	tunnel.err.portreserved	Windows keeps port {0} for itself right now (Hyper-V, WSL or Docker reserve ports, and that can change after a restart or a Windows update), so no program can use it. Fix: right-click Start, open Terminal (Admin) and run these two lines: net stop winnat   then   net start winnat. Then press Play again.	Windows 当前保留了端口 {0}（Hyper-V、WSL 或 Docker 会保留端口，且重启或系统更新后可能变化），导致其他程序无法使用。解决方法：右键点击“开始”按钮，打开“终端(管理员)”，依次运行以下两行命令：net stop winnat  然后运行  net start winnat。完成后再按一次“开始游戏”。
+LocalizationTable.cs	tunnel.err.noanswer	{0}'s tunnel does not answer. Is hosting still on? The code changes each time your friend turns hosting on: ask for the current one.	{0} 的隧道无响应。对方的主机功能是否仍处于开启状态？每次好友重新开启主机时加入代码都会变化：请向对方索取最新的代码。
+LocalizationTable.cs	tunnel.err.serveroff	{0}'s tunnel is open but their server is not running. Ask them to start it.	{0} 的隧道已开启，但他们的服务器尚未运行。请提醒对方启动服务器。
+LocalizationTable.cs	tunnel.err.ports	{0}'s server runs only in part: port {1} does not answer yet. Wait a minute and press Join again.	{0} 的服务器仅部分运行：端口 {1} 尚未响应。请等待一分钟后再点击“加入”。
+LocalizationTable.cs	tunnel.ask.stopown	Your own server uses the same game ports as the way to \"{0}\". Stop your own server and play on \"{0}\"?	您自己的本地服务器占用了连接至\"{0}\"所需的相同游戏端口。是否停止您自己的服务器并加入\"{0}\"？
+LocalizationTable.cs	start.title	Welcome	欢迎
+LocalizationTable.cs	start.head	How do you want to play?	您希望以哪种方式游玩？
+LocalizationTable.cs	start.install	Install the repack	安装整合包
+LocalizationTable.cs	start.install.what	Your own server with bots on this PC. Sets up the server and reads the maps from your WoW Forever client (20 to 40 minutes, Windows asks for permission once).	在此电脑上搭建带机器人的个人服务器。将自动配置服务端并从您的 WoW Forever 客户端提取地图数据（约需 20 至 40 分钟，Windows 会弹出一次权限请求）。
+LocalizationTable.cs	start.install.download	Your own server with bots on this PC. This download is the launcher only: the button opens the download page of the full repack.	在此电脑上搭建带机器人的个人服务器。您当前下载的仅是启动器：点击此按钮将打开完整整合包的下载页面。
+LocalizationTable.cs	start.join	Join a friend's server	加入好友的服务器
+LocalizationTable.cs	start.join.what	Nothing is installed. Paste the join code your friend sent you and play on their server.	无需在本地安装服务端。只需粘贴好友发给您的加入代码，即可直接连入他们的服务器游玩。
+LocalizationTable.cs	start.own	Use my own server	使用我自己的服务器
+LocalizationTable.cs	start.own.what	Nothing is installed. For a server you built and run yourself, on this PC or another one: the launcher only connects your game to it.	无需在此安装整合包。适用于您自己编译并运行的服务器（在本机或其他电脑上）：启动器仅负责将您的游戏客户端连接到该服务器。
+LocalizationTable.cs	start.own.next	\"This PC (own server)\" is picked for a server on this PC. For a server on another PC press Add... on the Server tab.\n\nThe game checks your server's certificate: trust your server's ca.pem once on this PC (repack\\JOIN-A-FRIEND.md in the source, step 1). Start your server yourself, then press PLAY NOW.	已为本机服务器选择\"本机（自建服务器）\"。如果服务器位于另一台电脑上，请点击“服务器”选项卡中的“添加...”。\n\n游戏会验证服务器证书：请在此电脑上信任一次您服务器的 ca.pem 证书（参见源码中的 repack\\JOIN-A-FRIEND.md 第 1 步）。请先自行启动服务器，然后点击“开始游戏”。
+LocalizationTable.cs	start.own.start	This launcher connects to a server you run yourself, so it does not start one. Start your worldserver and bnetserver, then press PLAY NOW.	此启动器仅用于连接您自己运行的服务器，因此不会自动启动服务端。请手动启动您的 worldserver 和 bnetserver，然后点击“开始游戏”。
+LocalizationTable.cs	start.join.start	This launcher only joins friends' servers, so there is no server here to start.	此启动器配置为仅加入好友的服务器，因此本机没有可启动的服务端。
+LocalizationTable.cs	start.getrepack	For your own server with bots, download the full repack. Open its download page now?	若要搭建带机器人的个人服务器，请先下载完整整合包。现在打开下载页面吗？
+LocalizationTable.cs	start.askinstall	Install the repack now? It sets up your own server with bots on this PC (20 to 40 minutes, Windows asks for permission once).	现在安装整合包吗？它将在您的电脑上配置带机器人的个人服务器（约需 20 至 40 分钟，Windows 会弹出一次权限请求）。
+LocalizationTable.cs	moved.status	This folder was moved (it was installed in {0}). Please run Install.cmd once.	此文件夹已被移动（原安装路径为 {0}）。请运行一次 Install.cmd。
+LocalizationTable.cs	moved.ask	This folder was moved. It was installed in {0} and is now in {1}.\n\nPlease run Install.cmd once in this folder. It keeps your characters and bots, and puts the new place into the server settings, the shortcuts and the certificate the game checks. Until then the server does not start.\n\nRun it now? (Windows asks for permission once.)	此文件夹位置已发生移动。它原本安装在 {0}，现在位于 {1}。\n\n请在此文件夹中运行一次 Install.cmd。该操作会保留您的角色和机器人数据，并将新路径更新到服务器配置、快捷方式以及游戏验证的证书中。在此之前服务器将无法启动。\n\n现在运行吗？（Windows 会请求一次权限。）
+LocalizationTable.cs	join.title	Join a friend	加入好友
+LocalizationTable.cs	join.head	Paste your friend's join code	粘贴好友的加入代码
+LocalizationTable.cs	join.what	Your friend's launcher shows the code under Settings, Host for friends. It finds their server and sets up everything here.	好友可在其启动器的“设置 -> 为好友开启主机”中找到加入代码。启动器将自动查找他们的服务器并完成所有本地配置。
+LocalizationTable.cs	join.go	Join	加入
+LocalizationTable.cs	join.play	Done	完成
+LocalizationTable.cs	join.manual	Type the details by hand...	手动输入详细信息...
+LocalizationTable.cs	join.safety	Your friend's server certificate is checked against the code and trusted only for names under actual.battle.net, so it cannot vouch for any other website. Removing the server later removes the certificate too.	系统会根据加入代码验证好友的服务器证书，且仅针对 actual.battle.net 下的域名进行信任，绝不会影响其他网站的安全。日后移除该服务器时，对应证书也会一并清除。
+LocalizationTable.cs	join.nogame	Your WoW Forever game was not found on this PC. Close this window, open Settings and press Browse... to choose the game folder (the one with _forever_ in it), then press PLAY NOW. Log in with the account your friend made for you.	在此电脑上未找到您的 WoW Forever 游戏客户端。请关闭此窗口，打开“设置”并点击“浏览...”选择游戏目录（包含 _forever_ 的文件夹），然后点击“开始游戏”。请使用好友为您创建的账号登录。
+LocalizationTable.cs	join.account	Log in with the account your friend made for you on their server. Press PLAY NOW with the server picked on the right.	请使用好友在其服务器上为您创建的账号登录。在右侧选中该服务器后，点击“开始游戏”。
+LocalizationTable.cs	join.step.find	Looking for {0}...	正在查找 {0}...
+LocalizationTable.cs	join.step.ports	Checking the game ports...	正在检查游戏端口...
+LocalizationTable.cs	join.step.trust	Trusting your friend's certificate (Windows asks for permission)...	正在信任好友的证书（Windows 将请求权限）...
+LocalizationTable.cs	join.done	\"{0}\" is added and picked	已添加并选中\"{0}\"
+LocalizationTable.cs	join.failed	Could not join	无法加入
+LocalizationTable.cs	join.err.code	That is not a join code. It starts with WFB- and comes from your friend's launcher (Settings, Host for friends).	这不是有效的加入代码。加入代码以 WFB- 开头，可从好友的启动器（设置 -> 为好友开启主机）中获取。
+LocalizationTable.cs	join.err.address	That looks like an address, not a join code. Use Type the details by hand for an address.	这看起来像是一个网络地址，而不是加入代码。若要直接输入地址，请点击“手动输入详细信息...”。
+LocalizationTable.cs	join.err.noanswer	{0} does not answer at {1}. Is their server running and hosting turned on? If they are not in your home network, their router must forward TCP 1119, 8081 and 8085 to their PC.	{0} 在 {1} 处无响应。对方的服务器是否正在运行且已开启主机功能？如果你们不在同一局域网内，对方的路由器必须将 TCP 1119、8081 和 8085 端口转发到其电脑。
+LocalizationTable.cs	join.err.ports	The login answers but port {0} does not: your friend's firewall or router lets only part of the game in.	登录端口有响应，但端口 {0} 无响应：您好友的防火墙或路由器仅放行了部分游戏端口。
+LocalizationTable.cs	join.err.cert	Your friend's server certificate was not accepted: {0}	好友的服务器证书未被接受：{0}
+LocalizationTable.cs	join.err.nochain	the server sent no certificate authority	服务器未发送证书颁发机构（CA）信息
+LocalizationTable.cs	join.err.otherca	it is not the one in the code (an old code, or another server at that address)	证书与加入代码中的信息不符（可能是旧代码，或该地址上运行着另一台服务器）
+LocalizationTable.cs	join.err.badcert	it could not be read	无法读取该证书
+LocalizationTable.cs	join.err.notca	it is not a certificate authority	它不是有效的证书颁发机构（CA）
+LocalizationTable.cs	join.err.unlimited	it is not limited to actual.battle.net, so it is never trusted	该证书未限制在 actual.battle.net 域名范围内，出于安全考虑绝不信任
+LocalizationTable.cs	join.err.notsigned	the server certificate is not signed by it	服务器证书并非由该 CA 签发
+LocalizationTable.cs	join.err.leafname	the server's name is not under actual.battle.net	服务器域名不在 actual.battle.net 范围内
+LocalizationTable.cs	join.err.declined	The certificate was not trusted, so the game could not log in. Press Join to ask again.	证书未被信任，因此游戏无法登录。点击“加入”可重新弹出信任确认。
+LocalizationTable.cs	join.err.trust	Windows did not add the certificate (permission refused?). Press Join to try again.	Windows 未能添加该证书（是否拒绝了权限请求？）。请点击“加入”重试。
+LocalizationTable.cs	join.ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nWindows asks for permission once.	信任服务器\"{0}\"吗？\n\n其证书与好友给您的加入代码一致（指纹 {1}）。它仅能用于验证 actual.battle.net 下的域名，绝不会用于其他网站。\n\nWindows 将请求一次权限。
+LocalizationTable.cs	add.ca.ask	Trust the certificate of \"{0}\" on this PC?\n\nThe game checks the server's certificate and drops the connection when this PC does not trust it. This one came from the server's login port (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nSay yes only for a server you know (your own on another PC, or a friend's). Windows asks for permission once.	在此电脑上信任\"{0}\"的证书吗？\n\n游戏会验证服务器证书，若本机不信任则会断开连接。此证书获取自服务器的登录端口（指纹 {1}）。它仅能用于验证 actual.battle.net 下的域名，绝不会用于其他网站。\n\n请仅对您知晓的服务器（如您在另一台电脑上的自建服，或好友的服务器）选择“是”。Windows 将请求一次权限。
+LocalizationTable.cs	add.ca.noanswer	The server was added, but its certificate could not be read: {0} port {1} did not answer ({2}).\n\nThe game checks that certificate. On the server PC, Host for friends must be on (or Host-For-Others.cmd run) so other PCs can reach it. Then remove this entry and add it again, or trust the server's certs\\ca.pem on this PC by hand. Easiest: ask your friend for a join code and use Join a friend.	服务器已添加，但无法读取其证书：{0} 的端口 {1} 无响应（{2}）。\n\n游戏连接需要验证该证书。在服务器电脑上必须开启“为好友开启主机”（或运行 Host-For-Others.cmd），其他电脑才能访问。之后请移除此条目并重新添加，或手动在此电脑上信任服务器的 certs\\ca.pem 证书。最简单的方法是向好友索要加入代码并使用“加入好友”功能。
+LocalizationTable.cs	add.ca.bad	The server was added, but its certificate is not one the launcher trusts for you: {1}\n\nIf \"{0}\" is your own server, trust its certs\\ca.pem on this PC by hand.	服务器已添加，但其证书不在启动器为您信任的范围内：{1}\n\n如果\"{0}\"是您自己的服务器，请手动在此电脑上信任其 certs\\ca.pem 证书。
+LocalizationTable.cs	add.ca.portal	The server's certificate is for {0}, but the portal name you entered is {1}: the game will refuse it. Remove this entry and add it again with {0}.	该服务器的证书颁发给 {0}，但您输入的门户名称是 {1}：游戏将拒绝连接。请移除此条目，并使用 {0} 重新添加。
+LocalizationTable.cs	add.ca.trustfail	Windows did not add the certificate (permission refused?). Remove this entry and add it again to retry.	Windows 未能添加该证书（是否拒绝了权限请求？）。请移除此条目并重新添加以重试。
+LocalizationTable.cs	btn.gamesettings	Game settings...	游戏参数设置...
+LocalizationTable.cs	game.title	Game settings	游戏参数设置
+LocalizationTable.cs	game.what	1 = normal, 2 = double, 0.5 = half. Saved in your own settings file, which updates never change.	1 = 正常倍率，2 = 双倍，0.5 = 一半。设置保存在您个人的配置文件中，更新整合包时不会被覆盖。
+LocalizationTable.cs	game.xp	Experience	经验值倍率
+LocalizationTable.cs	game.drops	Item drop chance	物品掉落几率
+LocalizationTable.cs	game.gold	Gold from mobs	怪物金币掉落
+LocalizationTable.cs	game.rep	Reputation	声望获取倍率
+LocalizationTable.cs	game.honor	Honor	荣誉获取倍率
+LocalizationTable.cs	game.discovery	Recipe discovery chance	配方领悟几率
+LocalizationTable.cs	game.skill	Skill-ups	专业技能提升速度
+LocalizationTable.cs	game.skill.normal	Normal	正常
+LocalizationTable.cs	game.skill.easy	Easy	简单
+LocalizationTable.cs	game.skill.veryeasy	Very easy	非常简单
+LocalizationTable.cs	game.skill.own	Own ({0})	自定义（{0}）
+LocalizationTable.cs	game.mining	Times a mining vein can be mined	单处矿脉可开采次数
+LocalizationTable.cs	game.deposit	Auction deposit (0 = free)	拍卖行保管费（0 = 免费）
+LocalizationTable.cs	game.cut	Auction house cut (0 = none)	拍卖行成交手续费（0 = 无抽成）
+LocalizationTable.cs	game.auctiontime	Auction length	拍卖持续时间
+LocalizationTable.cs	game.mail	Mail with items or gold arrives at once	附带物品或金币的邮件立即送达
+LocalizationTable.cs	game.mixed	(mixed)	（混合设置）
+LocalizationTable.cs	game.save	Save	保存
+LocalizationTable.cs	game.standard	Standard values	恢复标准值
+LocalizationTable.cs	game.standard.note	Standard values filled in. Press Save to keep them.	已填入标准数值。点击“保存”以应用。
+LocalizationTable.cs	game.bad	{0}: type a number from {1} to {2}.	{0}：请输入 {1} 到 {2} 之间的数字。
+LocalizationTable.cs	game.nothing	Nothing changed.	未做任何更改。
+LocalizationTable.cs	game.saved	Saved in {0}. A running server restarts when you close the Bots window.	已保存至 {0}。关闭“机器人”窗口时，正在运行的服务器将自动重启。
+LocalizationTable.cs	game.restart	A change takes effect when the server restarts (done for you when you close the Bots window).	更改将在服务器重启后生效（关闭“机器人”窗口时将自动为您重启）。
+LocalizationTable.cs	update.failed	The launcher could not update itself: {0}	启动器无法完成自我更新：{0}
+LocalizationTable.cs	update.ask.self	Update the launcher to version {0} now? It downloads the new program, checks its signature, replaces itself and opens again.	现在将启动器更新至版本 {0} 吗？它将自动下载新程序、验证数字签名、替换自身并重新打开。
+BotStrings.cs	ai.log	Log	日志
+BotStrings.cs	ai.logback	Back	返回
+BotStrings.cs	ai.stop	Stop	停止
+BotStrings.cs	ai.nolog	(nothing in the log yet)	（日志中暂无内容）
+BotStrings.cs	ai.model	Model:	模型：
+BotStrings.cs	ai.model.size	{0} GB, {1}	{0} GB，{1}
+BotStrings.cs	ai.model.big	too big for this PC: slow	对此电脑而言过大：运行较慢
+BotStrings.cs	ai.model.here	already on this PC	已在此电脑上
+BotStrings.cs	ai.model.tier	the pick for {0}	{0} 档位的推荐选择
+BotStrings.cs	ai.model.any	any Ollama model	任意 Ollama 模型
+BotStrings.cs	ai.model.any2	downloaded when turned on	开启时自动下载
+BotStrings.cs	ai.model.empty	pick a model or type its name	请选择模型或输入模型名称
+BotStrings.cs	ai.model.bad	not a model name	无效的模型名称
+BotStrings.cs	ai.err.model	Pick a model in the list, or type the name of an Ollama model (as on ollama.com, e.g. gemma4:12b).	请从列表中选择一个模型，或输入 Ollama 模型名称（如 ollama.com 上所示，例如 gemma4:12b）。
+BotStrings.cs	ai.download.unix	Turning it on downloads what is missing: Ollama (about 1.5 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your system (python3 with venv). All free.	开启此功能将自动下载缺失的组件：Ollama（约 1.5 GB，github.com/ollama）以及语言模型（{0} GB）。Python 3 将直接使用您系统中的环境（带 venv 的 python3）。全部免费。
+BotStrings.cs	ai.download.unix.mac	Turning it on downloads what is missing: Ollama (about 0.2 GB, github.com/ollama) and the model ({0} GB). Python 3 comes from your Mac (brew install python). All free.	开启此功能将自动下载缺失的组件：Ollama（约 0.2 GB，github.com/ollama）以及语言模型（{0} GB）。Python 3 需通过您的 Mac 安装（brew install python）。全部免费。
+BotStrings.cs	ai.busy.keep	The chat program could not be kept running: {0}	无法保持 聊天程序持续运行：{0}
+BotStrings.cs	ai.service.btn	Chat service...	聊天服务...
+BotStrings.cs	ai.service.title	Chat service	聊天服务
+BotStrings.cs	ai.service.ollama	This PC (Ollama)	本机（Ollama）
+BotStrings.cs	ai.service.remote	Another PC with Ollama	局域网内另一台运行 Ollama 的电脑
+BotStrings.cs	ai.service.api	My own chat service	我自己的 聊天服务
+BotStrings.cs	ai.service.program	My own program	我自己的外部程序
+BotStrings.cs	ai.service.ollama.note	Free, and nothing leaves this PC. The tiers and the Model list in the tab pick the model.	完全免费，且数据绝不离开本机。性能档位与选项卡中的模型列表将决定所使用的模型。
+BotStrings.cs	ai.service.remote.note	Your own server or a stronger PC on your network: the models are downloaded there, and this tab watches it.	使用局域网内您自己的服务器或性能更强的电脑：模型将下载到该电脑上，本选项卡仅负责监控运行状态。
+BotStrings.cs	ai.service.api.note	Any OpenAI-style address: another PC with Ollama, LM Studio, or an online service with your key.	支持任何兼容 OpenAI 接口的地址：包括另一台电脑上的 Ollama、LM Studio，或填写您自己的 API 密钥使用在线服务。
+BotStrings.cs	ai.service.program.note	Your own program answers for the bots: the server's bridge and its actions are turned on, ours is not started.	由您自己的程序为机器人生成回复：将开启服务端的桥接接口与动作支持，而不会启动内置的 聊天程序。
+BotStrings.cs	ai.service.url	Address:	地址：
+BotStrings.cs	ai.service.model	Model:	模型：
+BotStrings.cs	ai.service.key	Key:	密钥：
+BotStrings.cs	ai.service.all	Also download all four tier models there (about {0} GB)	同时在该电脑上下载全部四个档位的模型（约 {0} GB）
+BotStrings.cs	ai.service.keynote	Leave the key empty if the service has none. It is kept only on this PC, in {0}.	如果该服务不需要密钥，请留空。密钥仅保存在本机的 {0} 文件中。
+BotStrings.cs	ai.service.prognote	Your program reads and writes the files in {0}. The guide (README.txt in {1}) says how.	您的程序通过读写 {0} 中的文件进行交互。具体方法请参阅 {1} 中的说明文档（README.txt）。
+BotStrings.cs	ai.service.ok	OK	确定
+BotStrings.cs	ai.service.cancel	Cancel	取消
+BotStrings.cs	ai.err.service.url	Type the service's address, starting with http:// or https:// (for example http://192.168.1.20:11434/v1), and its model name.	请输入服务地址，需以 http:// 或 https:// 开头（例如 http://192.168.1.20:11434/v1），并填写模型名称。
+BotStrings.cs	ai.err.service.model	Type the model name the service uses (for example gpt-4o-mini).	请输入该服务使用的模型名称（例如 gpt-4o-mini）。
+BotStrings.cs	ai.err.service.key	The key has a space, a quote or a # in it: copy it again.	密钥中包含空格、引号或 # 号：请重新复制粘贴。
+BotStrings.cs	ai.err.remote.addr	Type the other PC's address, for example 192.168.1.20 or 192.168.1.20:11434, and pick a model.	请输入另一台电脑的地址，例如 192.168.1.20 或 192.168.1.20:11434，并选择一个模型。
+BotStrings.cs	ai.state.api	Bot chat is on: your own chat service ({0})	机器人聊天已开启：您自己的 聊天服务（{0}）
+BotStrings.cs	ai.state.program	Bot chat is on: your own program	机器人聊天已开启：您自己的外部程序
+BotStrings.cs	ai.state.remote	Bot chat is on: {0} ({1}) on {2}	机器人聊天已开启：位于 {2} 的 {0}（{1}）
+BotStrings.cs	ai.run.program	Your program answers in the server's BotBridge folder.	您的程序正在服务端的 BotBridge 文件夹中处理回复。
+BotStrings.cs	ai.box.api	On: own service	已开启：自有服务
+BotStrings.cs	ai.box.program	On: own program	已开启：自有程序
+BotStrings.cs	ai.model.notused	not used now	当前未使用
+BotStrings.cs	ai.model.there	already on that PC	已在该电脑上
+BotStrings.cs	ai.done.api	Bot chat is on: your own chat service ({0}).	机器人聊天已开启：您自己的 聊天服务（{0}）。
+BotStrings.cs	ai.done.program	Bot chat is on: your own program answers.	机器人聊天已开启：由您自己的程序提供回复。
+BotStrings.cs	ai.done.remote	Bot chat is on: {0} ({1}) on {2}.	机器人聊天已开启：位于 {2} 的 {0}（{1}）。
+BotStrings.cs	ai.download.api	Turning it on downloads only a small Python (about 11 MB) if it is missing. Nothing is installed for the model.	开启时若缺少精简版 Python（约 11 MB），将仅下载该组件。本地不会安装任何模型。
+BotStrings.cs	ai.download.api.unix	Turning it on asks the service once. Python 3 comes from your system (python3 with venv). Nothing is installed for the model.	开启时将向该服务发送一次测试请求。Python 3 直接使用您系统的环境（带 venv 的 python3）。本地不会安装任何模型。
+BotStrings.cs	ai.download.api.unix.mac	Turning it on asks the service once. Python 3 comes from your Mac (brew install python). Nothing is installed for the model.	开启时将向该服务发送一次测试请求。Python 3 需通过您的 Mac 安装（brew install python）。本地不会安装任何模型。
+BotStrings.cs	ai.download.program	Nothing to download: the server's bridge is turned on and your program answers.	无需下载任何文件：服务端的桥接接口已开启，将由您的程序负责回复。
+BotStrings.cs	ai.download.remote	Turning it on downloads the model ({0} GB) onto that PC if it is missing, and a small Python here. Nothing is installed on this PC for Ollama.	开启时若目标电脑缺少该模型（{0} GB），将自动下载至该电脑，并在本机下载精简版 Python。本机不会安装 Ollama。
+BotStrings.cs	ai.download.remote.unix	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your system (python3 with venv). Nothing is installed on this PC for Ollama.	开启时若目标电脑缺少该模型（{0} GB），将自动下载至该电脑。Python 3 直接使用您系统的环境（带 venv 的 python3）。本机不会安装 Ollama。
+BotStrings.cs	ai.download.remote.unix.mac	Turning it on downloads the model ({0} GB) onto that PC if it is missing. Python 3 comes from your Mac (brew install python). Nothing is installed on this PC for Ollama.	开启时若目标电脑缺少该模型（{0} GB），将自动下载至该电脑。Python 3 需通过您的 Mac 安装（brew install python）。本机不会安装 Ollama。
+BotStrings.cs	ai.local.api	What players say to bots is sent to your chat service ({0}).	玩家对机器人说的话将发送至您的 聊天服务（{0}）。
+BotStrings.cs	ai.local.program	Your own program decides where chat goes.	由您自己的程序决定聊天数据的去向。
+BotStrings.cs	ai.local.remote	What players say to bots goes to the Ollama at {0}, on your own network.	玩家对机器人说的话将发送至您局域网内 {0} 上的 Ollama。
+BotStrings.cs	ai.remote.card	({0} of {1} GB on its card)	（显存已用 {0} / {1} GB）
+BotStrings.cs	ai.remote.none	Another PC with Ollama: set its address with chat service...	局域网内另一台运行 Ollama 的电脑：请点击“聊天服务...”设置其地址
+BotStrings.cs	ai.remote.looking	Looking at {0}...	正在检测 {0}...
+BotStrings.cs	ai.remote.down	{0}: Ollama does not answer.	{0}：Ollama 无响应。
+BotStrings.cs	ai.remote.up	{0}: Ollama {1} answers, {2} models there, none loaded now.	{0}：Ollama {1} 响应正常，共有 {2} 个模型，当前未加载任何模型。
+BotStrings.cs	ai.remote.busy	{0}: Ollama {1}, {2} models, now: {3}	{0}：Ollama {1}，共 {2} 个模型，当前加载：{3}
+BotStrings.cs	noserver	There is no server of its own to set up here: {0} does not exist. Set FOREVER_SERVER_DIR to the server folder (the one with worldserver.conf).	此处没有可配置的本地服务器：{0} 不存在。请将 FOREVER_SERVER_DIR 环境变量指向服务端文件夹（包含 worldserver.conf 的目录）。
+BotStrings.cs	game.noconfig	No server folder is set up, so there are no game settings to edit here. Choose the server folder in the Server window first.	尚未设置服务端文件夹，因此无法在此编辑游戏参数。请先在“服务器”窗口中选择服务端文件夹。
+BotStrings.cs	game.nodir	The server folder \"{0}\" does not exist. Choose it again in the Server window.	服务端文件夹\"{0}\"不存在。请在“服务器”窗口中重新选择。
+BotStrings.cs	untested.yourgame	Your game ({0}) is build {1}, which is not tested yet. Press Allow to play it at your own risk.	您的游戏（{0}）版本为 {1}，尚未经过测试。点击“允许”可自行承担风险进行游玩。
+BotStrings.cs	start.group	How to start the game	游戏启动方式
+BotStrings.cs	start.command	Launch command  ({exe} {args} {gameDir})	启动命令（{exe} {args} {gameDir}）
+BotStrings.cs	start.env	Environment (KEY=VALUE per line)	环境变量（每行一个 KEY=VALUE）
+BotStrings.cs	start.process	Game process name (only if it differs from the exe)	游戏进程名（仅当与可执行文件名不同时填写）
+BotStrings.cs	start.intro	Choose how the launcher starts the game: a ready-made command for the tool you use, or your own. {exe} is the game program, {args} its arguments, {gameDir} its folder.	选择启动器启动游戏的方式：可使用针对您所用工具的预设命令，或自定义命令。{exe} 代表游戏程序，{args} 代表启动参数，{gameDir} 代表游戏目录。
+BotStrings.cs	start.preset	Ready-made command	预设命令
+BotStrings.cs	start.direct	Runs the game directly	直接运行游戏
+BotStrings.cs	start.uses	Starts the game with {0}	使用 {0} 启动游戏
+BotStrings.cs	start.check	Check	检查
+BotStrings.cs	start.save	Save	保存
+BotStrings.cs	start.cancel	Cancel	取消
+BotStrings.cs	yes	Yes	是
+BotStrings.cs	no	No	否
+BotStrings.cs	ok	OK	确定
+BotStrings.cs	pick.folder	Game folder (the one that contains Wow.exe)	游戏文件夹（包含 Wow.exe 的文件夹）
+HostStrings.cs	ways.title	Settings	设置
+HostStrings.cs	settings	Settings...	设置...
+HostStrings.cs	working	Working...	正在处理...
+HostStrings.cs	kit	Friend kit	好友连接包
+HostStrings.cs	kit.tip	A zip with ca.pem, instructions and join scripts, for a friend who joins without the join code. Never contains ca.key.	包含 ca.pem 证书、使用说明和加入脚本的压缩包，供不使用加入代码的好友手动配置连接。绝不包含 ca.key 私钥。
+HostStrings.cs	back	Back	返回
+HostStrings.cs	tab.address	Address	地址
+HostStrings.cs	tab.folders	Folders	文件夹
+HostStrings.cs	tab.cert	Certificate and hosts	证书与 hosts
+HostStrings.cs	mode.auto	My internet address	我的公网地址
+HostStrings.cs	mode.auto.note	Looked up each time you turn hosting on. Friends anywhere reach you through the ports your router forwards.	每次开启主机时自动查询。世界各地的好友均可通过路由器转发的端口连接到您。
+HostStrings.cs	mode.lan	Home network only	仅限家庭局域网
+HostStrings.cs	mode.lan.note	Only players in your home network can join. Nothing to set up in your router.	仅限同一家庭局域网内的玩家加入。无需在路由器中进行任何设置。
+HostStrings.cs	mode.custom	This name or address:	指定域名或地址：
+HostStrings.cs	custom.hint	myserver.duckdns.org	myserver.duckdns.org
+HostStrings.cs	vpn	VPN address (optional)	VPN 地址（可选）
+HostStrings.cs	vpn.hint	Radmin VPN / ZeroTier address of this PC	此电脑的 Radmin VPN / ZeroTier 地址
+HostStrings.cs	realm	Realm id	服务器 ID (Realm ID)
+HostStrings.cs	dir.server	Server folder (contains bnetserver.conf and worldserver.conf)	服务端文件夹（包含 bnetserver.conf 和 worldserver.conf）
+HostStrings.cs	dir.certs	Certificate folder (chain.pem, server.key, ca.pem, ca.key; keep ca.key private)	证书文件夹（chain.pem、server.key、ca.pem、ca.key；请妥善保管 ca.key 切勿外泄）
+HostStrings.cs	browse	Browse...	浏览...
+HostStrings.cs	portal	Portal	门户域名
+HostStrings.cs	portal.note	The login page name; ends in .{0}	登录页面域名；必须以 .{0} 结尾
+HostStrings.cs	pick.server	Server folder	服务端文件夹
+HostStrings.cs	pick.certs	Certificate folder	证书文件夹
+HostStrings.cs	cert.gen	Generate	生成
+HostStrings.cs	cert.regen	Regenerate (new CA)	重新生成（新建 CA）
+HostStrings.cs	cert.renew	Renew server certificate	续期服务器证书
+HostStrings.cs	cert.renew.tip	New server certificate under the same CA: friends keep trusting it.	在同一 CA 下签发新的服务器证书：好友无需重新信任即可继续连接。
+HostStrings.cs	cert.trust	Trust on this PC	在此电脑上信任
+HostStrings.cs	cert.untrust	Remove trust	取消信任
+HostStrings.cs	hosts.add	Point the portal at this PC	将门户域名指向本机
+HostStrings.cs	hosts.remove	Remove the line	移除该行
+HostStrings.cs	sum.cert	Certificate for {0}, valid until {1} ({2}).	{0} 的证书，有效期至 {1}（{2}）。
+HostStrings.cs	sum.cert.none	No certificate yet: make one under Settings...	尚未生成证书：请在“设置...”中创建一个
+HostStrings.cs	sum.cert.bad	The certificate files cannot be read.	无法读取证书文件。
+HostStrings.cs	sum.trust.no	The CA is not trusted in {0} yet: the game will refuse the certificate.	此 CA 尚未在 {0} 中受信任：游戏将拒绝连接该证书。
+HostStrings.cs	sum.hosts.no	{0} is not in the hosts file yet.	{0} 尚未添加到 hosts 文件中。
+HostStrings.cs	days.left	{0} days left	剩余 {0} 天
+HostStrings.cs	days.expired	expired	已过期
+HostStrings.cs	full.cert	Certificate for {0}, valid until {1} ({2}).\nCA fingerprint (SHA-256): {3}	{0} 的证书，有效期至 {1}（{2}）。\nCA 指纹（SHA-256）：{3}
+HostStrings.cs	full.cert.bad	The certificate files in {0} cannot be read: {1}	无法读取 {0} 中的证书文件：{1}
+HostStrings.cs	full.cert.none	No certificate yet in {0}. Generate one: a CA of your own, limited to names under {1}, and a certificate for the portal.	{0} 中尚未生成证书。请点击生成：将创建您自己的 CA（仅限用于 {1} 下的域名）以及门户服务器证书。
+HostStrings.cs	full.trust.yes	The CA is trusted in {0}.	此 CA 已在 {0} 中受信任。
+HostStrings.cs	full.trust.no	The CA is NOT trusted in {0} yet: the game will refuse the server's certificate.	此 CA 尚未在 {0} 中受信任：游戏将拒绝连接服务器证书。
+HostStrings.cs	full.hosts.no	{0} is not in the hosts file ({1}). bnetserver and the game need it to find the login server.	{0} 尚未写入 hosts 文件（{1}）。bnetserver 和游戏客户端需要该记录才能找到登录服务器。
+HostStrings.cs	full.hosts.yes	{0} → {1} in {2}.	{2} 中已存在 {0} → {1}。
+HostStrings.cs	log.nosave	Could not save the hosting settings: {0}	无法保存主机设置：{0}
+HostStrings.cs	log.failed	Failed: {0}	失败：{0}
+HostStrings.cs	log.portal	The portal must end in .{0}.	门户域名必须以 .{0} 结尾。
+HostStrings.cs	ask.newca	This makes a new certificate authority. Friends who trusted the old one need a new friend kit. This PC stops trusting the old one. Continue?	此操作将创建一个新的证书颁发机构（CA）。之前信任过旧 CA 的好友需要获取新的好友连接包。本机将不再信任旧 CA。确定继续吗？
+HostStrings.cs	log.oldca	This PC still trusts the old certificate authority, so no new one was made: {0}	本机仍然信任旧的证书颁发机构，因此没有创建新的：{0}
+HostStrings.cs	log.certs	Certificates written to {0}.	证书已写入 {0}。
+HostStrings.cs	log.conf.ok	bnetserver.conf now points at the new files. Restart the server.	bnetserver.conf 现已指向新证书文件。请重启服务器。
+HostStrings.cs	log.conf.manual	Point CertificatesFile at {0} and PrivateKeyFile at {1} in bnetserver.conf.	请在 bnetserver.conf 中将 CertificatesFile 指向 {0}，并将 PrivateKeyFile 指向 {1}。
+HostStrings.cs	log.renewed	New server certificate written under the same CA. Restart the server; friends need nothing new.	已在同一 CA 下生成新的服务器证书。请重启服务器；好友无需进行任何新操作。
+HostStrings.cs	log.hosts.ok	The hosts file is up to date.	hosts 文件已更新。
+HostStrings.cs	log.clipboard	The line is on the clipboard.	该配置行已复制到剪贴板。
+HostStrings.cs	log.nolan	No network card with a router was found. Connect this PC to your network and try again.	未找到连接至路由器的网卡。请将此电脑连接到网络后重试。
+HostStrings.cs	log.badaddress	That is not an address or name.	这不是有效的地址或域名。
+HostStrings.cs	log.nolookup	Could not look up your internet address. Check the internet connection, or type an address.	无法查询您的公网地址。请检查网络连接，或手动输入一个地址。
+HostStrings.cs	log.fw.no	The Windows Firewall rule was not added. Allow TCP ports 1119, 8081 and 8085 in the firewall yourself, or friends cannot join.	未能添加 Windows 防火墙规则。请在防火墙中手动放行 TCP 端口 1119、8081 和 8085，否则好友无法加入。
+HostStrings.cs	log.gencert	Generate the certificate first.	请先生成证书。
+HostStrings.cs	kit.save	Save the friend kit	保存好友连接包
+HostStrings.cs	kit.zip	Zip file	Zip 压缩文件
+HostStrings.cs	log.kit	Friend kit written to {0}. It holds the certificate of your CA, never its key. Send it only to people you trust.	好友连接包已保存至 {0}。其中仅包含您的 CA 公钥证书，绝不包含私钥。请仅将其发送给您信任的人。
+HostStrings.cs	ask.on	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened to the internet in your router when it allows that. Open them in your firewall too if you use one. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	允许好友加入此服务器吗？\n\n在路由器支持的情况下，此电脑的登录和世界端口（TCP 1119、8081、8085）将对互联网开放。如果您开启了防火墙，也请在防火墙中放行这些端口。数据库保持关闭。\n\n请仅将代码提供给您信任的人。您随时可以在此处关闭此功能。
+HostStrings.cs	ask.all	Let friends join this server?\n\nThe login and world ports (TCP 1119, 8081, 8085) of this PC are opened in your router when it allows that. Open them in your firewall too if you use one. A Cloudflare tunnel is opened too, as a backup. The database stays closed.\n\nOnly give the code to people you trust. Turn it off here any time.	允许好友加入此服务器吗？\n\n在路由器支持的情况下，此电脑的登录和世界端口（TCP 1119、8081、8085）将对互联网开放。如果您开启了防火墙，也请在防火墙中放行这些端口。同时还会开启一条 Cloudflare 隧道作为备用线路。数据库保持关闭。\n\n请仅将代码提供给您信任的人。您随时可以在此处关闭此功能。
+HostStrings.cs	vpn.ask	Let friends join this server through {0}?\n\nFriends reach this PC at {1} in {0}. The login and world ports (TCP 1119, 8081, 8085) must be open in your firewall if you use one; the database stays closed. Nothing changes in your router.\n\nYour friends must be in the same {0} network.	允许好友通过 {0} 加入此服务器吗？\n\n好友将通过 {0} 中的地址 {1} 连接到此电脑。如果您开启了防火墙，必须放行登录和世界端口（TCP 1119、8081、8085）；数据库保持关闭。路由器无需任何更改。\n\n您的好友必须加入同一个 {0} 网络。
+HostStrings.cs	step.conf	Setting up the server for friends...	正在为好友配置服务器...
+HostStrings.cs	nocode	No code could be made: the internet address or the certificate (ca.pem) is missing. Make the certificate under Settings first.	无法生成加入代码：缺少公网地址或证书（ca.pem）。请先在“设置”中生成证书。
+HostStrings.cs	fw.hint	Open TCP 1119, 8081 and 8085 in your firewall if you use one.	如果您使用了防火墙，请在防火墙中放行 TCP 1119、8081 和 8085 端口。
+HostStrings.cs	fw.hint.mac	If the macOS firewall asks whether bnetserver and worldserver may accept incoming connections, choose Allow (System Settings > Network > Firewall).	如果 macOS 防火墙询问是否允许 bnetserver 和 worldserver 接受传入连接，请选择“允许”（系统设置 > 网络 > 防火墙）。
+JoinStrings.cs	paste	Paste	粘贴
+JoinStrings.cs	info.server	Server	服务器
+JoinStrings.cs	info.address	Address	地址
+JoinStrings.cs	info.lan	Same network	同一局域网
+JoinStrings.cs	info.vpn	VPN	VPN
+JoinStrings.cs	info.tunnel	Tunnel	隧道
+JoinStrings.cs	info.group	Region group	区域组
+JoinStrings.cs	info.key	Public key	公钥
+JoinStrings.cs	info.ca	Certificate	证书
+JoinStrings.cs	info.unnamed	(unnamed)	（未命名）
+JoinStrings.cs	info.viatunnel	through a Cloudflare tunnel	通过 Cloudflare 隧道
+JoinStrings.cs	err.save	The server was found but the settings could not be saved: {0}	已找到服务器，但无法保存设置：{0}
+JoinStrings.cs	ask.trust	Trust the server \"{0}\"?\n\nIts certificate is the one in the code your friend gave you (fingerprint {1}). It can vouch only for names under actual.battle.net, never for other websites.\n\nThe system may ask for your password once.	信任服务器\"{0}\"吗？\n\n其证书与好友给您的加入代码一致（指纹 {1}）。它仅能用于验证 actual.battle.net 下的域名，绝不会用于其他网站。\n\n系统可能会要求输入一次您的密码。
+JoinStrings.cs	step.trust	Trusting your friend's certificate (the system may ask for permission)...	正在信任好友的证书（系统可能会请求权限）...
+JoinStrings.cs	err.trust	The certificate was not added (permission refused?). Press Join to try again.	证书未被添加（是否拒绝了权限请求？）。请点击“加入”重试。
+MainStrings.cs	install.status	Not installed	未安装
+MainStrings.cs	install.msg	This WoW Forever Bots folder is not installed yet. Press Install on the realm card.	此 WoW Forever Bots 文件夹尚未完成安装。请点击服务器卡片上的“安装”。
+MainStrings.cs	install.playsub	INSTALL FIRST	请先安装
+MainStrings.cs	install.button	Install	安装
+MainStrings.cs	friend.msg	Press PLAY to join a friend's server: paste the join code your friend sent you.	按“开始游戏”加入好友的服务器：粘贴好友发给你的加入代码。
+MainStrings.cs	friend.playsub	JOIN A FRIEND	加入好友
+MainStrings.cs	friend.version	Friend download: for joining a friend's server	好友版：用于加入好友的服务器
+MainStrings.cs	login.check.dns	The login server's name does not lead to this server ({0}).\n\nThe hosts file or a game accelerator / VPN changes where it goes. Turn the accelerator or VPN off, then press PLAY again (the launcher sets the hosts line itself).	登录服务器的域名未指向此服务器（{0}）。\n\nhosts 文件或游戏加速器 / VPN 篡改了域名解析方向。请关闭加速器或 VPN，然后再次点击“开始游戏”（启动器会自动配置 hosts 记录）。
+MainStrings.cs	login.check.port	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, server\\logs\\Bnet.log says why.	服务器的登录页面无响应（{0}）。\n\n游戏会卡在“正在连接”（ERROR_HTTP_FAILED）。可能是其他程序占用了该端口、防火墙拦截了连接，或登录服务器未启动。\n\n请在“服务器”选项卡中点击“修复”。如果问题仍然存在，原因见 server\\logs\\Bnet.log。
+MainStrings.cs	login.check.cert	Windows does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from Trusted Root. An antivirus (360, Huorong and others) often blocks adding it. Pause the antivirus, run Install.cmd again and answer Yes to the Windows permission question.	Windows 不信任该服务器的证书（{0}），因此游戏无法打开登录页面（ERROR_HTTP_FAILED）。\n\n受信任的根证书颁发机构中缺少服务器的 CA（\"WoW Forever Local CA\"）。杀毒软件（如 360、火绒等）经常会拦截添加操作。请先暂停杀毒软件，重新运行 Install.cmd，并在 Windows 权限确认弹窗中选择“是”。
+MainStrings.cs	login.check.name	The server's certificate is for another name than {0}. Make the certificates again (Install.cmd) on the server PC.	服务器证书颁发给其他域名，而非 {0}。请在服务器电脑上重新生成证书（运行 Install.cmd）。
+MainStrings.cs	login.check.proxy	Windows sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip trinity.actual.battle.net and 127.0.0.1.	Windows 正通过代理（{0}）发送网络请求。游戏的登录页面也会经过该代理，通常会导致连接失败（ERROR_HTTP_FAILED）。\n\n请关闭 VPN、代理或游戏加速器，或在规则中将 trinity.actual.battle.net 和 127.0.0.1 设为直连（绕过代理）。
+MainStrings.cs	login.check.ask	Start the game anyway?	仍要启动游戏吗？
+MainStrings.cs	hosts.missing	The login server could not start: this PC does not know the name {0} (server\\logs\\Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to the Windows hosts file, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	登录服务器无法启动：此电脑无法解析域名 {0}（server\\logs\\Bnet.log 报错：\"Could not resolve LoginREST.ExternalAddress\"）。这就是“登录服务”未变绿且游戏无法登录的原因。\n\n解决方法：将下面这行添加到 Windows 的 hosts 文件中，然后在启动器中点击“重启”：\n\n127.0.0.1 {0}\n\n点击\"如何修复\"查看详细步骤（该行内容已为您自动复制）。
+MainStrings.cs	hosts.missing.short	Login server stopped: add \"127.0.0.1 {0}\" to the hosts file, then Restart (Server tab).	登录服务器已停止：请将\"127.0.0.1 {0}\"添加到 hosts 文件中，然后点击“重启”（服务器选项卡）。
+MainStrings.cs	hosts.howto	How to fix	如何修复
+MainStrings.cs	hosts.play	Start the game anyway	仍要启动游戏
+MainStrings.cs	hosts.close	Close	关闭
+MainStrings.cs	hosts.cancel	Cancel	取消
+MainStrings.cs	hosts.steps	Add the server name to the Windows hosts file\r\n\r\n1. Open the Start menu, type Notepad, right-click Notepad and choose \"Run as administrator\".\r\n2. In Notepad: File > Open, go to C:\\Windows\\System32\\drivers\\etc, set the file type to \"All files\" and open \"hosts\".\r\n3. Go to the very end and add this line on its own line (it is already copied, just paste it):\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. File > Save. If Windows refuses to save, an antivirus protects the hosts file: in Windows Security open Protection history, find the HostsFileHijack entry, choose Actions > Allow on device, then save again. Other antivirus programs have a similar \"hosts protection\" setting.\r\n5. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	将服务器域名添加到 Windows hosts 文件\r\n\r\n1. 打开“开始”菜单，输入“记事本”（Notepad），右键点击记事本并选择\"以管理员身份运行\"。\r\n2. 在记事本中：点击“文件 > 打开”，前往 C:\\Windows\\System32\\drivers\\etc，将右下角文件类型改为\"所有文件\"，然后打开\"hosts\"。\r\n3. 滚动到文件最末尾，另起一行添加以下内容（已为您复制，直接粘贴即可）：\r\n\r\n   127.0.0.1 {0}\r\n\r\n4. 点击“文件 > 保存”。如果 Windows 拒绝保存，说明杀毒软件正在保护 hosts 文件：请打开“Windows 安全中心 -> 保护历史记录”，找到 HostsFileHijack 条目，选择“操作 > 在设备上允许”，然后重新保存。其他杀毒软件也有类似的\"hosts 文件保护\"开关。\r\n5. 返回 WoW Forever 启动器并点击“重启”（服务器选项卡）。当“登录服务”变为绿灯后，点击“开始游戏”。\r\n\r\n未经您的允许，启动器绝不会擅自修改 hosts 文件。\r\n
+MainStrings.cs	login.check.port.linux	The server's login page does not answer ({0}).\n\nThe game would stop at \"Connecting\" (ERROR_HTTP_FAILED). Another program may use that port, the firewall may block it, or the login server did not start.\n\nPress Repair on the Server tab. If it stays like this, Bnet.log in the server's logs folder says why.	服务器的登录页面无响应（{0}）。\n\n游戏会卡在“正在连接”（ERROR_HTTP_FAILED）。可能是其他程序占用了该端口、防火墙拦截了连接，或登录服务器未启动。\n\n请在“服务器”选项卡中点击“修复”。如果问题仍然存在，原因见服务端 logs 文件夹中的 Bnet.log。
+MainStrings.cs	login.check.cert.linux	This PC does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and allow the change when asked for your password.	此电脑不信任该服务器的证书（{0}），因此游戏无法打开登录页面（ERROR_HTTP_FAILED）。\n\n游戏读取的证书存储区中缺少服务器的 CA（\"WoW Forever Local CA\"）。请重新运行安装配置（服务器选项卡）或“为好友开启主机”，并在提示输入密码时允许更改。
+MainStrings.cs	login.check.name.linux	The server's certificate is for another name than {0}. Make the certificates again (setup, Certificates step) on the server PC.	服务器证书颁发给其他域名，而非 {0}。请在服务器电脑上重新生成证书（安装向导 -> 证书步骤）。
+MainStrings.cs	login.check.proxy.linux	The system sends web requests through a proxy ({0}). The game's login page goes through it too and usually fails there (ERROR_HTTP_FAILED).\n\nTurn off the VPN, proxy or game accelerator, or let it skip the server's name and 127.0.0.1.	系统正通过代理（{0}）发送网络请求。游戏的登录页面也会经过该代理，通常会导致连接失败（ERROR_HTTP_FAILED）。\n\n请关闭 VPN、代理或游戏加速器，或在规则中跳过服务器域名和 127.0.0.1。
+MainStrings.cs	hosts.missing.linux	The login server could not start: this PC does not know the name {0} (Bnet.log: \"Could not resolve LoginREST.ExternalAddress\"). That is why Login is not green and the game cannot log in.\n\nThe fix: add this line to /etc/hosts, then press Restart in the launcher:\n\n127.0.0.1 {0}\n\nPress \"How to fix\" for the steps (the line is copied for you).	登录服务器无法启动：此电脑无法解析域名 {0}（Bnet.log 报错：\"Could not resolve LoginREST.ExternalAddress\"）。这就是“登录服务”未变绿且游戏无法登录的原因。\n\n解决方法：将下面这行添加到 /etc/hosts 中，然后在启动器中点击“重启”：\n\n127.0.0.1 {0}\n\n点击\"如何修复\"查看详细步骤（该行内容已为您自动复制）。
+MainStrings.cs	hosts.steps.linux	Add the server name to the hosts file\r\n\r\n1. Open a terminal.\r\n2. Run this command (it is already copied as a line for the file, add it with sudo):\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	将服务器域名添加到 hosts 文件\r\n\r\n1. 打开终端。\r\n2. 运行以下命令（该行内容已复制，使用 sudo 追加到文件中）：\r\n\r\n   echo \'127.0.0.1 {0}\' | sudo tee -a /etc/hosts\r\n\r\n3. 返回 WoW Forever 启动器并点击“重启”（服务器选项卡）。当“登录服务”变为绿灯后，点击“开始游戏”。\r\n\r\n未经您的允许，启动器绝不会擅自修改 hosts 文件。\r\n
+MainStrings.cs	hosts.missing.short.linux	Login server stopped: add \"127.0.0.1 {0}\" to /etc/hosts, then Restart (Server tab).	登录服务器已停止：请将\"127.0.0.1 {0}\"添加到 /etc/hosts 中，然后点击“重启”（服务器选项卡）。
+MainStrings.cs	login.check.cert.mac	This Mac does not trust the server's certificate ({0}), so the game cannot open its login page (ERROR_HTTP_FAILED).\n\nThe server's certificate authority (\"WoW Forever Local CA\") is missing from the certificate store the game reads. Run the setup (Server tab) or Host for friends again and enter your Mac's administrator password when macOS asks for it.	此 Mac 不信任该服务器的证书（{0}），因此游戏无法打开登录页面（ERROR_HTTP_FAILED）。\n\n游戏读取的证书存储区中缺少服务器的 CA（\"WoW Forever Local CA\"）。请重新运行安装配置（服务器选项卡）或“为好友开启主机”，并在 macOS 弹窗询问时输入您的 Mac 管理员密码。
+MainStrings.cs	hosts.steps.mac	Add the server name to the hosts file\r\n\r\n1. Open Terminal (press Cmd+Space, type Terminal, press Return).\r\n2. Run this command (it already holds the line for the file). macOS asks for your administrator password; nothing shows while you type it:\r\n\r\n   echo '127.0.0.1 {0}' | sudo tee -a /etc/hosts\r\n\r\n3. Then run this, so macOS forgets the old answer:\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. Back in the WoW Forever launcher press Restart (Server tab). When Login is green, press PLAY.\r\n\r\nThe launcher never changes the hosts file without asking you.\r\n	将服务器域名添加到 hosts 文件\r\n\r\n1. 打开“终端”（按 Cmd+空格，输入 Terminal，按回车）。\r\n2. 运行以下命令（已包含要写入的配置行）。macOS 会要求输入管理员密码，输入时屏幕上不会显示任何字符：\r\n\r\n   echo \'127.0.0.1 {0}\' | sudo tee -a /etc/hosts\r\n\r\n3. 接着运行以下命令，刷新 macOS 的 DNS 缓存：\r\n\r\n   sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\r\n\r\n4. 返回 WoW Forever 启动器并点击“重启”（服务器选项卡）。当“登录服务”变为绿灯后，点击“开始游戏”。\r\n\r\n未经您的允许，启动器绝不会擅自修改 hosts 文件。\r\n
+MainStrings.cs	hosts.noaddress	Could not find the address '{0}'. Check the spelling and your internet connection.	找不到地址“{0}”。请检查拼写和您的网络连接。
+MainStrings.cs	hosts.ask	To connect to '{0}', one line must be added to the Windows hosts file:\n\n{2} {1}\n\nIt tells the game where that server is. Windows asks for permission once. Continue?	要连接到“{0}”，需要在 Windows 的 hosts 文件中添加一行：\n\n{2} {1}\n\n它告诉游戏该服务器在哪里。Windows 将请求一次权限。是否继续？
+MainStrings.cs	hosts.ask.linux	To connect to '{0}' this PC must be told that {1} is {2} (a line in /etc/hosts). You will be asked for your password once. Continue?	要连接到“{0}”，必须告知此电脑将 {1} 解析为 {2}（向 /etc/hosts 添加一行）。系统将要求输入一次您的密码。是否继续？
+MainStrings.cs	hosts.ask.mac	To connect to '{0}' this Mac must be told that {1} is {2} (a line in /etc/hosts). macOS will ask for your administrator password once. Continue?	要连接到“{0}”，必须告知此 Mac 将 {1} 解析为 {2}（向 /etc/hosts 添加一行）。macOS 将要求输入一次您的管理员密码。是否继续？
+MainStrings.cs	hosts.failed	Could not update the hosts file: {0}	无法更新 hosts 文件：{0}
+MainStrings.cs	hosts.failed.help	Could not update the hosts file. {0}	无法更新 hosts 文件。{0}
+MainStrings.cs	play.nowowexe	No Wow.exe or WowB.exe in {0}	{0} 中未找到 Wow.exe 或 WowB.exe
+MainStrings.cs	play.nowowexe.mac	No game program in {0}: neither World of Warcraft.app (the Mac client) nor Wow.exe or WowB.exe (the Windows client)	{0} 中未找到游戏程序：既没有 World of Warcraft.app（Mac 客户端），也没有 Wow.exe 或 WowB.exe（Windows 客户端）
+MainStrings.cs	play.startfail	Could not start the game: {0}	无法启动游戏：{0}
+MainStrings.cs	play.nowow	Wow.exe was not found in \"{0}\". Pick the game folder (the one named _forever_) in Settings.	在\"{0}\"中未找到 Wow.exe。请在“设置”中选择正确的游戏文件夹（名为 _forever_ 的文件夹）。
+MainStrings.cs	play.starting	Starting the game...	正在启动游戏...
+MainStrings.cs	play.memory	The game started, but the launcher cannot reach it, so the login will fail. Close the game and press PLAY again. If it happens again, check that your antivirus does not block the launcher. Details: {0}	游戏已启动，但启动器无法访问它，因此登录会失败。请关闭游戏，再次点击“开始游戏”。如果问题仍然出现，请检查杀毒软件是否拦截了启动器。详细信息：{0}
+MainStrings.cs	play.ptrace	  (needs kernel.yama.ptrace_scope <= 1 and the game started by this launcher)	（需要 kernel.yama.ptrace_scope <= 1，且游戏必须由本启动器启动）
+MainStrings.cs	play.taskport	  (the launcher could not take control of the game: it was started outside the launcher, or the workspace could not be prepared. Close the game and press PLAY in the launcher)	  （启动器无法接管游戏：游戏不是由启动器启动的，或工作区未能准备好。请关闭游戏，然后在启动器中点击“开始游戏”）
+MainStrings.cs	play.taskport.wine	  (macOS must let the launcher control the Wine process: start the launcher with sudo, or sign it with tools/mac/sign-launcher.sh and run \"sudo DevToolsSecurity -enable\" once, then approve the \"Developer Tools Access\" prompt; the Wine build must not be hardened)	（macOS 必须允许启动器控制 Wine 进程：请使用 sudo 启动启动器，或使用 tools/mac/sign-launcher.sh 对其签名并运行一次\"sudo DevToolsSecurity -enable\"，然后批准\"开发者工具访问\"提示；且 Wine 版本不能开启 hardened 强化保护）
+MainStrings.cs	play.prepare	Preparing the game workspace (one time)...	正在准备游戏工作区（仅需一次）...
+MainStrings.cs	play.prepare.fail	The game workspace could not be prepared: {0}	无法准备游戏工作区：{0}
+MainStrings.cs	play.closed	The game was closed.	游戏已关闭。
+MainStrings.cs	play.already	The game is already running.	游戏已在运行中。
+MainStrings.cs	play.hostsfix	The hosts-fix steps were saved to {0}	hosts 修复步骤已保存至 {0}
+MainStrings.cs	game.searching.ask	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder, usually C:\\Program Files (x86)\\World of Warcraft.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	启动器仍在查找您的 WoW Forever 游戏（最多需要半分钟）。\n\n知道游戏安装在哪里吗？现在即可手动选择其文件夹：\"World of Warcraft\"文件夹，通常位于 C:\\Program Files (x86)\\World of Warcraft。\n\n是：立即选择文件夹。   否：继续查找，稍后再按一次“开始游戏”。
+MainStrings.cs	game.searching.ask.linux	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (inside your Wine prefix or Battle.net install), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	启动器仍在查找您的 WoW Forever 游戏（最多需要半分钟）。\n\n知道游戏安装在哪里吗？现在即可手动选择其文件夹：\"World of Warcraft\"文件夹（位于 Wine 容器或战网安装目录内），或 _forever_ 文件夹。\n\n是：立即选择文件夹。   否：继续查找，稍后再按一次“开始游戏”。
+MainStrings.cs	game.searching.ask.mac	The launcher is still looking for your WoW Forever game (at most half a minute).\n\nKnow where it is? Choose its folder now: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft; or inside your Wine prefix, CrossOver bottle or Whisky bottle for the Windows client), or the _forever_ folder.\n\nYes: choose the folder now.   No: keep looking, then press PLAY again.	启动器仍在查找您的 WoW Forever 游戏（最多需要半分钟）。\n\n知道游戏安装在哪里吗？现在即可手动选择其文件夹：\"World of Warcraft\"文件夹（通常位于 /Applications/World of Warcraft；若使用 Windows 客户端，则位于 Wine 前缀、CrossOver 容器或 Whisky 容器内），或 _forever_ 文件夹。\n\n是：立即选择文件夹。   否：继续查找，稍后再按一次“开始游戏”。
+MainStrings.cs	game.notfound	Your WoW Forever game was not found. Press PLAY to choose its folder (usually C:\\Program Files (x86)\\World of Warcraft), or Settings > Browse.	未找到您的 WoW Forever 游戏。请点击“开始游戏”选择其文件夹（通常为 C:\\Program Files (x86)\\World of Warcraft），或前往“设置 > 浏览”。
+MainStrings.cs	game.notfound.linux	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder), or Settings > Browse.	未找到您的 WoW Forever 游戏。请点击“开始游戏”选择其文件夹（\"World of Warcraft\"文件夹），或前往“设置 > 浏览”。
+MainStrings.cs	game.notfound.mac	Your WoW Forever game was not found. Press PLAY to choose its folder (the \"World of Warcraft\" folder, usually /Applications/World of Warcraft), or Settings > Browse.	未找到您的 WoW Forever 游戏。请点击“开始游戏”选择其文件夹（\"World of Warcraft\"文件夹，通常为 /Applications/World of Warcraft），或前往“设置 > 浏览”。
+MainStrings.cs	game.pick	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually C:\\Program Files (x86)\\World of Warcraft), or the _forever_ folder inside it.	请选择您的 WoW Forever 游戏文件夹：\"World of Warcraft\"文件夹（通常为 C:\\Program Files (x86)\\World of Warcraft），或其中的 _forever_ 文件夹。
+MainStrings.cs	game.pick.linux	Choose your WoW Forever game folder: the \"World of Warcraft\" folder, or the _forever_ folder inside it.	请选择您的 WoW Forever 游戏文件夹：\"World of Warcraft\"文件夹，或其中的 _forever_ 文件夹。
+MainStrings.cs	game.pick.mac	Choose your WoW Forever game folder: the \"World of Warcraft\" folder (usually /Applications/World of Warcraft), or the _forever_ folder inside it.	请选择您的 WoW Forever 游戏文件夹：\"World of Warcraft\"文件夹（通常为 /Applications/World of Warcraft），或其中的 _forever_ 文件夹。
+MainStrings.cs	dpi.short	{0} is running: close it, then press PLAY again (it breaks the login to another PC).	{0} 正在运行：请先关闭它，然后再按一次“开始游戏”（它会阻断与其他电脑的登录连接）。
+MainStrings.cs	import.legacy	Your settings moved over from the earlier launcher.	您的设置已从旧版启动器迁移过来。
+MainStrings.cs	import.legacy.servers	Your settings and {0} server(s) moved over from the earlier launcher.	您的设置以及 {0} 个服务器配置已从旧版启动器迁移过来。
+MainStrings.cs	pkg.temp.linux	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive. Extract the whole WoW-Forever-Bots-<version>-linux-x64.zip into a folder of your own (for example ~/WoWForeverBots) and open the launcher from there.	启动器正在临时文件夹中运行：\n{0}\n\n这是因为您直接从压缩包内打开了它。请将整个 WoW-Forever-Bots-<版本号>-linux-x64.zip 解压到您自己的文件夹中（例如 ~/WoWForeverBots），然后从那里打开启动器。
+MainStrings.cs	pkg.spaces.linux	MySQL cannot use this folder because its path has letters other than English ones:\n{0}\n\nMove the whole folder to a simple path such as ~/WoWForeverBots and open the launcher again.	MySQL 无法使用此文件夹，因为其路径中包含非英文字母（如中文或特殊字符）：\n{0}\n\n请将整个文件夹移动到纯英文简单路径（例如 ~/WoWForeverBots），然后重新打开启动器。
+MainStrings.cs	pkg.missing.linux	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-linux-x64.zip again into a new, empty folder (unzip it, or use Extract in your file manager), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	整合包缺失或不完整，缺少 {0} 个文件，例如：\n{1}\n\n压缩包未完全解压。请将整个 WoW-Forever-Bots-<版本号>-linux-x64.zip 重新解压到一个新的空文件夹中（使用 unzip 命令或在文件管理器中选择解压），然后从那里打开启动器。\n\n完整下载包为整个安装包，而不是体积较小的更新包。
+MainStrings.cs	pkg.temp.mac	The launcher is running from a temporary folder:\n{0}\n\nThis happens when it is opened from inside the archive, or when macOS runs a downloaded app from a protected temporary copy (App Translocation). Extract the whole WoW-Forever-Bots-<version>-osx-arm64.zip into a folder of your own (for example ~/WoWForeverBots), run xattr -dr com.apple.quarantine on that folder in Terminal and open the launcher from there.	启动器正在临时文件夹中运行：\n{0}\n\n这是因为您直接从压缩包内打开了它，或者 macOS 正从受保护的临时副本运行下载的应用（App Translocation 机制）。请将整个 WoW-Forever-Bots-<版本号>-osx-arm64.zip 解压到您自己的文件夹中（例如 ~/WoWForeverBots），在终端中对该文件夹运行 xattr -dr com.apple.quarantine，然后再从那里打开启动器。
+MainStrings.cs	pkg.missing.mac	{0} file(s) of the package are missing or not complete, for example:\n{1}\n\nThe archive was not fully unpacked. Unpack the whole WoW-Forever-Bots-<version>-osx-arm64.zip again into a new, empty folder (unzip it in Terminal, or double-click it in Finder), and open the launcher from there.\n\nThe full download is the whole package, not the small update archive.	整合包缺失或不完整，缺少 {0} 个文件，例如：\n{1}\n\n压缩包未完全解压。请将整个 WoW-Forever-Bots-<版本号>-osx-arm64.zip 重新解压到一个新的空文件夹中（在终端中使用 unzip 解压，或在“访达”中双击解压），然后从那里打开启动器。\n\n完整下载包为整个安装包，而不是体积较小的更新包。
+MainStrings.cs	pkg.translocated	The launcher is running from a protected temporary copy that macOS makes of a downloaded app (App Translocation):\n{0}\n\nMove WoW Forever Launcher.app into your Applications folder (drag it there in Finder), then open it again from there.	启动器正在 macOS 为下载应用创建的受保护临时副本中运行（App Translocation）：\n{0}\n\n请将 WoW Forever Launcher.app 移动到您的“应用程序”（Applications）文件夹中（在“访达”中将其拖入即可），然后从那里重新打开。
+MainStrings.cs	pkg.diskimage	The launcher is running from a disk image, which is read-only:\n{0}\n\nCopy the whole content into a folder of your own (for example ~/WoWForeverBots), eject the disk image and open the launcher from there.	启动器正在只读的磁盘映像（DMG）中运行：\n{0}\n\n请将全部内容复制到您自己的文件夹中（例如 ~/WoWForeverBots），推出磁盘映像，然后再从该文件夹打开启动器。
+MainStrings.cs	pkg.quarantined	macOS marked this package as downloaded from the internet and would block its programs:\n{0}\n\nIn Terminal run:\n\nxattr -dr com.apple.quarantine \"{0}\"\n\nthen open the launcher again.	macOS 将此程序包标记为从互联网下载，并会阻止其内部程序运行：\n{0}\n\n请在终端中运行：\n\nxattr -dr com.apple.quarantine \"{0}\"\n\n然后再重新打开启动器。
+MainStrings.cs	update.none	You already have the newest version ({0}). Nothing to update.	您已拥有最新版本（{0}），无需更新。
+MainStrings.cs	update	Update...	更新...
+MainStrings.cs	yes	Yes	是
+MainStrings.cs	no	No	否
+MainStrings.cs	ok	OK	确定
+MainStrings.cs	tray.show	Show	显示
+MainStrings.cs	tray.quit	Quit	退出
+MainStrings.cs	tray.playing	The game is running.	游戏正在运行中。
+ServerStrings.cs	yes	Yes	是
+ServerStrings.cs	mysql.title	MySQL database	MySQL 数据库
+ServerStrings.cs	mysql.what	The MySQL that came with this repack. The game servers keep their accounts and characters in it, so it has to run while they do. Stopping it under running servers makes them fail.	此整合包自带的 MySQL 数据库。游戏服务器将账号和角色数据保存在其中，因此在游戏服务器运行期间它必须保持运行。在服务器运行时停止数据库会导致服务端报错崩溃。
+ServerStrings.cs	mysql.btn.running	MySQL: running (port {0})	MySQL：运行中（端口 {0}）
+ServerStrings.cs	mysql.btn.stopped	MySQL: stopped	MySQL：已停止
+ServerStrings.cs	mysql.btn.starting	MySQL: starting...	MySQL：正在启动...
+ServerStrings.cs	mysql.btn.stopping	MySQL: stopping...	MySQL：正在停止...
+ServerStrings.cs	mysql.btn.taken	MySQL: port {0} used by another program	MySQL：端口 {0} 已被其他程序占用
+ServerStrings.cs	mysql.info.running	pid {0}   port {1}	进程号 {0}   端口 {1}
+ServerStrings.cs	mysql.info.stopped	port {0}	端口 {0}
+ServerStrings.cs	mysql.info.taken	port {0} is held by another program (usually another MySQL on this PC)	端口 {0} 正被其他程序占用（通常是此电脑上运行的另一个 MySQL 实例）
+ServerStrings.cs	mysql.ask.start	MySQL is not running. The game servers keep their accounts and characters in it and stop at once without it (port {0}).\n\nStart MySQL too?	MySQL 尚未运行。游戏服务器需要通过它保存账号和角色数据，若未启动则会立即停止（端口 {0}）。\n\n是否同时启动 MySQL？
+ServerStrings.cs	mysql.ask.stop	The game servers are running and need MySQL. Stop MySQL anyway?	游戏服务器正在运行且需要 MySQL。确定仍要停止 MySQL 吗？
+ServerStrings.cs	mysql.ask.restart	The game servers are running and need MySQL. Restart MySQL anyway? They lose the database for a moment and may have to be restarted too.	游戏服务器正在运行且需要 MySQL。确定仍要重启 MySQL 吗？它们将短暂失去数据库连接，之后可能也需要一并重启。
+ServerStrings.cs	mysql.withserver	Stop MySQL too when I stop the server	停止服务器时同时停止 MySQL
+ServerStrings.cs	mysql.keep.servers	MySQL keeps running: a game server is still using it.	MySQL 继续运行：仍有游戏服务器在使用它。
+ServerStrings.cs	mysql.keep.backup	MySQL keeps running: a backup or restore is still using it.	MySQL 继续运行：备份或还原仍在使用它。
+ServerStrings.cs	no	No	否
+ServerStrings.cs	tab.nonative	This server was not installed from a Bots repack, so the launcher cannot update it.\n\nDownload the newer server build from the project's releases page and replace the server files; characters and accounts stay in the database.\n\nOpen the releases page now?	此服务器并非通过机器人整合包安装，因此启动器无法自动更新它。\n\n请从项目发布页面下载新版服务端并替换服务器文件；角色和账号数据会保留在数据库中。\n\n现在打开发布页面吗？
+ServerStrings.cs	tab.noserver	No server folder is set yet. The server window asks for it.	尚未设置服务端文件夹。服务器窗口将提示您进行选择。
+ServerStrings.cs	tab.hostneeds	Host for friends needs this PC's own server: set its folder in the Console menu first.	“为好友开启主机”需要此电脑拥有自己的本地服务器：请先在“控制台菜单”中设置其文件夹路径。
+ServerStrings.cs	tab.notlocal	The selected server is not on this PC. Pick \"This PC (own server)\" on the right to control a server here.	当前选中的服务器不在此电脑上。请在右侧选择\"本机（自建服务器）\"以管理本机上的服务器。
+ServerStrings.cs	tab.stopped	Stopped.	已停止。
+ServerStrings.cs	tab.failed.cancel	Cancelled.	已取消。
+ServerStrings.cs	acct.title	Create account	创建账号
+ServerStrings.cs	acct.head	A login for the game on your server	用于登录您服务器的游戏账号
+ServerStrings.cs	acct.what	The account is made through your running server with its own console command. The server must be online. In the game you log in with the name and the password you choose here.	系统将通过正在运行的服务器控制台命令创建该账号，因此服务器必须处于在线状态。在游戏内使用您在此设置的账号名和密码登录即可。
+ServerStrings.cs	acct.gmbox	Game Master: this account gets the GM commands (.gm on, .tele and more)	游戏管理员：此账号获得 GM 命令（.gm on、.tele 等）
+ServerStrings.cs	acct.name	Account name	账号名
+ServerStrings.cs	acct.pass	Password (6 to 16 characters)	密码（6 至 16 个字符）
+ServerStrings.cs	acct.pass2	Password again	确认密码
+ServerStrings.cs	acct.create	Create	创建
+ServerStrings.cs	acct.differ	The two passwords differ.	两次输入的密码不一致。
+ServerStrings.cs	acct.working	Creating the account. This waits for the server to finish starting...	正在创建账号。需等待服务器完成启动...
+ServerStrings.cs	acct.failed	The account was not created	账号创建失败
+ServerStrings.cs	gm.open	GM rights...	GM 权限...
+ServerStrings.cs	gm.title	GM rights	GM 权限
+ServerStrings.cs	gm.head	Give or take GM rights	授予或移除 GM 权限
+ServerStrings.cs	gm.what	Pick an account or type its name. The list needs the database running, Grant and Remove need the server online. The change counts from the next login.	选择一个账号或输入其名称。读取列表需要数据库正在运行，授予和移除需要服务器在线。更改在下次登录时生效。
+ServerStrings.cs	gm.pick	Account	账号
+ServerStrings.cs	gm.name	Or type its name	或输入其名称
+ServerStrings.cs	gm.grant	Grant GM	授予 GM
+ServerStrings.cs	gm.remove	Remove GM	移除 GM
+ServerStrings.cs	gm.refresh	Update list	刷新列表
+ServerStrings.cs	gm.is	(GM)	（GM）
+ServerStrings.cs	gm.none	There is no account yet. Create one first.	还没有账号。请先创建一个。
+ServerStrings.cs	gm.noname	Pick an account or type its name.	请选择一个账号或输入其名称。
+ServerStrings.cs	gm.working	Changing the GM rights...	正在更改 GM 权限...
+ServerStrings.cs	pw.open	Password...	密码...
+ServerStrings.cs	pw.title	Change password	修改密码
+ServerStrings.cs	pw.head	Give an account a new password	为账号设置新密码
+ServerStrings.cs	pw.what	For any account of your server: pick it or type its name, then the new password twice. The old password is not needed. The server must be online.	适用于你服务器上的任何账号：选择或输入账号名，然后输入两次新密码。不需要旧密码。服务器必须在线。
+ServerStrings.cs	pw.old	Old password	旧密码
+ServerStrings.cs	pw.new	New password (6 to 16 characters)	新密码（6 到 16 个字符）
+ServerStrings.cs	pw.set	Set password	设置密码
+ServerStrings.cs	pw.working	Changing the password...	正在修改密码...
+ServerStrings.cs	pw.my.open	My account	我的账号
+ServerStrings.cs	pw.my.title	My account	我的账号
+ServerStrings.cs	pw.my.head	Your account on {0}	你在 {0} 上的账号
+ServerStrings.cs	pw.my.what	Accounts on a friend's server are made by its host: ask them for one. To change your password, fill this in and press Copy, then paste the line into the game's chat.	好友服务器上的账号由服务器主人创建：请向他索取。要修改密码，请填写这里并点击“复制”，然后把这一行粘贴到游戏聊天框中。
+ServerStrings.cs	pw.copy	Copy	复制
+ServerStrings.cs	pw.my.noold	Type your old password.	请输入旧密码。
+ServerStrings.cs	pw.my.oldbad	The old password has a space in it, so it cannot go on a chat line. Ask the host to set a new one.	旧密码中有空格，无法通过聊天发送。请让服务器主人为你设置新密码。
+ServerStrings.cs	pw.my.copied	Copied. In the game press Enter, paste (Ctrl+V) and press Enter. The server answers \"The password was changed\". The clipboard is emptied in {0} minutes.\nForgot the old one? The host can set a new password for you.	已复制。在游戏中按 Enter，粘贴（Ctrl+V），再按 Enter。服务器会回复密码已修改。剪贴板将在 {0} 分钟后清空。\n忘记旧密码？服务器主人可以为你设置新密码。
+ServerStrings.cs	pw.my.nocopy	Could not copy. Type in the game's chat:  .bnetaccount password OLD NEW NEW	无法复制。请在游戏聊天中输入：  .bnetaccount password 旧密码 新密码 新密码
+ServerStrings.cs	console.title	Console menu	控制台菜单
+ServerStrings.cs	console.folder	Server folder (the one with bnetserver and worldserver)	服务端文件夹（包含 bnetserver 和 worldserver 的目录）
+ServerStrings.cs	console.browse	Browse...	浏览...
+ServerStrings.cs	console.log	Log	日志
+ServerStrings.cs	console.world.conf	worldserver.conf	worldserver.conf
+ServerStrings.cs	console.login.conf	bnetserver.conf	bnetserver.conf
+ServerStrings.cs	console.send	Send	发送
+ServerStrings.cs	console.command	Command for the world server's console	发送至世界服务器控制台的命令
+ServerStrings.cs	console.found	Server files found.	已找到服务端文件。
+ServerStrings.cs	console.remote	The server selected in the launcher is \"{0}\" ({1}). This window only manages the server running on this PC.	启动器当前选中的服务器是\"{0}\"（{1}）。此窗口仅用于管理运行在本机上的服务器。
+ServerStrings.cs	console.nosave	Could not save the server settings: {0}	无法保存服务器设置：{0}
+ServerStrings.cs	console.lamp.rest	REST	REST 接口
+ServerStrings.cs	console.lamp.db	Database	数据库
+ServerStrings.cs	console.external	 (external)	（外部）
+ServerStrings.cs	console.inuse	in use by another program	正被其他程序占用
+ServerStrings.cs	console.backup	Backup now	立即备份
+ServerStrings.cs	console.backup.done	Backup made: backups\\{0}	备份已创建：backups\\{0}
+ServerStrings.cs	console.restore	Restore...	恢复备份...
+ServerStrings.cs	console.restore.none	No backups yet. Use \"Backup now\" first (updates also make one).	暂无备份。请先使用\"立即备份\"（更新时也会自动创建备份）。
+ServerStrings.cs	console.restore.ask	Restore the backup {0}?\n\nThe server is stopped, and your current accounts, characters and bots are replaced by the ones in the backup. Anything played since then is lost.	恢复备份 {0} 吗？\n\n服务器将先停止，您当前的账号、角色和机器人数据将被备份中的数据替换。自该备份之后的所有游玩进度都将丢失。
+ServerStrings.cs	console.restore.running	Restoring {0}...	正在恢复 {0}...
+ServerStrings.cs	console.restore.done	Restored {0}. Start the server to play.	已恢复 {0}。启动服务器即可开始游玩。
+ServerStrings.cs	console.script.failed	{0} did not finish (exit code {1}). The last lines in the log box say why. Fix that, then run it again.	{0} 未能完成（退出代码 {1}）。日志框的最后几行说明了原因。请先解决问题，然后重新运行。
+ServerStrings.cs	console.sent	Sent: {0}	已发送：{0}
+ServerStrings.cs	console.logs.world	Server.log (world)	Server.log（世界服务）
+ServerStrings.cs	console.logs.login	Bnet.log (login)	Bnet.log（登录服务）
+ServerStrings.cs	console.logs.worldout	worldserver console output	worldserver 控制台输出
+ServerStrings.cs	console.logs.loginout	bnetserver console output	bnetserver 控制台输出
+ServerStrings.cs	add.title	Add a server	添加服务器
+ServerStrings.cs	add.name	Name	名称
+ServerStrings.cs	add.name.hint	e.g. a friend's server	例如：好友的服务器
+ServerStrings.cs	add.address	Address	地址
+ServerStrings.cs	add.address.hint	IP address or host name	IP 地址或域名
+ServerStrings.cs	add.portal	Portal name	门户名称
+ServerStrings.cs	add.portal.hint	ends in .actual.battle.net	以 .actual.battle.net 结尾
+ServerStrings.cs	add.key	Public key	公钥
+ServerStrings.cs	add.key.hint	64 hex characters	64 位十六进制字符
+ServerStrings.cs	add.group	Region group	区域组
+ServerStrings.cs	add.group.hint	2-12, not 9	2-12 之间的数字，不能为 9
+ServerStrings.cs	add.link	How to join a friend (certificate, address)	如何加入好友（证书、地址说明）
+ServerStrings.cs	add.ok	Add server	添加服务器
+ServerStrings.cs	add.cancel	Cancel	取消
+ServerStrings.cs	add.err.name	Give the server a name.	请为服务器输入一个名称。
+ServerStrings.cs	add.err.dup	A server with that name already exists.	已存在同名的服务器。
+ServerStrings.cs	add.err.address	Enter the IP address or host name of the server.	请输入服务器的 IP 地址或域名。
+ServerStrings.cs	add.err.portal	The portal name must end in .actual.battle.net.	门户名称必须以 .actual.battle.net 结尾。
+ServerStrings.cs	add.err.key	The public key must be 64 hex characters.	公钥必须是 64 位十六进制字符。
+ServerStrings.cs	add.err.group	The region group must be 2-12 (not 9).	区域组必须是 2-12 之间的数字（且不能为 9）。
+DayNightStrings.cs	btn.daycycle	Day and night...	昼夜交替...
+DayNightStrings.cs	day.title	Day and night speed (experimental)	日间和夜间速度
+DayNightStrings.cs	day.what	Experimental: this speeds up the realm's in-game clock, but the sky in the game may not follow it (the clock runs fast while it does not get lighter or darker). 1x (normal) is the default, as on live. Events, resets and respawns keep the real clock.	服务器天空中昼夜交替的速度。所有玩家看到的是同一片天空。此设置仅改变天空光照变化：世界事件、刷新重置和怪物刷新仍遵循现实时间。
+DayNightStrings.cs	day.x1	1x (normal)	1倍（正常）
+DayNightStrings.cs	day.x2	2x	2倍
+DayNightStrings.cs	day.x3	3x	3倍
+DayNightStrings.cs	day.x5	5x	5倍
+DayNightStrings.cs	day.x10	10x	10倍
+DayNightStrings.cs	day.now	Now: {0}. One day takes {1} hours.	当前：{0}。游戏内一天相当于现实 {1} 小时。
+DayNightStrings.cs	day.own	Now: your own speed = {0}. Choosing one above replaces it.	当前：您的自定义速度 = {0}。在上方选择任意一档将替换它。
+DayNightStrings.cs	day.later	But {0} sets the speed too and wins: take that line out of it.	但 {0} 中也设置了速度且优先级更高：请从该文件中删除那一行。
+DayNightStrings.cs	day.time	In the game you can also type .time day, .time night or .time auto for your own character.	在游戏内您也可以为自己的角色输入 .time day（白天）、.time night（夜晚）或 .time auto（自动）。
+DayNightStrings.cs	day.saved	Saved: {0}.	已保存：{0}。
+DayNightStrings.cs	day.restart	A running server restarts when you close this window, so the new speed takes effect.	关闭此窗口时，正在运行的服务器将自动重启以使新速度生效。
+MainStrings.cs	play.norunner	{0} is a Windows program and needs Proton or Wine here, and none was found. Install one (Steam Deck: GE-Proton with ProtonUp-Qt), pick it in Settings > Configure launch method, then press PLAY again.	{0} 是 Windows 程序，在这里需要 Proton 或 Wine，但没有找到。请安装其中一个（Steam Deck：用 ProtonUp-Qt 安装 GE-Proton），在 设置 > 配置启动方式 中选择它，然后再次点击“开始游戏”。
+MainStrings.cs	play.runnerchosen	No game start command was set: using {0} (change it in Settings > Configure launch method).	未设置游戏启动命令：将使用 {0}（可在 设置 > 配置启动方式 中更改）。
+LocalizationTable.cs	bots.living	Living world	活力世界
+LocalizationTable.cs	bots.livingsub	{0} awake\nwhole continent\n16 GB or more	{0} 个活跃\n整个大陆\n16 GB 或以上
+LocalizationTable.cs	bots.livingsmall	whole continent\nneeds 16 GB\nthis PC: {0} GB	整个大陆\n需要 16 GB\n本机：{0} GB
+LocalizationTable.cs	bots.livingwhat	Living world: about 600 bots stay awake across the whole continent you are on, levelling and travelling even far from you. The server then uses about 6 to 7 GB of memory.	活力世界：约 600 个机器人在你所在的整个大陆上保持活跃，即使远离你也会升级和旅行。服务器此时约占用 6 到 7 GB 内存。
+LocalizationTable.cs	bots.livingsaved	Bots now fill the whole continent you are on, not only the area around you.	现在机器人会遍布你所在的整个大陆，而不只是你周围。
+LocalizationTable.cs	bots.livingalso	The Living world file ({0}) is there too, so the bots fill the whole continent.	活力世界文件（{0}）也在，所以机器人会遍布整个大陆。
+LocalizationTable.cs	bots.livingtight	This PC has {0} GB of memory. Living world keeps about 600 bots awake across the whole continent: the server alone uses about 6 to 7 GB, and the game 3 to 5 GB more. It works with {0} GB, but close other big programs (browsers, other games) while you play.\n\nYes: use Living world.\nNo: keep the bots as they are.	本机有 {0} GB 内存。活力世界会让约 600 个机器人在整个大陆上保持活跃：仅服务器就约占用 6 到 7 GB，游戏还需 3 到 5 GB。{0} GB 可以运行，但游戏时请关闭其他大型程序（浏览器、其他游戏）。\n\n是：使用活力世界。\n否：保持机器人设置不变。
+LocalizationTable.cs	bots.livingunknown	The launcher could not read how much memory this PC has. Living world keeps about 600 bots awake across the whole continent and needs 16 GB of memory or more (24 GB to be comfortable): the server alone uses about 6 to 7 GB.\n\nYes: use Living world.\nNo: keep the bots as they are.	启动器无法读取本机的内存大小。活力世界会让约 600 个机器人在整个大陆上保持活跃，需要 16 GB 或以上内存（24 GB 更宽裕）：仅服务器就约占用 6 到 7 GB。\n\n是：使用活力世界。\n否：保持机器人设置不变。
+MainStrings.cs	update.download	Download	下载
+MainStrings.cs	update.fromzip	From a zip...	从 zip 安装...
+MainStrings.cs	update.zip.pick	Choose the Bots repack zip	选择机器人整合包 zip
+MainStrings.cs	update.zip.type	Bots repack	机器人整合包
+MainStrings.cs	update.zip.ask	Do you want to install an update package (zip) you already have instead? The server is stopped and restarted, characters are kept and a backup is made first.	要改为安装你已有的更新包（zip）吗？服务器将停止并重新启动，角色会保留，并会先创建备份。
+MainStrings.cs	update.copy	This launcher is an old copy: {0}, from {1}. Updates replace the launcher's own file, never a renamed or copied one.\n\nClose this window and start {2} instead (a shortcut may still point to the copy).	此启动器是旧的副本：{0}，日期 {1}。更新只会替换启动器的原始文件，不会替换改名或复制的文件。\n\n请关闭此窗口，改为启动 {2}（快捷方式可能仍指向该副本）。
+SetupText.cs	btn.back	Back	上一步
+SetupText.cs	btn.next	Next	下一步
+SetupText.cs	btn.finish	Finish	完成
+SetupText.cs	btn.cancel	Cancel	取消
+LocalizationTable.cs	build.olderplays	Your game is build {0}; this release is made for build {1}. Older builds still work, but if the login fails (a certificate error, for example), update the game with Battle.net (WoW Forever) first.	你的游戏版本是 {0}；此版本针对 {1} 制作。较旧的版本仍可使用，但如果登录失败（例如证书错误），请先用 Battle.net 更新游戏（WoW Forever）。
+LocalizationTable.cs	relay.second	Playing \"{0}\" while your own server runs. If the game is cut off when it joins the realm, {0}'s realm hands out 127.0.0.1 as its address: set its realm address to that PC's network address.	你正在“{0}”上游戏，同时自己的服务器也在运行。如果进入服务器时断开连接，说明 {0} 给出的地址是 127.0.0.1：请把它的 realm 地址改为那台电脑的网络地址。
+SetupText.cs	welcome.setup	Set up my server	设置我的服务器
+SetupText.cs	welcome.setup.what	Your own server with bots on this PC. A guided setup: game folder, start command, server folder, certificate, hosts line and your first account.	在这台电脑上运行你自己的机器人服务器。分步设置：游戏文件夹、启动命令、服务器文件夹、证书、hosts 行和你的第一个账号。
+SetupText.cs	welcome.own.what	Nothing is made for you. For a server you built and run yourself on this PC: the setup asks for its folder and connects your game to it.	不会为你创建任何内容。适用于你在这台电脑上自行编译并运行的服务器：设置会询问其文件夹，并让游戏连接到它。
+SetupText.cs	welcome.install	Install my server	安装我的服务器
+SetupText.cs	welcome.install.what	Your own server with bots on this PC, in one click: the database, your game's map data, the certificate, the add-on and the shortcuts. About 20 to 40 minutes the first time.	一键在这台电脑上搭建你自己的机器人服务器：数据库、来自你游戏的地图数据、证书、插件和快捷方式。首次大约需要 20 到 40 分钟。
+SetupText.cs	install.title	Install	安装
+SetupText.cs	install.ready.head	Install WoW Forever Bots on this PC	在这台电脑上安装 WoW Forever Bots
+SetupText.cs	install.ready.what	This folder is not installed yet. The install sets up the database, the certificate and the ForeverBots add-on, builds the map data from your own game, and starts the server.	此文件夹尚未安装。安装程序会设置数据库、证书和 ForeverBots 插件，用你自己的游戏生成地图数据，然后启动服务器。
+SetupText.cs	install.folder	Package folder	安装包文件夹
+SetupText.cs	install.game	Game folder	游戏文件夹
+SetupText.cs	install.space	Free space	可用空间
+SetupText.cs	install.browse	Browse...	浏览...
+SetupText.cs	install.game.looking	Looking for your game folder...	正在查找游戏文件夹...
+SetupText.cs	install.game.ok	✓ Build {0}: the server accepts this client	✓ 版本 {0}：服务器接受此客户端
+SetupText.cs	install.game.none	No game folder found. Press Browse and choose the folder of your WoW Forever game.	未找到游戏文件夹。请点击“浏览”，选择你的 WoW Forever 游戏文件夹。
+SetupText.cs	install.game.untested	! Build {0} is newer than this package was tested with. Install asks whether to play it anyway, at your own risk.	! 版本 {0} 比此安装包测试过的版本更新。安装时会询问是否仍要使用，风险自负。
+SetupText.cs	install.game.bad	✗ Build {0}: this server does not accept it. Choose another game folder.	✗ 版本 {0}：此服务器不接受。请选择其他游戏文件夹。
+SetupText.cs	install.space.ok	{0} free. About 50 GB are needed while the game data is built; 3 GB stay.	可用 {0}。生成游戏数据时约需 50 GB；完成后占用 3 GB。
+SetupText.cs	install.space.low	Only {0} free, about 50 GB are needed. Free some space before you install.	仅剩 {0}。生成游戏数据时约需 50 GB。请先释放空间，否则安装可能中断。
+SetupText.cs	install.space.unknown	About 50 GB are needed while the game data is built; 3 GB stay.	生成游戏数据时约需 50 GB；完成后占用 3 GB。
+SetupText.cs	install.note.win	About 20 to 40 minutes the first time. Windows asks for permission when a step needs it: the certificate and the hosts line, and the add-on if the game folder is protected.	首次大约需要 20 到 40 分钟。某些步骤需要时，Windows 会请求权限：证书和 hosts 行，以及游戏文件夹受保护时的插件。
+SetupText.cs	install.note.linux	About 20 to 40 minutes the first time. Your system asks for your password when a step needs it (certificate and hosts entry).	首次大约需要 20 到 40 分钟。某些步骤（证书和 hosts 条目）需要时，系统会要求输入密码。
+SetupText.cs	install.note.mac	About 20 to 40 minutes the first time. Your Mac asks for your password when a step needs it (certificate and hosts entry).	首次大约需要 20 到 40 分钟。某些步骤（证书和 hosts 条目）需要时，Mac 会要求输入密码。
+SetupText.cs	install.btn.install	Install	安装
+SetupText.cs	install.btn.retry	Try again	重试
+SetupText.cs	install.btn.log	Open log	打开日志
+SetupText.cs	install.btn.account	Create account	创建账号
+SetupText.cs	install.cancelled	The install was stopped. The steps that are done are kept.	安装已停止。已完成的步骤会保留。
+SetupText.cs	install.run.head	Installing... step {0} of {1}	正在安装... 第 {0} 步，共 {1} 步
+SetupText.cs	install.run.starting	Starting the install...	正在开始安装...
+SetupText.cs	install.run.slow	The slow part: 10 to 20 minutes. You can minimise this window; the install keeps running.	最慢的一步：10 到 20 分钟。你可以最小化此窗口，安装会继续进行。
+SetupText.cs	install.run.perm	A permission window may be waiting for you (certificate and hosts entry). Answer it so the install can go on.	可能有一个权限窗口正在等待你的确认（证书和 hosts 条目）。请作出回应，安装才能继续。
+SetupText.cs	install.done.head	The install is finished	安装已完成
+SetupText.cs	install.done.next	Next: create your account, then press PLAY.	下一步：创建账号，然后点击“开始游戏”。
+SetupText.cs	install.fail.head	The install stopped at step {0} of {1}	安装在第 {0} 步（共 {1} 步）停止
+SetupText.cs	install.fail.nostart	The install did not start	安装未能开始
+SetupText.cs	install.fail.fix	Fix that, then press Try again: the steps already done are kept.	请解决该问题，然后点击“重试”：已完成的步骤会保留。
+SetupText.cs	install.cancel.ask	Stop the install?\n\nThe steps that are done are kept. Press Install again to go on from there.	停止安装吗？\n\n已完成的步骤会保留。再次点击“安装”即可从该处继续。
+SetupText.cs	install.cancel.yes	Stop the install	停止安装
+SetupText.cs	install.cancel.no	Keep installing	继续安装
+SetupText.cs	install.step.1	Checking the folder	检查文件夹
+SetupText.cs	install.step.2	Finding your WoW Forever game folder	查找 WoW Forever 游戏文件夹
+SetupText.cs	install.step.3	Setting up the database	设置数据库
+SetupText.cs	install.step.4	Game data (maps) from your own client	从你的客户端生成游戏数据（地图）
+SetupText.cs	install.step.5	Certificate and hosts entry	证书和 hosts 条目
+SetupText.cs	install.step.6	Installing the ForeverBots add-on	安装 ForeverBots 插件
+SetupText.cs	install.step.7	Application menu and desktop shortcuts	应用程序菜单和桌面快捷方式
+SetupText.cs	install.step.7.win	Start Menu and Desktop shortcuts	开始菜单和桌面快捷方式
+SetupText.cs	install.step.7.mac	Applications and Desktop shortcuts	应用程序和桌面快捷方式
+SetupText.cs	install.step.8	Starting the server	启动服务器
+SetupText.cs	install.data	Game data	游戏数据
+SetupText.cs	install.data.browse	Folder with game data (an install folder or its server/data)	包含游戏数据的文件夹（安装文件夹或其中的 server/data）
+SetupText.cs	install.data.looking	Looking for game data of an earlier install...	正在查找之前安装的游戏数据...
+SetupText.cs	install.data.extract	Extract from my game (10 to 20 minutes)	从我的游戏中提取（10 到 20 分钟）
+SetupText.cs	install.data.none	No game data of an earlier install was found next to this folder. Browse to pick one.	在此文件夹旁未找到之前安装的游戏数据。点击“浏览”可自行选择。
+SetupText.cs	install.data.none.picked	No game data in that folder.	该文件夹中没有游戏数据。
+SetupText.cs	install.data.counts	{0} map files, {1} pathfinding maps	{0} 个地图文件，{1} 个寻路地图
+SetupText.cs	install.data.unfinished	 (not finished)	（未完成）
+SetupText.cs	install.data.copy	Copy the complete data of {0} (skips the extraction)	复制 {0} 的完整数据（跳过提取）
+SetupText.cs	install.data.finish	Copy the unfinished data of {0}, build what is missing	复制 {0} 的未完成数据，并生成缺少的部分
+SetupText.cs	install.data.fresh	Do not copy: extract everything from my game	不复制：全部从我的游戏中提取
+SetupText.cs	install.data.fresh.info	Takes 10 to 20 minutes and about 45 GB of free space while it runs.	需要 10 到 20 分钟，运行期间约占用 45 GB 可用空间。
+SetupText.cs	install.data.keep	Keep the game data of this folder (skips the extraction)	保留此文件夹中的游戏数据（跳过提取）
+SetupText.cs	install.data.continue	Continue where the extraction stopped	从上次停止的地方继续提取
+SetupText.cs	install.data.again	Delete it and extract the game data again	删除并重新提取游戏数据
+SetupText.cs	install.data.again.info	The data in this folder is deleted first. Takes 10 to 20 minutes.	会先删除此文件夹中的数据。需要 10 到 20 分钟。
+SetupText.cs	install.data.own	Already in this folder: {0}.	此文件夹中已有：{0}。
+SetupText.cs	install.data.own.partial	Not finished in this folder: {0}. Only what is missing is built.	此文件夹中未完成：{0}。只会生成缺少的部分。
+SetupText.cs	install.data.stale	Not used: {0} ({1}).	未使用：{0}（{1}）。
+SetupText.cs	install.data.stale.own	This folder's data was {0}. It is kept; extract again if the server does not start.	此文件夹中数据的状态：{0}。数据会保留；如果服务器无法启动，请重新提取。
+StartHelpStrings.cs	help.runtime.old	This PC has an old Microsoft Visual C++ runtime (version {0}). The server and the map tools can crash with it.\n\nInstall the current one from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	此电脑上的 Microsoft Visual C++ 运行库版本过旧（{0}），可能导致服务器和地图工具崩溃。\n\n现在安装微软的最新版本吗？大约 25 MB，Windows 会请求一次权限。您的角色不受影响。
+StartHelpStrings.cs	help.runtime.missing	A part of the Microsoft Visual C++ runtime is missing on this PC ({0}). The database and the server cannot start without it.\n\nInstall it from Microsoft now? It is about 25 MB, and Windows asks for permission once. Your characters are not touched.	此电脑缺少 Microsoft Visual C++ 运行库的一部分（{0}）。没有它，数据库和服务器无法启动。\n\n现在从微软安装吗？大约 25 MB，Windows 会请求一次权限。您的角色不受影响。
+StartHelpStrings.cs	help.runtime.work	Installing the Microsoft Visual C++ runtime. Press Yes when Windows asks...	正在安装 Microsoft Visual C++ 运行库。Windows 询问时请点击“是”……
+StartHelpStrings.cs	help.runtime.failed	The Microsoft Visual C++ runtime could not be installed, or Windows still uses the old files.\n\nRestart the PC and open the launcher again. If the question comes back, download the installer from Microsoft, run it and choose Install or Repair.	无法安装 Microsoft Visual C++ 运行库，或者 Windows 仍在使用旧文件。\n\n请重启电脑并重新打开启动器。如果再次出现此提示，请从微软下载安装程序，运行后选择“安装”或“修复”。
+StartHelpStrings.cs	help.btn.install	Install	安装
+StartHelpStrings.cs	help.btn.download	Download	下载
+StartHelpStrings.cs	help.btn.later	Later	以后再说

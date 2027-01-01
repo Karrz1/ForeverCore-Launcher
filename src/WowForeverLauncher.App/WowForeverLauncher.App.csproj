@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <BuiltInComInteropSupport>false</BuiltInComInteropSupport>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <AssemblyName>WowForeverLauncher</AssemblyName>
+    <RootNamespace>WowForeverLauncher.App</RootNamespace>
+    <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup Condition="!$(RuntimeIdentifier.StartsWith('osx'))">
+    <!-- Linux: an ELF program carries no icon; these files go next to it in the publish folder and the script installs the menu entry.
+         macOS publishes get their icon from the .app bundle that tools/mac/build-app.sh makes, so they get neither file. -->
+    <None Include="Assets/forever-launcher.png" Link="forever-launcher.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="Linux/install-desktop-entry.sh" Link="install-desktop-entry.sh" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+  <!-- "dotnet publish -r <rid>" always gives one program: the native libraries (Skia, HarfBuzz, ANGLE) go inside it. -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' != ''">
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <!-- No CET shadow stacks (on by default since .NET 9): a trimmed Windows 10 21H1 stopped the launcher with "Unknown Hard Error"
+         before any of its code ran, and the same build without CET opened (issue #15). -->
+    <CetCompat>false</CetCompat>
+  </PropertyGroup>
+  <!-- the native packages bring their .pdb files along; the package does not ship them -->
+  <Target Name="DropNativePdbAfterPublish" AfterTargets="Publish">
+    <ItemGroup>
+      <PublishedPdb Include="$(PublishDir)*.pdb" />
+    </ItemGroup>
+    <Delete Files="@(PublishedPdb)" />
+  </Target>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WowForeverLauncher.App.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WowForeverLauncher.Core/WowForeverLauncher.Core.csproj" />
+    <ProjectReference Include="../WowForeverLauncher.Trust.WinePrefix/WowForeverLauncher.Trust.WinePrefix.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- task_for_pid on the Wine game process (the login key patch). The user still has to allow it once: see README.md. -->
+    <key>com.apple.security.cs.debugger</key>
+    <true/>
+    <!-- The hardened runtime blocks what .NET needs: the JIT and its writable code pages ... -->
+    <key>com.apple.security.cs.allow-jit</key>
+    <true/>
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <true/>
+    <!-- ... the native libraries a single-file program unpacks at start (Skia, HarfBuzz, Avalonia's macOS layer) ... -->
+    <key>com.apple.security.cs.disable-library-validation</key>
+    <true/>
+    <!-- ... and the DOTNET_* variables of the runtime. -->
+    <key>com.apple.security.cs.allow-dyld-environment-variables</key>
+    <true/>
+</dict>
+</plist>

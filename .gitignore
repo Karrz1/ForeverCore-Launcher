@@ -1,0 +1,54 @@
+# --- .NET build output ---
+bin/
+obj/
+publish/
+TestResults/
+*.pdb
+*.user
+*.suo
+*.nupkg
+*.snupkg
+.vs/
+
+# --- Release builds and signing: never in the repo ---
+*.exe
+*.exe.sha256
+*.exe.sig
+*.pfx
+*.key
+private/
+signing_key*.xml
+launcher-dev/
+
+# --- Repack and Linux packaging: downloads, database dumps, packages (build-package.ps1, build-server.ps1, build-database.ps1) ---
+/build/
+/release/
+
+# --- Pictures tool (tools/art) ---
+tools/art/_work/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# --- Editors and IDEs ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Operating systems ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Logs, backups, scratch ---
+*.log
+*.bak
+*.orig
+*.rej
+*.tmp
+
+# --- Not ours to publish: src/WowForeverLauncher.Core/Resources/mac-client/README.md ---
+/src/WowForeverLauncher.Core/Resources/mac-client/*.dylib
+/src/WowForeverLauncher.Core/Resources/mac-client/hook-template.json

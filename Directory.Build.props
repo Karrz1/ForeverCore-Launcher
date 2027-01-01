@@ -1,0 +1,10 @@
+<Project>
+  <!-- Release builds carry no trace of the machine that made them: no .pdb path in the assemblies, and the folder of this repository is
+       written as /src/ wherever the compiler would embed an absolute source path (CallerFilePath, assertions). -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/src/</PathMap>
+  </PropertyGroup>
+</Project>
