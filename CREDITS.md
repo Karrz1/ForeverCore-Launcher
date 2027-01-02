@@ -5,8 +5,8 @@ ForeverCore Launcher, copyright (c) 2026 Karrz (Karrz1), Ashendris, Revod and co
 ## People
 - Karrz (Karrz1): the launcher and the repack scripts
 - Ashendris: the Linux and macOS versions, and the shared build scripts
-- Revod: the work on the native Mac game that the Mac version builds on, and the hook that gives it the server's key
-  (`Resources/mac-client`, `Client/Mac`)
+- Revod: the work on the native Mac game that the Mac version builds on, the hook that gives it the server's key, and the
+  certificate library (`Resources/mac-client`, `Client/Mac`, `tools/mac/build-trust.py`)
 - StRaFIK: idea and mock-up of the GM rights window
 - assistof: found out how the game reaches a server on another PC in the home network
 - DadsMmoLab: Steam Deck notes that the Proton support follows
